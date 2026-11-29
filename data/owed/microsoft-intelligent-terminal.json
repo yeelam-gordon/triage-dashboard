@@ -1,6 +1,6 @@
 {
   "repo": "microsoft/intelligent-terminal",
-  "generated_at": "2026-11-29T17:35:24Z",
+  "generated_at": "2026-11-29T20:37:03Z",
   "awaiting_label": "Needs-Triage",
   "awaiting_issues": 36,
   "awaiting_prs": 70,
@@ -397,7 +397,7 @@
       "comments": 1,
       "created_at": "2026-09-11T03:12:03Z",
       "updated_at": "2026-09-14T13:52:59Z",
-      "age_days": 76.0,
+      "age_days": 77.0,
       "triaged": true,
       "awaiting": true,
       "fix_ready": false,
@@ -405,7 +405,7 @@
       "baseline_action": "label_only",
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
-      "baseline_reason": "Wrong/missing tags (waited 76d) — correct them, then route."
+      "baseline_reason": "Wrong/missing tags (waited 77d) — correct them, then route."
     },
     {
       "number": 986,
@@ -471,7 +471,7 @@
       "comments": 1,
       "created_at": "2026-09-28T15:51:39Z",
       "updated_at": "2026-09-28T15:52:37Z",
-      "age_days": 62.0,
+      "age_days": 63.0,
       "triaged": false,
       "awaiting": true,
       "fix_ready": false,
@@ -479,7 +479,7 @@
       "baseline_action": "label_only",
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
-      "baseline_reason": "Wrong/missing tags (waited 62d) — correct them, then route."
+      "baseline_reason": "Wrong/missing tags (waited 63d) — correct them, then route."
     },
     {
       "number": 1050,
@@ -568,7 +568,7 @@
       "comments": 1,
       "created_at": "2026-11-11T14:02:22Z",
       "updated_at": "2026-11-11T14:02:56Z",
-      "age_days": 18.0,
+      "age_days": 19.0,
       "triaged": true,
       "awaiting": true,
       "fix_ready": false,
@@ -576,7 +576,7 @@
       "baseline_action": "label_only",
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
-      "baseline_reason": "Wrong/missing tags (waited 18d) — correct them, then route."
+      "baseline_reason": "Wrong/missing tags (waited 19d) — correct them, then route."
     },
     {
       "number": 1396,
@@ -883,15 +883,15 @@
       "comments": 1,
       "created_at": "2026-11-29T15:16:17Z",
       "updated_at": "2026-11-29T15:16:41Z",
-      "age_days": 0.0,
-      "triaged": false,
+      "age_days": 1.0,
+      "triaged": true,
       "awaiting": true,
       "fix_ready": false,
       "build_candidate": false,
       "baseline_action": "request_info",
       "baseline_glyph": "❓",
       "baseline_text": "Request exact repro, version & logs",
-      "baseline_reason": "Bug (new) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
+      "baseline_reason": "Bug (waited 1d) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
     },
     {
       "number": 228,
@@ -1793,7 +1793,7 @@
       "comments": 1,
       "created_at": "2026-11-05T06:22:28Z",
       "updated_at": "2026-11-17T14:20:31Z",
-      "age_days": 12.0,
+      "age_days": 13.0,
       "triaged": false,
       "awaiting": false,
       "fix_ready": false,
@@ -1801,7 +1801,7 @@
       "baseline_action": "label_only",
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
-      "baseline_reason": "Wrong/missing tags (waited 12d) — correct them, then route."
+      "baseline_reason": "Wrong/missing tags (waited 13d) — correct them, then route."
     }
   ],
   "prs": [
@@ -1838,7 +1838,7 @@
       "comments": 1,
       "created_at": "2026-05-19T18:03:05Z",
       "updated_at": "2026-05-21T16:11:54Z",
-      "age_days": 192.0,
+      "age_days": 193.0,
       "triaged": true,
       "awaiting": true,
       "is_draft": false,
@@ -1847,7 +1847,7 @@
       "baseline_action": "review",
       "baseline_glyph": "🕰️",
       "baseline_text": "Stale PR — status or close",
-      "baseline_reason": "PR has sat 192 d (waited 192d) — ping for status/rebase or close if abandoned."
+      "baseline_reason": "PR has sat 193 d (waited 193d) — ping for status/rebase or close if abandoned."
     },
     {
       "number": 38,
@@ -2070,6 +2070,28 @@
       "baseline_reason": "PR has sat 135 d (waited 135d) — ping for status/rebase or close if abandoned."
     },
     {
+      "number": 453,
+      "title": "Extract ACP session routing control plane and proxy conductor",
+      "url": "https://github.com/microsoft/intelligent-terminal/pull/453",
+      "kind": "pr",
+      "is_community": null,
+      "labels": [],
+      "up": 0,
+      "comments": 1,
+      "created_at": "2026-07-20T09:44:47Z",
+      "updated_at": "2026-07-20T13:47:42Z",
+      "age_days": 133.0,
+      "triaged": true,
+      "awaiting": true,
+      "is_draft": false,
+      "merge_state": "",
+      "review_decision": "REVIEW_REQUIRED",
+      "baseline_action": "review",
+      "baseline_glyph": "🕰️",
+      "baseline_text": "Stale PR — status or close",
+      "baseline_reason": "PR has sat 133 d (waited 133d) — ping for status/rebase or close if abandoned."
+    },
+    {
       "number": 457,
       "title": "Add transparent ACP tracing proxy",
       "url": "https://github.com/microsoft/intelligent-terminal/pull/457",
@@ -2090,28 +2112,6 @@
       "baseline_glyph": "🕰️",
       "baseline_text": "Stale PR — status or close",
       "baseline_reason": "PR has sat 133 d (waited 133d) — ping for status/rebase or close if abandoned."
-    },
-    {
-      "number": 453,
-      "title": "Extract ACP session routing control plane and proxy conductor",
-      "url": "https://github.com/microsoft/intelligent-terminal/pull/453",
-      "kind": "pr",
-      "is_community": null,
-      "labels": [],
-      "up": 0,
-      "comments": 1,
-      "created_at": "2026-07-20T09:44:47Z",
-      "updated_at": "2026-07-20T13:47:42Z",
-      "age_days": 132.0,
-      "triaged": true,
-      "awaiting": true,
-      "is_draft": false,
-      "merge_state": "",
-      "review_decision": "REVIEW_REQUIRED",
-      "baseline_action": "review",
-      "baseline_glyph": "🕰️",
-      "baseline_text": "Stale PR — status or close",
-      "baseline_reason": "PR has sat 132 d (waited 132d) — ping for status/rebase or close if abandoned."
     },
     {
       "number": 461,
@@ -3092,7 +3092,7 @@
       "comments": 1,
       "created_at": "2026-10-30T14:29:50Z",
       "updated_at": "2026-10-30T14:41:04Z",
-      "age_days": 30.0,
+      "age_days": 31.0,
       "triaged": false,
       "awaiting": true,
       "is_draft": false,
@@ -3101,7 +3101,7 @@
       "baseline_action": "assign_reviewer",
       "baseline_glyph": "👤",
       "baseline_text": "Assign a domain reviewer",
-      "baseline_reason": "PR has waited 30 d for us (waited 30d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+      "baseline_reason": "PR has waited 31 d for us (waited 31d) — assign the area owner as reviewer and get a decision, don't leave it generic."
     },
     {
       "number": 380,
@@ -3224,8 +3224,8 @@
       "comments": 1,
       "created_at": "2026-11-15T12:12:01Z",
       "updated_at": "2026-11-23T16:14:47Z",
-      "age_days": 6.0,
-      "triaged": false,
+      "age_days": 7.0,
+      "triaged": true,
       "awaiting": true,
       "is_draft": false,
       "merge_state": "",
@@ -3233,7 +3233,7 @@
       "baseline_action": "review",
       "baseline_glyph": "👀",
       "baseline_text": "Review this PR",
-      "baseline_reason": "PR (waited 6d) — review it."
+      "baseline_reason": "PR (waited 7d) — review it."
     },
     {
       "number": 1438,
@@ -3247,7 +3247,7 @@
       "created_at": "2026-11-24T02:54:02Z",
       "updated_at": "2026-11-24T09:05:33Z",
       "age_days": 6.0,
-      "triaged": false,
+      "triaged": true,
       "awaiting": true,
       "is_draft": false,
       "merge_state": "",
@@ -3269,7 +3269,7 @@
       "created_at": "2026-11-23T16:26:23Z",
       "updated_at": "2026-11-26T03:58:59Z",
       "age_days": 4.0,
-      "triaged": false,
+      "triaged": true,
       "awaiting": true,
       "is_draft": false,
       "merge_state": "",
@@ -3291,7 +3291,7 @@
       "created_at": "2026-11-24T03:42:55Z",
       "updated_at": "2026-11-26T06:08:42Z",
       "age_days": 4.0,
-      "triaged": false,
+      "triaged": true,
       "awaiting": true,
       "is_draft": false,
       "merge_state": "",
@@ -3313,7 +3313,7 @@
       "created_at": "2026-11-24T05:23:39Z",
       "updated_at": "2026-11-26T08:45:02Z",
       "age_days": 4.0,
-      "triaged": false,
+      "triaged": true,
       "awaiting": true,
       "is_draft": false,
       "merge_state": "",
