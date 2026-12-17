@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:11:47Z",
+  "generated_at": "2026-12-17T21:19:00Z",
   "config": {
     "review_workflow": "agent-review.yml",
     "default_ref": "main"
@@ -39,27 +39,27 @@
   },
   "counts": {
     "triaged_issues": 92,
-    "triaged_prs": 86,
-    "window_active_issues": 80,
-    "window_active_prs": 86,
-    "backlog_open_issues": 8080,
-    "backlog_open_prs": 467,
+    "triaged_prs": 88,
+    "window_active_issues": 82,
+    "window_active_prs": 91,
+    "backlog_open_issues": 8078,
+    "backlog_open_prs": 469,
     "awaiting_reply_issues": 459,
-    "awaiting_reply_prs": 360,
+    "awaiting_reply_prs": 363,
     "awaiting_label": null,
     "window_label": "Daily (24h)"
   },
   "owed_list": {
-    "issues_total": 8081,
-    "prs_total": 467,
-    "listed_issues": 8081,
-    "listed_prs": 467,
+    "issues_total": 8079,
+    "prs_total": 469,
+    "listed_issues": 8079,
+    "listed_prs": 469,
     "capped_issues": false,
     "capped_prs": false
   },
   "totals": {
     "open_issues": 92,
-    "open_prs": 86
+    "open_prs": 88
   },
   "category_counts": {
     "agent-pane": 5,
@@ -85,7 +85,7 @@
     "github_actions": 1,
     "Product-FancyZones": 8,
     "Needs-Team-Response": 45,
-    "Product-PowerToys Run": 6,
+    "Product-PowerToys Run": 8,
     "Idea-Enhancement": 14,
     "Run-Plugin": 4,
     "FancyZones-Editor": 1,
@@ -121,7 +121,7 @@
     "Area-GitHub workflow": 1,
     "Product-Shortcut Guide": 1,
     "Status-Reproducible": 1,
-    "Ready for review": 14,
+    "Ready for review": 16,
     "Product-Window Hopper": 1,
     "Product-Awake": 3,
     "Product-CursorHide": 1,
@@ -147,8 +147,8 @@
     "clipboard-integration": 1
   },
   "aging_buckets": {
-    "0-1d": 96,
-    "2-7d": 9,
+    "0-1d": 97,
+    "2-7d": 10,
     "8-30d": 16,
     ">30d": 57
   },
@@ -156,21 +156,21 @@
     "mode": "at_risk",
     "is_internal": false,
     "signals": {
-      "total": 178,
+      "total": 180,
       "issues": 92,
-      "prs": 86,
-      "community": 132,
+      "prs": 88,
+      "community": 138,
       "frustrated_blocked": 29,
       "frustrated_only": 15,
       "missed_reply": 45,
       "missed_reply_basis": "source missed_reply.qualifies; days_no_reply>=7 proxy",
-      "hi_score": 58,
+      "hi_score": 57,
       "hi_score_threshold": 6,
       "bugs": 66,
       "actionable": 139,
       "stale7d": 74
     },
-    "headline": "⚠ Respond now — 29 frustrated/blocked; 58 high-priority (score ≥ 6; may overlap).",
+    "headline": "⚠ Respond now — 29 frustrated/blocked; 57 high-priority (score ≥ 6; may overlap).",
     "recommendation": "Do these first."
   },
   "per_repo": {
@@ -263,7 +263,7 @@
             "comments": 1,
             "created_at": "2026-12-17T12:53:20Z",
             "updated_at": "2026-12-17T15:51:09Z",
-            "age_days": 0.0,
+            "age_days": 1.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -272,7 +272,7 @@
             "baseline_action": "review",
             "baseline_glyph": "👀",
             "baseline_text": "Review this PR",
-            "baseline_reason": "PR (new) — review it."
+            "baseline_reason": "PR (waited 1d) — review it."
           },
           {
             "number": 392,
@@ -285,7 +285,7 @@
             "comments": 1,
             "created_at": "2026-12-17T13:40:38Z",
             "updated_at": "2026-12-17T15:49:46Z",
-            "age_days": 0.0,
+            "age_days": 1.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -294,7 +294,7 @@
             "baseline_action": "review",
             "baseline_glyph": "👀",
             "baseline_text": "Review this PR",
-            "baseline_reason": "PR (new) — review it."
+            "baseline_reason": "PR (waited 1d) — review it."
           }
         ],
         "awaiting_issues": 0,
@@ -880,7 +880,7 @@
             "comments": 1,
             "created_at": "2026-09-28T15:51:39Z",
             "updated_at": "2026-09-28T15:52:37Z",
-            "age_days": 80.0,
+            "age_days": 81.0,
             "triaged": false,
             "awaiting": true,
             "fix_ready": false,
@@ -888,7 +888,7 @@
             "baseline_action": "label_only",
             "baseline_glyph": "🏷️",
             "baseline_text": "Fix the labels / tags",
-            "baseline_reason": "Wrong/missing tags (waited 80d) — correct them, then route."
+            "baseline_reason": "Wrong/missing tags (waited 81d) — correct them, then route."
           },
           {
             "number": 1050,
@@ -1195,7 +1195,7 @@
             "comments": 1,
             "created_at": "2026-12-03T04:30:06Z",
             "updated_at": "2026-12-03T15:06:18Z",
-            "age_days": 14.0,
+            "age_days": 15.0,
             "triaged": true,
             "awaiting": true,
             "fix_ready": false,
@@ -1203,7 +1203,7 @@
             "baseline_action": "label_only",
             "baseline_glyph": "🏷️",
             "baseline_text": "Fix the labels / tags",
-            "baseline_reason": "Wrong/missing tags (waited 14d) — correct them, then route."
+            "baseline_reason": "Wrong/missing tags (waited 15d) — correct them, then route."
           },
           {
             "number": 1469,
@@ -1219,7 +1219,7 @@
             "comments": 1,
             "created_at": "2026-12-03T15:37:06Z",
             "updated_at": "2026-12-03T15:37:33Z",
-            "age_days": 14.0,
+            "age_days": 15.0,
             "triaged": true,
             "awaiting": true,
             "fix_ready": false,
@@ -1227,7 +1227,7 @@
             "baseline_action": "label_only",
             "baseline_glyph": "🏷️",
             "baseline_text": "Fix the labels / tags",
-            "baseline_reason": "Wrong/missing tags (waited 14d) — correct them, then route."
+            "baseline_reason": "Wrong/missing tags (waited 15d) — correct them, then route."
           },
           {
             "number": 1471,
@@ -1351,9 +1351,9 @@
             "baseline_reason": "Wrong/missing tags (waited 3d) — correct them, then route."
           },
           {
-            "number": 1411,
-            "title": "Crash (Windows.UI.Xaml.dll 0xc000027b) clicking the \"...\" item of the right-click context menu with text selected in the agent pane",
-            "url": "https://github.com/microsoft/intelligent-terminal/issues/1411",
+            "number": 1501,
+            "title": "OpenCode V2 wt-agent-hooks: tab stays stuck after server plugin reload",
+            "url": "https://github.com/microsoft/intelligent-terminal/issues/1501",
             "kind": "issue",
             "is_community": null,
             "labels": [
@@ -1362,17 +1362,17 @@
             ],
             "up": 0,
             "comments": 1,
-            "created_at": "2026-11-14T23:14:05Z",
-            "updated_at": "2026-12-16T08:19:50Z",
-            "age_days": 2.0,
-            "triaged": true,
+            "created_at": "2026-12-15T15:47:12Z",
+            "updated_at": "2026-12-15T15:48:05Z",
+            "age_days": 3.0,
+            "triaged": false,
             "awaiting": true,
             "fix_ready": false,
             "build_candidate": false,
-            "baseline_action": "request_info",
-            "baseline_glyph": "🩺",
-            "baseline_text": "Confirm crash — get repro/logs & route",
-            "baseline_reason": "Crash report (waited 2d) with no priority signal yet — get exact repro + logs/dumps, confirm severity, then route to the area owner."
+            "baseline_action": "label_only",
+            "baseline_glyph": "🏷️",
+            "baseline_text": "Fix the labels / tags",
+            "baseline_reason": "Wrong/missing tags (waited 3d) — correct them, then route."
           }
         ],
         "prs": [
@@ -1409,7 +1409,7 @@
             "comments": 1,
             "created_at": "2026-05-19T18:03:05Z",
             "updated_at": "2026-05-21T16:11:54Z",
-            "age_days": 210.0,
+            "age_days": 211.0,
             "triaged": false,
             "awaiting": true,
             "is_draft": false,
@@ -1418,7 +1418,7 @@
             "baseline_action": "review",
             "baseline_glyph": "🕰️",
             "baseline_text": "Stale PR — status or close",
-            "baseline_reason": "PR has sat 210 d (waited 210d) — ping for status/rebase or close if abandoned."
+            "baseline_reason": "PR has sat 211 d (waited 211d) — ping for status/rebase or close if abandoned."
           },
           {
             "number": 38,
@@ -2301,7 +2301,7 @@
     "microsoft/PowerToys": {
       "totals": {
         "open_issues": 52,
-        "open_prs": 21
+        "open_prs": 23
       },
       "category_counts": {
         "bug": 33,
@@ -2312,7 +2312,7 @@
         "Issue-Bug": 33,
         "Product-FancyZones": 8,
         "Needs-Team-Response": 45,
-        "Product-PowerToys Run": 6,
+        "Product-PowerToys Run": 8,
         "Idea-Enhancement": 14,
         "Run-Plugin": 4,
         "FancyZones-Editor": 1,
@@ -2349,14 +2349,14 @@
         "Area-GitHub workflow": 1,
         "Product-Shortcut Guide": 1,
         "Status-Reproducible": 1,
-        "Ready for review": 14,
+        "Ready for review": 16,
         "Product-Window Hopper": 1,
         "Product-Awake": 3,
         "Product-CursorHide": 1,
         "0.103": 1
       },
       "aging_buckets": {
-        "0-1d": 43,
+        "0-1d": 45,
         "2-7d": 1,
         "8-30d": 4,
         ">30d": 25
@@ -2365,10 +2365,10 @@
         "mode": "at_risk",
         "is_internal": false,
         "signals": {
-          "total": 73,
+          "total": 75,
           "issues": 52,
-          "prs": 21,
-          "community": 70,
+          "prs": 23,
+          "community": 72,
           "frustrated_blocked": 20,
           "frustrated_only": 14,
           "missed_reply": 16,
@@ -2376,7 +2376,7 @@
           "hi_score": 32,
           "hi_score_threshold": 6,
           "bugs": 34,
-          "actionable": 58,
+          "actionable": 59,
           "stale7d": 29
         },
         "headline": "⚠ Respond now — 20 frustrated/blocked; 32 high-priority (score ≥ 6; may overlap).",
@@ -2384,13 +2384,13 @@
       },
       "counts": {
         "triaged_issues": 52,
-        "triaged_prs": 21,
-        "window_active_issues": 51,
-        "window_active_prs": 57,
-        "backlog_open_issues": 6355,
-        "backlog_open_prs": 278,
+        "triaged_prs": 23,
+        "window_active_issues": 53,
+        "window_active_prs": 59,
+        "backlog_open_issues": 6354,
+        "backlog_open_prs": 277,
         "awaiting_reply_issues": 410,
-        "awaiting_reply_prs": 195,
+        "awaiting_reply_prs": 196,
         "awaiting_label": "Needs-Team-Response",
         "window_label": "Daily (24h)"
       },
@@ -2437,7 +2437,7 @@
             "comments": 1,
             "created_at": "2021-01-11T14:13:16Z",
             "updated_at": "2024-09-25T15:23:51Z",
-            "age_days": 813.0,
+            "age_days": 814.0,
             "triaged": true,
             "awaiting": true,
             "fix_ready": false,
@@ -2445,7 +2445,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "📣",
             "baseline_text": "We owe a team response — confirm & route to the FancyZones owner (FancyZones)",
-            "baseline_reason": "Bug flagged Needs-Team-Response and routed to FancyZones (waited 813d, 19 👍) — confirm it still repros on a current build and post the FancyZones owner's response the reporter is waiting on."
+            "baseline_reason": "Bug flagged Needs-Team-Response and routed to FancyZones (waited 814d, 19 👍) — confirm it still repros on a current build and post the FancyZones owner's response the reporter is waiting on."
           },
           {
             "number": 34597,
@@ -3381,7 +3381,7 @@
             "comments": 1,
             "created_at": "2023-12-10T16:04:20Z",
             "updated_at": "2025-08-22T17:02:01Z",
-            "age_days": 482.0,
+            "age_days": 483.0,
             "triaged": true,
             "awaiting": true,
             "fix_ready": false,
@@ -3389,7 +3389,7 @@
             "baseline_action": "reassess_stale",
             "baseline_glyph": "🗓️",
             "baseline_text": "Stale idea — decline or close for low demand (Image Resizer)",
-            "baseline_reason": "Old feature ask (Image Resizer) (waited 482d) with little/no demand — decline with rationale or close as stale; reopen if demand returns."
+            "baseline_reason": "Old feature ask (Image Resizer) (waited 483d) with little/no demand — decline with rationale or close as stale; reopen if demand returns."
           },
           {
             "number": 31541,
@@ -3408,7 +3408,7 @@
             "comments": 1,
             "created_at": "2024-02-22T15:12:42Z",
             "updated_at": "2026-04-18T16:04:14Z",
-            "age_days": 243.0,
+            "age_days": 244.0,
             "triaged": true,
             "awaiting": true,
             "fix_ready": false,
@@ -3416,7 +3416,7 @@
             "baseline_action": "reassess_stale",
             "baseline_glyph": "🗓️",
             "baseline_text": "No repro provided — close stale (Bug Report Tool)",
-            "baseline_reason": "Marked needs-repro (Bug Report Tool) (waited 243d) with no repro forthcoming — close as stale (reopen if a fresh repro arrives)."
+            "baseline_reason": "Marked needs-repro (Bug Report Tool) (waited 244d) with no repro forthcoming — close as stale (reopen if a fresh repro arrives)."
           }
         ],
         "prs": [
@@ -3558,7 +3558,7 @@
             "comments": 1,
             "created_at": "2026-10-17T16:15:49Z",
             "updated_at": "2026-10-17T16:16:07Z",
-            "age_days": 61.0,
+            "age_days": 62.0,
             "triaged": false,
             "awaiting": true,
             "is_draft": false,
@@ -3567,7 +3567,7 @@
             "baseline_action": "assign_reviewer",
             "baseline_glyph": "👤",
             "baseline_text": "Assign a domain reviewer (Command Palette)",
-            "baseline_reason": "PR (Command Palette) has waited 61 d for us (waited 61d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+            "baseline_reason": "PR (Command Palette) has waited 62 d for us (waited 62d) — assign the area owner as reviewer and get a decision, don't leave it generic."
           },
           {
             "number": 50418,
@@ -3696,6 +3696,58 @@
             "baseline_reason": "PR (Command Palette) has waited 51 d for us (waited 51d) — assign the area owner as reviewer and get a decision, don't leave it generic."
           },
           {
+            "number": 51760,
+            "title": "CmdPal: Apps (0): Prerequisites (1) - Fix provider command publication",
+            "url": "https://github.com/microsoft/PowerToys/pull/51760",
+            "kind": "pr",
+            "is_community": null,
+            "labels": [
+              "Product-Command Palette",
+              "CmdPal - All Apps",
+              "Ready for review"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-10-30T15:46:02Z",
+            "updated_at": "2026-10-30T16:57:21Z",
+            "age_days": 49.0,
+            "triaged": false,
+            "awaiting": true,
+            "is_draft": false,
+            "merge_state": "",
+            "review_decision": "REVIEW_REQUIRED",
+            "baseline_action": "assign_reviewer",
+            "baseline_glyph": "👤",
+            "baseline_text": "Assign a domain reviewer (Command Palette)",
+            "baseline_reason": "PR (Command Palette) has waited 49 d for us (waited 49d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+          },
+          {
+            "number": 51761,
+            "title": "CmdPal: Apps (0): Prerequisites (2) - Add icon theme and contrast context",
+            "url": "https://github.com/microsoft/PowerToys/pull/51761",
+            "kind": "pr",
+            "is_community": null,
+            "labels": [
+              "Product-Command Palette",
+              "CmdPal - All Apps",
+              "Ready for review"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-10-30T15:46:58Z",
+            "updated_at": "2026-10-30T16:57:04Z",
+            "age_days": 49.0,
+            "triaged": false,
+            "awaiting": true,
+            "is_draft": false,
+            "merge_state": "",
+            "review_decision": "",
+            "baseline_action": "assign_reviewer",
+            "baseline_glyph": "👤",
+            "baseline_text": "Assign a domain reviewer (Command Palette)",
+            "baseline_reason": "PR (Command Palette) has waited 49 d for us (waited 49d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+          },
+          {
             "number": 50982,
             "title": "CmdPal: Move global keyboard handling to a dedicated thread",
             "url": "https://github.com/microsoft/PowerToys/pull/50982",
@@ -3715,58 +3767,6 @@
             "is_draft": false,
             "merge_state": "",
             "review_decision": "REVIEW_REQUIRED",
-            "baseline_action": "assign_reviewer",
-            "baseline_glyph": "👤",
-            "baseline_text": "Assign a domain reviewer (Command Palette)",
-            "baseline_reason": "PR (Command Palette) has waited 48 d for us (waited 48d) — assign the area owner as reviewer and get a decision, don't leave it generic."
-          },
-          {
-            "number": 51760,
-            "title": "CmdPal: Apps (0): Prerequisites (1) - Fix provider command publication",
-            "url": "https://github.com/microsoft/PowerToys/pull/51760",
-            "kind": "pr",
-            "is_community": null,
-            "labels": [
-              "Product-Command Palette",
-              "CmdPal - All Apps",
-              "Ready for review"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-10-30T15:46:02Z",
-            "updated_at": "2026-10-30T16:57:21Z",
-            "age_days": 48.0,
-            "triaged": false,
-            "awaiting": true,
-            "is_draft": false,
-            "merge_state": "",
-            "review_decision": "REVIEW_REQUIRED",
-            "baseline_action": "assign_reviewer",
-            "baseline_glyph": "👤",
-            "baseline_text": "Assign a domain reviewer (Command Palette)",
-            "baseline_reason": "PR (Command Palette) has waited 48 d for us (waited 48d) — assign the area owner as reviewer and get a decision, don't leave it generic."
-          },
-          {
-            "number": 51761,
-            "title": "CmdPal: Apps (0): Prerequisites (2) - Add icon theme and contrast context",
-            "url": "https://github.com/microsoft/PowerToys/pull/51761",
-            "kind": "pr",
-            "is_community": null,
-            "labels": [
-              "Product-Command Palette",
-              "CmdPal - All Apps",
-              "Ready for review"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-10-30T15:46:58Z",
-            "updated_at": "2026-10-30T16:57:04Z",
-            "age_days": 48.0,
-            "triaged": false,
-            "awaiting": true,
-            "is_draft": false,
-            "merge_state": "",
-            "review_decision": "",
             "baseline_action": "assign_reviewer",
             "baseline_glyph": "👤",
             "baseline_text": "Assign a domain reviewer (Command Palette)",
@@ -4113,7 +4113,7 @@
             "comments": 1,
             "created_at": "2026-09-16T09:11:38Z",
             "updated_at": "2026-11-11T16:36:36Z",
-            "age_days": 36.0,
+            "age_days": 37.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -4122,7 +4122,7 @@
             "baseline_action": "assign_reviewer",
             "baseline_glyph": "👤",
             "baseline_text": "Assign a domain reviewer (Window Hopper)",
-            "baseline_reason": "PR (Window Hopper) has waited 36 d for us (waited 36d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+            "baseline_reason": "PR (Window Hopper) has waited 37 d for us (waited 37d) — assign the area owner as reviewer and get a decision, don't leave it generic."
           },
           {
             "number": 50776,
@@ -4262,7 +4262,7 @@
             "comments": 1,
             "created_at": "2026-10-09T14:13:10Z",
             "updated_at": "2026-11-15T15:41:36Z",
-            "age_days": 32.0,
+            "age_days": 33.0,
             "triaged": false,
             "awaiting": true,
             "is_draft": false,
@@ -4271,7 +4271,32 @@
             "baseline_action": "assign_reviewer",
             "baseline_glyph": "👤",
             "baseline_text": "Assign a domain reviewer (Build)",
-            "baseline_reason": "PR (Build) has waited 32 d for us (waited 32d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+            "baseline_reason": "PR (Build) has waited 33 d for us (waited 33d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+          },
+          {
+            "number": 51889,
+            "title": "CmdPal: Stop fallbacks from triggering unnecessary updates",
+            "url": "https://github.com/microsoft/PowerToys/pull/51889",
+            "kind": "pr",
+            "is_community": null,
+            "labels": [
+              "Product-Command Palette",
+              "Ready for review"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-11-03T16:27:06Z",
+            "updated_at": "2026-11-16T16:49:41Z",
+            "age_days": 32.0,
+            "triaged": false,
+            "awaiting": true,
+            "is_draft": false,
+            "merge_state": "",
+            "review_decision": "REVIEW_REQUIRED",
+            "baseline_action": "assign_reviewer",
+            "baseline_glyph": "👤",
+            "baseline_text": "Assign a domain reviewer (Command Palette)",
+            "baseline_reason": "PR (Command Palette) has waited 32 d for us (waited 32d) — assign the area owner as reviewer and get a decision, don't leave it generic."
           },
           {
             "number": 51791,
@@ -4297,31 +4322,6 @@
             "baseline_glyph": "👤",
             "baseline_text": "Assign a domain reviewer (Keyboard Manager)",
             "baseline_reason": "PR (Keyboard Manager) has waited 31 d for us (waited 31d) — assign the area owner as reviewer and get a decision, don't leave it generic."
-          },
-          {
-            "number": 51889,
-            "title": "CmdPal: Stop fallbacks from triggering unnecessary updates",
-            "url": "https://github.com/microsoft/PowerToys/pull/51889",
-            "kind": "pr",
-            "is_community": null,
-            "labels": [
-              "Product-Command Palette",
-              "Ready for review"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-11-03T16:27:06Z",
-            "updated_at": "2026-11-16T16:49:41Z",
-            "age_days": 31.0,
-            "triaged": false,
-            "awaiting": true,
-            "is_draft": false,
-            "merge_state": "",
-            "review_decision": "REVIEW_REQUIRED",
-            "baseline_action": "assign_reviewer",
-            "baseline_glyph": "👤",
-            "baseline_text": "Assign a domain reviewer (Command Palette)",
-            "baseline_reason": "PR (Command Palette) has waited 31 d for us (waited 31d) — assign the area owner as reviewer and get a decision, don't leave it generic."
           },
           {
             "number": 52126,
@@ -4418,7 +4418,7 @@
             "comments": 1,
             "created_at": "2026-11-21T04:32:40Z",
             "updated_at": "2026-11-21T15:43:45Z",
-            "age_days": 26.0,
+            "age_days": 27.0,
             "triaged": false,
             "awaiting": true,
             "is_draft": false,
@@ -4427,7 +4427,7 @@
             "baseline_action": "review",
             "baseline_glyph": "👀",
             "baseline_text": "Review this PR (PowerToys Run)",
-            "baseline_reason": "PR (PowerToys Run) (waited 26d) — review it."
+            "baseline_reason": "PR (PowerToys Run) (waited 27d) — review it."
           },
           {
             "number": 51435,
@@ -4456,13 +4456,13 @@
           }
         ],
         "awaiting_issues": 410,
-        "awaiting_prs": 160,
-        "backlog_issues": 6355,
-        "backlog_prs": 278,
+        "awaiting_prs": 162,
+        "backlog_issues": 6354,
+        "backlog_prs": 277,
         "issues_total": 410,
-        "prs_total": 195,
-        "listed_issues": 6355,
-        "listed_prs": 278,
+        "prs_total": 196,
+        "listed_issues": 6354,
+        "listed_prs": 277,
         "preview_count": 40,
         "has_more_issues": true,
         "has_more_prs": true,
@@ -4483,11 +4483,11 @@
           "count": 33
         },
         {
-          "topic": "Idea-Enhancement",
-          "count": 14
+          "topic": "Ready for review",
+          "count": 16
         },
         {
-          "topic": "Ready for review",
+          "topic": "Idea-Enhancement",
           "count": 14
         },
         {
@@ -4514,12 +4514,12 @@
       },
       "situation": {
         "mode": "steady",
-        "is_internal": true,
+        "is_internal": false,
         "signals": {
           "total": 4,
           "issues": 0,
           "prs": 4,
-          "community": 0,
+          "community": 4,
           "frustrated_blocked": 0,
           "frustrated_only": 0,
           "missed_reply": 0,
@@ -4602,7 +4602,7 @@
             "comments": 1,
             "created_at": "2026-05-21T14:16:27Z",
             "updated_at": "2026-05-21T14:16:27Z",
-            "age_days": 210.0,
+            "age_days": 211.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -4610,7 +4610,7 @@
             "baseline_action": "reassess_stale",
             "baseline_glyph": "🗓️",
             "baseline_text": "Ageing, unconfirmed bug — revalidate",
-            "baseline_reason": "Bug (waited 210d) sat 180+ days with no traction — re-test on a current build; request repro/logs or close stale if it no longer repros."
+            "baseline_reason": "Bug (waited 211d) sat 180+ days with no traction — re-test on a current build; request repro/logs or close stale if it no longer repros."
           },
           {
             "number": 97,
@@ -4625,7 +4625,7 @@
             "comments": 1,
             "created_at": "2026-05-27T17:02:17Z",
             "updated_at": "2026-05-27T17:04:50Z",
-            "age_days": 204.0,
+            "age_days": 205.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -4633,7 +4633,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "🗂️",
             "baseline_text": "Low-traction idea — park or decline",
-            "baseline_reason": "Feature ask (waited 204d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+            "baseline_reason": "Feature ask (waited 205d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
           },
           {
             "number": 98,
@@ -4648,7 +4648,7 @@
             "comments": 1,
             "created_at": "2026-05-27T17:02:30Z",
             "updated_at": "2026-05-27T17:02:30Z",
-            "age_days": 204.0,
+            "age_days": 205.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -4656,7 +4656,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "🗂️",
             "baseline_text": "Low-traction idea — park or decline",
-            "baseline_reason": "Feature ask (waited 204d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+            "baseline_reason": "Feature ask (waited 205d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
           },
           {
             "number": 99,
@@ -4671,7 +4671,7 @@
             "comments": 1,
             "created_at": "2026-05-27T17:02:32Z",
             "updated_at": "2026-05-27T17:02:32Z",
-            "age_days": 204.0,
+            "age_days": 205.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -4679,7 +4679,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "🗂️",
             "baseline_text": "Low-traction idea — park or decline",
-            "baseline_reason": "Feature ask (waited 204d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+            "baseline_reason": "Feature ask (waited 205d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
           },
           {
             "number": 100,
@@ -4694,7 +4694,7 @@
             "comments": 1,
             "created_at": "2026-05-27T17:02:34Z",
             "updated_at": "2026-05-27T17:02:34Z",
-            "age_days": 204.0,
+            "age_days": 205.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -4702,7 +4702,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "🗂️",
             "baseline_text": "Low-traction idea — park or decline",
-            "baseline_reason": "Feature ask (waited 204d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+            "baseline_reason": "Feature ask (waited 205d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
           },
           {
             "number": 102,
@@ -4717,7 +4717,7 @@
             "comments": 1,
             "created_at": "2026-05-27T17:02:38Z",
             "updated_at": "2026-05-27T17:02:38Z",
-            "age_days": 204.0,
+            "age_days": 205.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -4725,7 +4725,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "🗂️",
             "baseline_text": "Low-traction idea — park or decline",
-            "baseline_reason": "Feature ask (waited 204d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+            "baseline_reason": "Feature ask (waited 205d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
           },
           {
             "number": 119,
@@ -5067,8 +5067,8 @@
         "compose": 1
       },
       "aging_buckets": {
-        "0-1d": 19,
-        "2-7d": 2,
+        "0-1d": 18,
+        "2-7d": 3,
         "8-30d": 5,
         ">30d": 10
       },
@@ -5084,24 +5084,24 @@
           "frustrated_only": 0,
           "missed_reply": 11,
           "missed_reply_basis": "source missed_reply.qualifies; days_no_reply>=7 proxy",
-          "hi_score": 16,
+          "hi_score": 15,
           "hi_score_threshold": 6,
           "bugs": 10,
-          "actionable": 26,
+          "actionable": 25,
           "stale7d": 15
         },
-        "headline": "⚠ Respond now — 2 frustrated/blocked; 16 high-priority (score ≥ 6; may overlap).",
+        "headline": "⚠ Respond now — 2 frustrated/blocked; 15 high-priority (score ≥ 6; may overlap).",
         "recommendation": "Do these first."
       },
       "counts": {
         "triaged_issues": 14,
         "triaged_prs": 22,
         "window_active_issues": 18,
-        "window_active_prs": 16,
-        "backlog_open_issues": 900,
-        "backlog_open_prs": 85,
+        "window_active_prs": 19,
+        "backlog_open_issues": 899,
+        "backlog_open_prs": 88,
         "awaiting_reply_issues": 3,
-        "awaiting_reply_prs": 75,
+        "awaiting_reply_prs": 77,
         "awaiting_label": "needs-attention",
         "window_label": "Daily (24h)"
       },
@@ -5307,7 +5307,7 @@
             "comments": 1,
             "created_at": "2021-09-23T15:16:48Z",
             "updated_at": "2026-11-10T16:56:29Z",
-            "age_days": 37.0,
+            "age_days": 38.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -5315,7 +5315,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "💬",
             "baseline_text": "Confirm type (bug/feature) & route",
-            "baseline_reason": "Untyped report (waited 37d, 401 👍 high demand) — determine whether it's a bug (repro on a current build) or a feature (scope + decide), set the type label, and route to the owner."
+            "baseline_reason": "Untyped report (waited 38d, 401 👍 high demand) — determine whether it's a bug (repro on a current build) or a feature (scope + decide), set the type label, and route to the owner."
           },
           {
             "number": 2195,
@@ -5399,7 +5399,7 @@
             "comments": 1,
             "created_at": "2022-08-06T12:30:08Z",
             "updated_at": "2026-11-04T16:29:20Z",
-            "age_days": 43.0,
+            "age_days": 44.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -5407,7 +5407,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "💬",
             "baseline_text": "Confirm type (bug/feature) & route",
-            "baseline_reason": "Untyped report (waited 43d, 254 👍 high demand) — determine whether it's a bug (repro on a current build) or a feature (scope + decide), set the type label, and route to the owner."
+            "baseline_reason": "Untyped report (waited 44d, 254 👍 high demand) — determine whether it's a bug (repro on a current build) or a feature (scope + decide), set the type label, and route to the owner."
           },
           {
             "number": 40948,
@@ -5419,11 +5419,11 @@
               "feature",
               "wslc"
             ],
-            "up": 209,
+            "up": 210,
             "comments": 1,
             "created_at": "2026-06-29T23:24:23Z",
             "updated_at": "2026-12-17T15:36:49Z",
-            "age_days": 0.0,
+            "age_days": 1.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -5431,7 +5431,7 @@
             "baseline_action": "promote",
             "baseline_glyph": "⭐",
             "baseline_text": "High-demand feature — roadmap decision",
-            "baseline_reason": "Popular feature ask (new, 209 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
+            "baseline_reason": "Popular feature ask (waited 1d, 210 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
           },
           {
             "number": 5836,
@@ -5493,7 +5493,7 @@
             "comments": 1,
             "created_at": "2020-02-16T14:24:01Z",
             "updated_at": "2026-11-15T14:41:13Z",
-            "age_days": 32.0,
+            "age_days": 33.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -5501,7 +5501,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "💬",
             "baseline_text": "Confirm on current build & route",
-            "baseline_reason": "Bug (waited 32d, 191 👍 high demand) — acknowledge, confirm it still repros on a current build, and route to the area owner."
+            "baseline_reason": "Bug (waited 33d, 191 👍 high demand) — acknowledge, confirm it still repros on a current build, and route to the area owner."
           },
           {
             "number": 4609,
@@ -5518,7 +5518,7 @@
             "comments": 1,
             "created_at": "2019-10-21T05:43:54Z",
             "updated_at": "2026-11-10T16:56:30Z",
-            "age_days": 37.0,
+            "age_days": 38.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -5526,7 +5526,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "💬",
             "baseline_text": "Confirm on current build & route",
-            "baseline_reason": "Bug (waited 37d, 158 👍 high demand) — acknowledge, confirm it still repros on a current build, and route to the area owner."
+            "baseline_reason": "Bug (waited 38d, 158 👍 high demand) — acknowledge, confirm it still repros on a current build, and route to the area owner."
           },
           {
             "number": 4103,
@@ -5747,7 +5747,7 @@
             "comments": 1,
             "created_at": "2022-11-29T22:12:49Z",
             "updated_at": "2026-07-28T16:18:53Z",
-            "age_days": 142.0,
+            "age_days": 143.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -5755,7 +5755,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "💬",
             "baseline_text": "Confirm type (bug/feature) & route",
-            "baseline_reason": "Untyped report (waited 142d, 71 👍 high demand) — determine whether it's a bug (repro on a current build) or a feature (scope + decide), set the type label, and route to the owner."
+            "baseline_reason": "Untyped report (waited 143d, 71 👍 high demand) — determine whether it's a bug (repro on a current build) or a feature (scope + decide), set the type label, and route to the owner."
           },
           {
             "number": 242,
@@ -5861,7 +5861,7 @@
             "comments": 1,
             "created_at": "2024-02-21T08:52:41Z",
             "updated_at": "2026-12-16T15:04:41Z",
-            "age_days": 1.0,
+            "age_days": 2.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -5869,7 +5869,7 @@
             "baseline_action": "promote",
             "baseline_glyph": "⭐",
             "baseline_text": "High-demand feature — roadmap decision",
-            "baseline_reason": "Popular feature ask (waited 1d, 52 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
+            "baseline_reason": "Popular feature ask (waited 2d, 52 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
           },
           {
             "number": 5178,
@@ -5932,7 +5932,7 @@
             "comments": 1,
             "created_at": "2026-07-02T07:20:50Z",
             "updated_at": "2026-11-03T15:07:30Z",
-            "age_days": 44.0,
+            "age_days": 45.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -5940,7 +5940,7 @@
             "baseline_action": "promote",
             "baseline_glyph": "⭐",
             "baseline_text": "High-demand feature — roadmap decision",
-            "baseline_reason": "Popular feature ask (waited 44d, 46 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
+            "baseline_reason": "Popular feature ask (waited 45d, 46 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
           },
           {
             "number": 8655,
@@ -5976,7 +5976,7 @@
             "comments": 1,
             "created_at": "2023-08-10T11:50:00Z",
             "updated_at": "2026-11-20T15:58:50Z",
-            "age_days": 27.0,
+            "age_days": 28.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -5984,7 +5984,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "💬",
             "baseline_text": "Confirm on current build & route",
-            "baseline_reason": "Bug (waited 27d, 44 👍 high demand) — acknowledge, confirm it still repros on a current build, and route to the area owner."
+            "baseline_reason": "Bug (waited 28d, 44 👍 high demand) — acknowledge, confirm it still repros on a current build, and route to the area owner."
           },
           {
             "number": 5895,
@@ -6000,7 +6000,7 @@
             "comments": 1,
             "created_at": "2020-09-10T09:07:27Z",
             "updated_at": "2026-01-02T15:58:18Z",
-            "age_days": 349.0,
+            "age_days": 350.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -6008,7 +6008,7 @@
             "baseline_action": "escalate",
             "baseline_glyph": "🚨",
             "baseline_text": "Escalate — crash/reliability",
-            "baseline_reason": "Crash/reliability issue (waited 349d, 42 👍 high demand) — get repro+logs if missing, confirm severity, and route to the area owner urgently."
+            "baseline_reason": "Crash/reliability issue (waited 350d, 42 👍 high demand) — get repro+logs if missing, confirm severity, and route to the area owner urgently."
           },
           {
             "number": 6460,
@@ -6071,7 +6071,7 @@
             "comments": 1,
             "created_at": "2026-02-27T21:05:28Z",
             "updated_at": "2026-07-21T17:03:29Z",
-            "age_days": 149.0,
+            "age_days": 150.0,
             "triaged": false,
             "awaiting": true,
             "is_draft": false,
@@ -6080,7 +6080,7 @@
             "baseline_action": "review",
             "baseline_glyph": "🕰️",
             "baseline_text": "Stale PR — status or close",
-            "baseline_reason": "PR has sat 149 d (waited 149d) — ping for status/rebase or close if abandoned."
+            "baseline_reason": "PR has sat 150 d (waited 150d) — ping for status/rebase or close if abandoned."
           },
           {
             "number": 41385,
@@ -6339,7 +6339,7 @@
             "comments": 1,
             "created_at": "2026-10-31T21:33:43Z",
             "updated_at": "2026-11-04T16:31:45Z",
-            "age_days": 43.0,
+            "age_days": 44.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -6348,7 +6348,7 @@
             "baseline_action": "assign_reviewer",
             "baseline_glyph": "👤",
             "baseline_text": "Assign a domain reviewer",
-            "baseline_reason": "PR has waited 43 d for us (waited 43d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+            "baseline_reason": "PR has waited 44 d for us (waited 44d) — assign the area owner as reviewer and get a decision, don't leave it generic."
           },
           {
             "number": 41342,
@@ -6584,7 +6584,7 @@
             "comments": 1,
             "created_at": "2026-10-20T12:47:59Z",
             "updated_at": "2026-11-22T16:10:55Z",
-            "age_days": 25.0,
+            "age_days": 26.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -6593,7 +6593,7 @@
             "baseline_action": "review",
             "baseline_glyph": "👀",
             "baseline_text": "Review this PR",
-            "baseline_reason": "PR (waited 25d) — review it."
+            "baseline_reason": "PR (waited 26d) — review it."
           },
           {
             "number": 41914,
@@ -6694,7 +6694,7 @@
             "comments": 1,
             "created_at": "2026-10-23T08:17:23Z",
             "updated_at": "2026-12-02T14:37:32Z",
-            "age_days": 15.0,
+            "age_days": 16.0,
             "triaged": false,
             "awaiting": true,
             "is_draft": false,
@@ -6703,7 +6703,7 @@
             "baseline_action": "review",
             "baseline_glyph": "👀",
             "baseline_text": "Review this PR",
-            "baseline_reason": "PR (waited 15d) — review it."
+            "baseline_reason": "PR (waited 16d) — review it."
           },
           {
             "number": 41690,
@@ -6784,7 +6784,7 @@
             "comments": 1,
             "created_at": "2026-12-05T16:36:03Z",
             "updated_at": "2026-12-05T16:45:44Z",
-            "age_days": 12.0,
+            "age_days": 13.0,
             "triaged": false,
             "awaiting": true,
             "is_draft": false,
@@ -6793,7 +6793,7 @@
             "baseline_action": "review",
             "baseline_glyph": "👀",
             "baseline_text": "Review this PR",
-            "baseline_reason": "PR (waited 12d) — review it."
+            "baseline_reason": "PR (waited 13d) — review it."
           },
           {
             "number": 42333,
@@ -6862,28 +6862,6 @@
             "baseline_reason": "PR (waited 8d) — review it."
           },
           {
-            "number": 42315,
-            "title": "Select the OpenVMM backend and port OpenVMM test infrastructure",
-            "url": "https://github.com/microsoft/WSL/pull/42315",
-            "kind": "pr",
-            "is_community": null,
-            "labels": [],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-11-20T17:45:57Z",
-            "updated_at": "2026-12-10T23:32:12Z",
-            "age_days": 7.0,
-            "triaged": false,
-            "awaiting": true,
-            "is_draft": false,
-            "merge_state": "",
-            "review_decision": "REVIEW_REQUIRED",
-            "baseline_action": "review",
-            "baseline_glyph": "👀",
-            "baseline_text": "Review this PR",
-            "baseline_reason": "PR (waited 7d) — review it."
-          },
-          {
             "number": 42364,
             "title": "Forward Ctrl+C and Ctrl+Break to the Linux process as SIGINT",
             "url": "https://github.com/microsoft/WSL/pull/42364",
@@ -6894,6 +6872,28 @@
             "comments": 1,
             "created_at": "2026-11-26T00:40:35Z",
             "updated_at": "2026-12-10T14:26:47Z",
+            "age_days": 8.0,
+            "triaged": false,
+            "awaiting": true,
+            "is_draft": false,
+            "merge_state": "",
+            "review_decision": "REVIEW_REQUIRED",
+            "baseline_action": "review",
+            "baseline_glyph": "👀",
+            "baseline_text": "Review this PR",
+            "baseline_reason": "PR (waited 8d) — review it."
+          },
+          {
+            "number": 42315,
+            "title": "Select the OpenVMM backend and port OpenVMM test infrastructure",
+            "url": "https://github.com/microsoft/WSL/pull/42315",
+            "kind": "pr",
+            "is_community": null,
+            "labels": [],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-11-20T17:45:57Z",
+            "updated_at": "2026-12-10T23:32:12Z",
             "age_days": 7.0,
             "triaged": false,
             "awaiting": true,
@@ -6929,13 +6929,13 @@
           }
         ],
         "awaiting_issues": 3,
-        "awaiting_prs": 54,
-        "backlog_issues": 900,
-        "backlog_prs": 85,
+        "awaiting_prs": 56,
+        "backlog_issues": 899,
+        "backlog_prs": 88,
         "issues_total": 3,
-        "prs_total": 75,
-        "listed_issues": 900,
-        "listed_prs": 85,
+        "prs_total": 77,
+        "listed_issues": 899,
+        "listed_prs": 88,
         "preview_count": 40,
         "has_more_issues": true,
         "has_more_prs": true,
@@ -7110,7 +7110,7 @@
             "comments": 1,
             "created_at": "2021-10-21T17:08:48Z",
             "updated_at": "2026-06-04T16:21:48Z",
-            "age_days": 196.0,
+            "age_days": 197.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -7118,7 +7118,7 @@
             "baseline_action": "promote",
             "baseline_glyph": "⭐",
             "baseline_text": "High-demand feature — roadmap decision",
-            "baseline_reason": "Popular feature ask (waited 196d, 71 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
+            "baseline_reason": "Popular feature ask (waited 197d, 71 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
           },
           {
             "number": 9,
@@ -7180,7 +7180,7 @@
             "comments": 1,
             "created_at": "2023-11-25T05:31:13Z",
             "updated_at": "2025-05-30T15:11:15Z",
-            "age_days": 566.0,
+            "age_days": 567.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -7188,7 +7188,7 @@
             "baseline_action": "reassess_stale",
             "baseline_glyph": "🗓️",
             "baseline_text": "Old unconfirmed bug — revalidate or close stale",
-            "baseline_reason": "Old bug (waited 566d, 46 👍 high demand) with little activity — re-test on a current build; route only if it still repros, else close as stale."
+            "baseline_reason": "Old bug (waited 567d, 46 👍 high demand) with little activity — re-test on a current build; route only if it still repros, else close as stale."
           },
           {
             "number": 158,
@@ -7226,7 +7226,7 @@
             "comments": 1,
             "created_at": "2021-06-14T14:44:41Z",
             "updated_at": "2026-10-09T15:12:35Z",
-            "age_days": 69.0,
+            "age_days": 70.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -7234,7 +7234,7 @@
             "baseline_action": "promote",
             "baseline_glyph": "⭐",
             "baseline_text": "High-demand feature — roadmap decision",
-            "baseline_reason": "Popular feature ask (waited 69d, 41 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
+            "baseline_reason": "Popular feature ask (waited 70d, 41 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
           },
           {
             "number": 1130,
@@ -7249,7 +7249,7 @@
             "comments": 1,
             "created_at": "2023-10-27T05:39:51Z",
             "updated_at": "2024-03-05T16:34:14Z",
-            "age_days": 1017.0,
+            "age_days": 1018.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -7257,7 +7257,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "💬",
             "baseline_text": "Confirm type (bug/feature) & route",
-            "baseline_reason": "Untyped report (waited 1017d, 39 👍 high demand) — determine whether it's a bug (repro on a current build) or a feature (scope + decide), set the type label, and route to the owner."
+            "baseline_reason": "Untyped report (waited 1018d, 39 👍 high demand) — determine whether it's a bug (repro on a current build) or a feature (scope + decide), set the type label, and route to the owner."
           },
           {
             "number": 96,
@@ -7296,7 +7296,7 @@
             "comments": 1,
             "created_at": "2021-04-26T02:16:10Z",
             "updated_at": "2022-08-13T15:21:54Z",
-            "age_days": 1587.0,
+            "age_days": 1588.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -7304,7 +7304,7 @@
             "baseline_action": "promote",
             "baseline_glyph": "⭐",
             "baseline_text": "High-demand feature — roadmap decision",
-            "baseline_reason": "Popular feature ask (waited 1587d, 34 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
+            "baseline_reason": "Popular feature ask (waited 1588d, 34 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
           },
           {
             "number": 446,
@@ -7580,7 +7580,7 @@
             "comments": 1,
             "created_at": "2022-10-16T06:52:46Z",
             "updated_at": "2025-07-11T16:44:47Z",
-            "age_days": 524.0,
+            "age_days": 525.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -7588,7 +7588,7 @@
             "baseline_action": "promote",
             "baseline_glyph": "⭐",
             "baseline_text": "High-demand feature — roadmap decision",
-            "baseline_reason": "Popular feature ask (waited 524d, 21 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
+            "baseline_reason": "Popular feature ask (waited 525d, 21 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
           },
           {
             "number": 426,
@@ -7650,7 +7650,7 @@
             "comments": 1,
             "created_at": "2022-11-28T21:32:19Z",
             "updated_at": "2025-08-18T15:07:46Z",
-            "age_days": 486.0,
+            "age_days": 487.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -7658,7 +7658,7 @@
             "baseline_action": "reassess_stale",
             "baseline_glyph": "🗓️",
             "baseline_text": "Old unconfirmed bug — revalidate or close stale",
-            "baseline_reason": "Old bug (waited 486d, 20 👍 high demand) with little activity — re-test on a current build; route only if it still repros, else close as stale."
+            "baseline_reason": "Old bug (waited 487d, 20 👍 high demand) with little activity — re-test on a current build; route only if it still repros, else close as stale."
           },
           {
             "number": 643,
@@ -7674,7 +7674,7 @@
             "comments": 1,
             "created_at": "2022-01-25T19:20:57Z",
             "updated_at": "2024-01-09T15:31:55Z",
-            "age_days": 1073.0,
+            "age_days": 1074.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -7682,7 +7682,7 @@
             "baseline_action": "escalate",
             "baseline_glyph": "🚨",
             "baseline_text": "Escalate — crash/reliability",
-            "baseline_reason": "Crash/reliability issue (waited 1073d, 19 👍) — get repro+logs if missing, confirm severity, and route to the area owner urgently."
+            "baseline_reason": "Crash/reliability issue (waited 1074d, 19 👍) — get repro+logs if missing, confirm severity, and route to the area owner urgently."
           },
           {
             "number": 959,
@@ -7982,7 +7982,7 @@
             "comments": 1,
             "created_at": "2023-11-08T18:35:27Z",
             "updated_at": "2026-05-17T14:34:38Z",
-            "age_days": 214.0,
+            "age_days": 215.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -7991,7 +7991,7 @@
             "baseline_action": "review",
             "baseline_glyph": "🔐",
             "baseline_text": "Permission-sensitive review",
-            "baseline_reason": "PR changes file modes/permissions (waited 214d) — review the security impact carefully + owner sign-off."
+            "baseline_reason": "PR changes file modes/permissions (waited 215d) — review the security impact carefully + owner sign-off."
           },
           {
             "number": 1333,
@@ -8006,7 +8006,7 @@
             "comments": 1,
             "created_at": "2025-05-12T15:27:35Z",
             "updated_at": "2026-05-17T14:34:40Z",
-            "age_days": 214.0,
+            "age_days": 215.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -8015,7 +8015,7 @@
             "baseline_action": "review",
             "baseline_glyph": "🔐",
             "baseline_text": "Permission-sensitive review",
-            "baseline_reason": "PR changes file modes/permissions (waited 214d) — review the security impact carefully + owner sign-off."
+            "baseline_reason": "PR changes file modes/permissions (waited 215d) — review the security impact carefully + owner sign-off."
           },
           {
             "number": 1426,
@@ -8030,7 +8030,7 @@
             "comments": 1,
             "created_at": "2026-03-08T05:52:49Z",
             "updated_at": "2026-05-17T14:35:39Z",
-            "age_days": 214.0,
+            "age_days": 215.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -8039,7 +8039,31 @@
             "baseline_action": "review",
             "baseline_glyph": "🕰️",
             "baseline_text": "Stale PR — status or close",
-            "baseline_reason": "PR has sat 214 d (waited 214d) — ping for status/rebase or close if abandoned."
+            "baseline_reason": "PR has sat 215 d (waited 215d) — ping for status/rebase or close if abandoned."
+          },
+          {
+            "number": 1450,
+            "title": "Add community triage infrastructure: CI lint, stale bot, CODEOWNERS, docs",
+            "url": "https://github.com/microsoft/wslg/pull/1450",
+            "kind": "pr",
+            "is_community": null,
+            "labels": [
+              "documentation"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-05-17T14:33:01Z",
+            "updated_at": "2026-05-18T15:39:17Z",
+            "age_days": 214.0,
+            "triaged": true,
+            "awaiting": true,
+            "is_draft": false,
+            "merge_state": "",
+            "review_decision": "REVIEW_REQUIRED",
+            "baseline_action": "assign_reviewer",
+            "baseline_glyph": "🌐",
+            "baseline_text": "Route to docs/localization owner",
+            "baseline_reason": "Docs/localization PR (waited 214d) — route to the docs/localization owner for a domain review, not a generic pass."
           },
           {
             "number": 1436,
@@ -8078,30 +8102,6 @@
             "comments": 1,
             "created_at": "2026-05-15T19:42:56Z",
             "updated_at": "2026-05-18T20:13:19Z",
-            "age_days": 213.0,
-            "triaged": true,
-            "awaiting": true,
-            "is_draft": false,
-            "merge_state": "",
-            "review_decision": "REVIEW_REQUIRED",
-            "baseline_action": "assign_reviewer",
-            "baseline_glyph": "🌐",
-            "baseline_text": "Route to docs/localization owner",
-            "baseline_reason": "Docs/localization PR (waited 213d) — route to the docs/localization owner for a domain review, not a generic pass."
-          },
-          {
-            "number": 1450,
-            "title": "Add community triage infrastructure: CI lint, stale bot, CODEOWNERS, docs",
-            "url": "https://github.com/microsoft/wslg/pull/1450",
-            "kind": "pr",
-            "is_community": null,
-            "labels": [
-              "documentation"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-05-17T14:33:01Z",
-            "updated_at": "2026-05-18T15:39:17Z",
             "age_days": 213.0,
             "triaged": true,
             "awaiting": true,
@@ -8161,6 +8161,54 @@
             "baseline_reason": "PR has sat 208 d (waited 208d) — ping for status/rebase or close if abandoned."
           },
           {
+            "number": 1413,
+            "title": "Align Weston debuginfo paths with 14.0.2 metadata",
+            "url": "https://github.com/microsoft/wslg/pull/1413",
+            "kind": "pr",
+            "is_community": null,
+            "labels": [
+              "documentation"
+            ],
+            "up": 1,
+            "comments": 1,
+            "created_at": "2026-01-20T01:11:29Z",
+            "updated_at": "2026-05-26T14:12:18Z",
+            "age_days": 206.0,
+            "triaged": true,
+            "awaiting": true,
+            "is_draft": false,
+            "merge_state": "",
+            "review_decision": "REVIEW_REQUIRED",
+            "baseline_action": "assign_reviewer",
+            "baseline_glyph": "🌐",
+            "baseline_text": "Route to docs/localization owner",
+            "baseline_reason": "Docs/localization PR (waited 206d) — route to the docs/localization owner for a domain review, not a generic pass."
+          },
+          {
+            "number": 1419,
+            "title": "Update Mesa sourcing",
+            "url": "https://github.com/microsoft/wslg/pull/1419",
+            "kind": "pr",
+            "is_community": null,
+            "labels": [
+              "GPU"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-01-29T01:07:52Z",
+            "updated_at": "2026-05-26T14:12:35Z",
+            "age_days": 206.0,
+            "triaged": true,
+            "awaiting": true,
+            "is_draft": false,
+            "merge_state": "",
+            "review_decision": "REVIEW_REQUIRED",
+            "baseline_action": "review",
+            "baseline_glyph": "🕰️",
+            "baseline_text": "Stale PR — status or close",
+            "baseline_reason": "PR has sat 206 d (waited 206d) — ping for status/rebase or close if abandoned."
+          },
+          {
             "number": 1422,
             "title": "Fix X11 socket sticky bit setup",
             "url": "https://github.com/microsoft/wslg/pull/1422",
@@ -8185,54 +8233,6 @@
             "baseline_reason": "PR changes file modes/permissions (waited 206d) — review the security impact carefully + owner sign-off."
           },
           {
-            "number": 1413,
-            "title": "Align Weston debuginfo paths with 14.0.2 metadata",
-            "url": "https://github.com/microsoft/wslg/pull/1413",
-            "kind": "pr",
-            "is_community": null,
-            "labels": [
-              "documentation"
-            ],
-            "up": 1,
-            "comments": 1,
-            "created_at": "2026-01-20T01:11:29Z",
-            "updated_at": "2026-05-26T14:12:18Z",
-            "age_days": 205.0,
-            "triaged": true,
-            "awaiting": true,
-            "is_draft": false,
-            "merge_state": "",
-            "review_decision": "REVIEW_REQUIRED",
-            "baseline_action": "assign_reviewer",
-            "baseline_glyph": "🌐",
-            "baseline_text": "Route to docs/localization owner",
-            "baseline_reason": "Docs/localization PR (waited 205d) — route to the docs/localization owner for a domain review, not a generic pass."
-          },
-          {
-            "number": 1419,
-            "title": "Update Mesa sourcing",
-            "url": "https://github.com/microsoft/wslg/pull/1419",
-            "kind": "pr",
-            "is_community": null,
-            "labels": [
-              "GPU"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-01-29T01:07:52Z",
-            "updated_at": "2026-05-26T14:12:35Z",
-            "age_days": 205.0,
-            "triaged": true,
-            "awaiting": true,
-            "is_draft": false,
-            "merge_state": "",
-            "review_decision": "REVIEW_REQUIRED",
-            "baseline_action": "review",
-            "baseline_glyph": "🕰️",
-            "baseline_text": "Stale PR — status or close",
-            "baseline_reason": "PR has sat 205 d (waited 205d) — ping for status/rebase or close if abandoned."
-          },
-          {
             "number": 1453,
             "title": "vendor: bump DirectX-Headers v1.619.1 and mesa 24.0.1",
             "url": "https://github.com/microsoft/wslg/pull/1453",
@@ -8243,7 +8243,7 @@
             "comments": 1,
             "created_at": "2026-05-19T15:27:47Z",
             "updated_at": "2026-06-08T15:47:15Z",
-            "age_days": 192.0,
+            "age_days": 193.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -8252,7 +8252,7 @@
             "baseline_action": "review",
             "baseline_glyph": "📦",
             "baseline_text": "Dependency PR — check CI & merge/close",
-            "baseline_reason": "Dependency bump (waited 192d) — verify CI + changelog risk, then merge or close."
+            "baseline_reason": "Dependency bump (waited 193d) — verify CI + changelog risk, then merge or close."
           },
           {
             "number": 1472,
@@ -8333,7 +8333,7 @@
             "up": 0,
             "comments": 1,
             "created_at": "2026-12-16T22:59:46Z",
-            "updated_at": "2026-12-17T15:11:22Z",
+            "updated_at": "2026-12-17T21:16:13Z",
             "age_days": 0.0,
             "triaged": true,
             "awaiting": true,
@@ -8446,12 +8446,12 @@
       "count": 33
     },
     {
-      "topic": "Needs-Tag-Fix",
-      "count": 15
+      "topic": "Ready for review",
+      "count": 16
     },
     {
-      "topic": "Idea-Enhancement",
-      "count": 14
+      "topic": "Needs-Tag-Fix",
+      "count": 15
     }
   ],
   "issues": [
@@ -8507,12 +8507,12 @@
       "classification_type": "build",
       "next_action_glyph": "👀",
       "next_action": "needs_review",
-      "next_action_reason": "GitHub marks review as required; all 24 checks succeed, but no reviewer is requested. Path history suggests @lei9444 at low confidence. Dependabot is a bot, so no contributor reply is due.",
+      "next_action_reason": "GitHub marks review as required; all checks succeed but no reviewer is requested. This is a Dependabot bot PR, so no contributor reply is due.",
       "suggested_labels": [],
       "suggested_reply": "",
-      "suggested_owner": "lei9444",
-      "owner_evidence": "No repository CODEOWNERS was found at .github/CODEOWNERS, CODEOWNERS, or docs/CODEOWNERS (all returned 404).; Recent history of samples/js/electron-share-ui/package-lock.json includes lei9444's 2026-12-05 commit 20c13...",
-      "owner_fallback_reason": "No repository CODEOWNERS was found at .github/CODEOWNERS, CODEOWNERS, or docs/CODEOWNERS (all returned 404).; Recent history of samples/js/electron-share-ui/package-lock.json includes lei9444's 2026-12-05 commit 20c13...",
+      "suggested_owner": "",
+      "owner_evidence": "No repository CODEOWNERS was found at .github/CODEOWNERS, CODEOWNERS, or docs/CODEOWNERS.; GitHub identifies the PR author as a bot; no human reviewer is requested or has submitted a review.",
+      "owner_fallback_reason": "No repository CODEOWNERS was found at .github/CODEOWNERS, CODEOWNERS, or docs/CODEOWNERS.; GitHub identifies the PR author as a bot; no human reviewer is requested or has submitted a review.",
       "owner_kind": "reviewer",
       "current_labels": [
         "dependencies",
@@ -8520,7 +8520,7 @@
       ],
       "updated_at": "2026-12-16T05:01:27Z",
       "priority_age_days": 2.0,
-      "days_awaiting": 1.5,
+      "days_awaiting": 1.7,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "BLOCKED",
       "pr_review_decision": "REVIEW_REQUIRED",
@@ -8578,17 +8578,17 @@
       "classification_type": "feature",
       "next_action_glyph": "👀",
       "next_action": "needs_review",
-      "next_action_reason": "GitHub marks review as required; no reviewer is requested or review submitted. CI succeeds and there are no open review threads. No eligible reviewer is evidenced, so route for team review rather than naming an owner.",
+      "next_action_reason": "Large internal PR has no requested reviewer or submitted review; CI succeeds, merge state is BLOCKED solely pending review. Route for team review; no individual reviewer is evidenced.",
       "suggested_labels": [],
       "suggested_reply": "",
       "suggested_owner": "",
-      "owner_evidence": "No repository CODEOWNERS was found at .github/CODEOWNERS, CODEOWNERS, or docs/CODEOWNERS (all returned 404).; Recent history for tools/dynwinrt-codegen/src/codegen/win32/model.rs, bindings/py/src/win32_io.rs, and tool...",
-      "owner_fallback_reason": "No repository CODEOWNERS was found at .github/CODEOWNERS, CODEOWNERS, or docs/CODEOWNERS (all returned 404).; Recent history for tools/dynwinrt-codegen/src/codegen/win32/model.rs, bindings/py/src/win32_io.rs, and tool...",
+      "owner_evidence": "No repository CODEOWNERS was found at .github/CODEOWNERS, CODEOWNERS, or docs/CODEOWNERS.; Skipped reviewer selection: author is Microsoft-associated (MEMBER), so the community-PR reviewer suggestion flow does not app...",
+      "owner_fallback_reason": "No repository CODEOWNERS was found at .github/CODEOWNERS, CODEOWNERS, or docs/CODEOWNERS.; Skipped reviewer selection: author is Microsoft-associated (MEMBER), so the community-PR reviewer suggestion flow does not app...",
       "owner_kind": "reviewer",
       "current_labels": [],
       "updated_at": "2026-12-17T15:51:09Z",
-      "priority_age_days": 0.0,
-      "days_awaiting": 0.2,
+      "priority_age_days": 1.0,
+      "days_awaiting": 0.3,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "BLOCKED",
       "pr_review_decision": "REVIEW_REQUIRED",
@@ -8612,17 +8612,17 @@
       "classification_type": "feature",
       "next_action_glyph": "✅",
       "next_action": "no_action",
-      "next_action_reason": "New internal PR caught by the window; GitHub shows no reviewDecision, no reviewer request, no open threads, and successful checks, so no specific owed action is evidenced yet.",
+      "next_action_reason": "New internal PR caught by the window; GitHub shows no formal review-required state, reviewer request, open thread, or CI failure, so no specific owed action is evidenced.",
       "suggested_labels": [],
       "suggested_reply": "",
       "suggested_owner": "",
-      "owner_evidence": "No repository CODEOWNERS was found at .github/CODEOWNERS, CODEOWNERS, or docs/CODEOWNERS (all returned 404).; Recent sample README history showed lei9444, the PR author; the author cannot be suggested, and no other el...",
-      "owner_fallback_reason": "No repository CODEOWNERS was found at .github/CODEOWNERS, CODEOWNERS, or docs/CODEOWNERS (all returned 404).; Recent sample README history showed lei9444, the PR author; the author cannot be suggested, and no other el...",
+      "owner_evidence": "No repository CODEOWNERS was found at .github/CODEOWNERS, CODEOWNERS, or docs/CODEOWNERS.; Skipped reviewer selection: author is Microsoft-associated (MEMBER), so community reviewer suggestion does not apply.; GitHub ...",
+      "owner_fallback_reason": "No repository CODEOWNERS was found at .github/CODEOWNERS, CODEOWNERS, or docs/CODEOWNERS.; Skipped reviewer selection: author is Microsoft-associated (MEMBER), so community reviewer suggestion does not apply.; GitHub ...",
       "owner_kind": "reviewer",
       "current_labels": [],
       "updated_at": "2026-12-17T15:49:46Z",
-      "priority_age_days": 0.0,
-      "days_awaiting": 0.0,
+      "priority_age_days": 1.0,
+      "days_awaiting": 0.3,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "CLEAN",
       "pr_review_decision": "",
@@ -9850,7 +9850,7 @@
       "priority_age_days": 1.0,
       "days_awaiting": 0.0,
       "aging_basis": "PR days_since_update",
-      "pr_merge_state": "UNKNOWN",
+      "pr_merge_state": "BLOCKED",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "SUCCESS",
       "pr_failing_jobs": [],
@@ -11447,9 +11447,9 @@
       "next_action_reason": "Windows search finds LibreOffice while Command Palette screenshots do not; later commenter reports a workaround.",
       "suggested_labels": [],
       "suggested_reply": "Thanks @CoooolRaoul for sharing that searching through the apps command made the missing Chrome shortcuts appear. The earlier LibreOffice report and bug report are already attached; the team should check whether this workaround also applies there.",
-      "suggested_owner": "",
-      "owner_evidence": "No verified area-owner, similar closing PR and path-history evidence chain.",
-      "owner_fallback_reason": "No verified area-owner, similar closing PR and path-history evidence chain.",
+      "suggested_owner": "zadjii-msft",
+      "owner_evidence": "PowerToys .github/CODEOWNERS maps /src/modules/cmdpal to @zadjii-msft; the issue concerns Command Palette.",
+      "owner_fallback_reason": "PowerToys .github/CODEOWNERS maps /src/modules/cmdpal to @zadjii-msft; the issue concerns Command Palette.",
       "owner_kind": "assignee",
       "current_labels": [
         "Issue-Bug",
@@ -11560,9 +11560,9 @@
       "next_action_reason": "Dock performance widgets show question marks or inconsistent values in screenshots.",
       "suggested_labels": [],
       "suggested_reply": "Thanks @seapigindustries-lab for the version and hardware details. The screenshots and earlier follow-ups show missing or inconsistent performance values; the team should investigate those existing reports.",
-      "suggested_owner": "",
-      "owner_evidence": "No verified area-owner, similar closing PR and path-history evidence chain.",
-      "owner_fallback_reason": "No verified area-owner, similar closing PR and path-history evidence chain.",
+      "suggested_owner": "zadjii-msft",
+      "owner_evidence": "PowerToys .github/CODEOWNERS maps /src/modules/cmdpal to @zadjii-msft; the issue concerns Command Palette.",
+      "owner_fallback_reason": "PowerToys .github/CODEOWNERS maps /src/modules/cmdpal to @zadjii-msft; the issue concerns Command Palette.",
       "owner_kind": "assignee",
       "current_labels": [
         "Issue-Bug",
@@ -11600,9 +11600,9 @@
       "next_action_reason": "The author clarified that padding and spacing remain rough after the animation change; that follow-up needs a response.",
       "suggested_labels": [],
       "suggested_reply": "Thanks for clarifying that spacing and padding still feel rough, particularly in the bottom dock. We'll review that separately from the animation change.",
-      "suggested_owner": "",
-      "owner_evidence": "No corroborated area-owner and past-fix evidence.",
-      "owner_fallback_reason": "No corroborated area-owner and past-fix evidence.",
+      "suggested_owner": "zadjii-msft",
+      "owner_evidence": "PowerToys .github/CODEOWNERS maps /src/modules/cmdpal to @zadjii-msft; the issue concerns Command Palette.",
+      "owner_fallback_reason": "PowerToys .github/CODEOWNERS maps /src/modules/cmdpal to @zadjii-msft; the issue concerns Command Palette.",
       "owner_kind": "assignee",
       "current_labels": [
         "Idea-Enhancement",
@@ -11877,7 +11877,7 @@
         "Product-Window Hopper"
       ],
       "updated_at": "2026-11-11T16:36:36Z",
-      "priority_age_days": 36.0,
+      "priority_age_days": 37.0,
       "days_awaiting": 85.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "BLOCKED",
@@ -11913,7 +11913,7 @@
         "Product-FancyZones"
       ],
       "updated_at": "2026-09-17T16:39:37Z",
-      "priority_age_days": 91.0,
+      "priority_age_days": 92.0,
       "days_awaiting": 0.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "UNKNOWN",
@@ -11985,7 +11985,7 @@
         "Product-General"
       ],
       "updated_at": "2026-09-18T14:13:28Z",
-      "priority_age_days": 90.0,
+      "priority_age_days": 91.0,
       "days_awaiting": 0.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "CONFLICTING",
@@ -12134,7 +12134,7 @@
         "Product-FancyZones"
       ],
       "updated_at": "2026-10-05T14:28:51Z",
-      "priority_age_days": 73.0,
+      "priority_age_days": 74.0,
       "days_awaiting": 0.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "UNKNOWN",
@@ -12694,21 +12694,21 @@
       "severity": "none",
       "sentiment": "",
       "classification_type": "feature",
-      "next_action_glyph": "👀",
-      "next_action": "needs_review",
-      "next_action_reason": "New community PowerRename timestamp-token PR needs review.",
+      "next_action_glyph": "✅",
+      "next_action": "no_action",
+      "next_action_reason": "The latest state is settled: the maintainer asked the contributor to wait for feature approval; the author agreed. Do not send a review ping yet.",
       "suggested_labels": [],
-      "suggested_reply": "Thanks @class-Avirup. The PowerRename timestamp-token proposal is awaiting a maintainer review.",
+      "suggested_reply": "",
       "suggested_owner": "",
-      "owner_evidence": "No verified area-owner and history evidence chain.",
-      "owner_fallback_reason": "No verified area-owner and history evidence chain.",
+      "owner_evidence": "No PowerRename owner evidence; the latest maintainer reply explicitly asked the contributor to wait for feature approval, and the author agreed.",
+      "owner_fallback_reason": "No PowerRename owner evidence; the latest maintainer reply explicitly asked the contributor to wait for feature approval, and the author agreed.",
       "owner_kind": "reviewer",
       "current_labels": [
         "Product-PowerRename",
         "Ready for review"
       ],
-      "updated_at": "2026-12-17T04:56:18Z",
-      "priority_age_days": 1.0,
+      "updated_at": "2026-12-17T17:25:51Z",
+      "priority_age_days": 0.0,
       "days_awaiting": 0.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "BLOCKED",
@@ -12875,6 +12875,80 @@
       "pr_latest_human_review": ""
     },
     {
+      "repo": "microsoft/PowerToys",
+      "number": 52928,
+      "title": "[PT Run][TimeDate] Show the RFC1123 result in UTC",
+      "url": "https://github.com/microsoft/PowerToys/pull/52928",
+      "kind": "pr",
+      "category": "bug-fix",
+      "days_no_reply": 0,
+      "missed_reply": false,
+      "is_community": true,
+      "score": 5.0,
+      "severity": "bug",
+      "sentiment": "",
+      "classification_type": "bug-fix",
+      "next_action_glyph": "👀",
+      "next_action": "needs_review",
+      "next_action_reason": "All checks pass and the author supplied time-zone validation; the PR is marked ready, with no review request or area-specific owner evidence.",
+      "suggested_labels": [],
+      "suggested_reply": "Thanks @rahulhansraj-repo for documenting the time-zone case and tests. Could a PowerToys Run maintainer review whether the RFC1123 result is consistently converted to UTC across local time zones?",
+      "suggested_owner": "",
+      "owner_evidence": "No verified area-specific individual owner/reviewer was found in PowerToys .github/CODEOWNERS or confirmed history.",
+      "owner_fallback_reason": "No verified area-specific individual owner/reviewer was found in PowerToys .github/CODEOWNERS or confirmed history.",
+      "owner_kind": "reviewer",
+      "current_labels": [
+        "Product-PowerToys Run",
+        "Ready for review"
+      ],
+      "updated_at": "2026-12-17T15:30:15Z",
+      "priority_age_days": 1.0,
+      "days_awaiting": 0.0,
+      "aging_basis": "PR days_since_update",
+      "pr_merge_state": "UNKNOWN",
+      "pr_review_decision": "REVIEW_REQUIRED",
+      "pr_ci_rollup": "SUCCESS",
+      "pr_failing_jobs": [],
+      "pr_latest_human_review": ""
+    },
+    {
+      "repo": "microsoft/PowerToys",
+      "number": 52929,
+      "title": "[PT Run][History] Skip history entries whose plugin is not loaded",
+      "url": "https://github.com/microsoft/PowerToys/pull/52929",
+      "kind": "pr",
+      "category": "bug-fix",
+      "days_no_reply": 0,
+      "missed_reply": false,
+      "is_community": true,
+      "score": 5.0,
+      "severity": "bug",
+      "sentiment": "",
+      "classification_type": "bug-fix",
+      "next_action_glyph": "👀",
+      "next_action": "needs_review",
+      "next_action_reason": "The fix skips only entries whose plugin is unavailable and includes a regression test; checks pass, but no reviewer is requested.",
+      "suggested_labels": [],
+      "suggested_reply": "Thanks @rahulhansraj-repo for the regression test and explanation. Could a PowerToys Run maintainer review whether history skips only unloaded-plugin entries while preserving valid results?",
+      "suggested_owner": "",
+      "owner_evidence": "No verified area-specific individual owner/reviewer was found in PowerToys .github/CODEOWNERS or confirmed history.",
+      "owner_fallback_reason": "No verified area-specific individual owner/reviewer was found in PowerToys .github/CODEOWNERS or confirmed history.",
+      "owner_kind": "reviewer",
+      "current_labels": [
+        "Product-PowerToys Run",
+        "Ready for review"
+      ],
+      "updated_at": "2026-12-17T15:35:03Z",
+      "priority_age_days": 1.0,
+      "days_awaiting": 0.0,
+      "aging_basis": "PR days_since_update",
+      "pr_merge_state": "UNKNOWN",
+      "pr_review_decision": "REVIEW_REQUIRED",
+      "pr_ci_rollup": "SUCCESS",
+      "pr_failing_jobs": [],
+      "pr_latest_human_review": ""
+    },
+    {
       "repo": "microsoft/win-dev-skills",
       "number": 225,
       "title": "ci(deps): bump github/codeql-action/analyze from 4.39.4 to 4.39.5",
@@ -12883,22 +12957,22 @@
       "category": "build",
       "days_no_reply": 0,
       "missed_reply": false,
-      "is_community": false,
-      "score": 2.0,
+      "is_community": true,
+      "score": 3.0,
       "severity": "none",
       "sentiment": "",
       "classification_type": "build",
       "next_action_glyph": "🔴",
       "next_action": "fix_ci",
-      "next_action_reason": "Investigate the failing Analyze (actions) check; reviewDecision remains REVIEW_REQUIRED and no team review is recorded.",
+      "next_action_reason": "Investigate the failing Analyze (actions) check; reviewDecision remains REVIEW_REQUIRED.",
       "suggested_labels": [
         "dependencies",
         "github-actions"
       ],
       "suggested_reply": "",
-      "suggested_owner": "",
-      "owner_evidence": "CODEOWNERS default and /.github/workflows/ assign nmetulev, azchohfi, and niels9001; all three are already requested reviewers.; No submitted reviews or unresolved review threads; no additional reviewer evidence beyon...",
-      "owner_fallback_reason": "CODEOWNERS default and /.github/workflows/ assign nmetulev, azchohfi, and niels9001; all three are already requested reviewers.; No submitted reviews or unresolved review threads; no additional reviewer evidence beyon...",
+      "suggested_owner": "nmetulev, azchohfi, niels9001",
+      "owner_evidence": "CODEOWNERS assigns these maintainers to /.github/workflows/ and the repository default.; All three are already requested reviewers; no review has been submitted.",
+      "owner_fallback_reason": "CODEOWNERS assigns these maintainers to /.github/workflows/ and the repository default.; All three are already requested reviewers; no review has been submitted.",
       "owner_kind": "reviewer",
       "current_labels": [],
       "updated_at": "2026-12-07T22:05:12Z",
@@ -12922,22 +12996,22 @@
       "category": "build",
       "days_no_reply": 0,
       "missed_reply": false,
-      "is_community": false,
-      "score": 2.0,
+      "is_community": true,
+      "score": 3.0,
       "severity": "none",
       "sentiment": "",
       "classification_type": "build",
       "next_action_glyph": "🔴",
       "next_action": "fix_ci",
-      "next_action_reason": "Investigate the failing Analyze (actions) check; reviewDecision remains REVIEW_REQUIRED and no team review is recorded.",
+      "next_action_reason": "Investigate the failing Analyze (actions) check; reviewDecision remains REVIEW_REQUIRED.",
       "suggested_labels": [
         "dependencies",
         "github-actions"
       ],
       "suggested_reply": "",
-      "suggested_owner": "",
-      "owner_evidence": "CODEOWNERS default and /.github/workflows/ assign nmetulev, azchohfi, and niels9001; all three are already requested reviewers.; No submitted reviews or unresolved review threads; no additional reviewer evidence beyon...",
-      "owner_fallback_reason": "CODEOWNERS default and /.github/workflows/ assign nmetulev, azchohfi, and niels9001; all three are already requested reviewers.; No submitted reviews or unresolved review threads; no additional reviewer evidence beyon...",
+      "suggested_owner": "nmetulev, azchohfi, niels9001",
+      "owner_evidence": "CODEOWNERS assigns these maintainers to /.github/workflows/ and the repository default.; All three are already requested reviewers; no review has been submitted.",
+      "owner_fallback_reason": "CODEOWNERS assigns these maintainers to /.github/workflows/ and the repository default.; All three are already requested reviewers; no review has been submitted.",
       "owner_kind": "reviewer",
       "current_labels": [],
       "updated_at": "2026-12-07T22:05:17Z",
@@ -12961,7 +13035,7 @@
       "category": "build",
       "days_no_reply": 0,
       "missed_reply": false,
-      "is_community": false,
+      "is_community": true,
       "score": 2.0,
       "severity": "none",
       "sentiment": "",
@@ -12973,10 +13047,10 @@
         "dependencies",
         "github-actions"
       ],
-      "suggested_reply": "",
-      "suggested_owner": "",
-      "owner_evidence": "CODEOWNERS default and /.github/workflows/ assign nmetulev, azchohfi, and niels9001; all three are already requested reviewers.; No submitted reviews or unresolved review threads; no additional reviewer evidence beyon...",
-      "owner_fallback_reason": "CODEOWNERS default and /.github/workflows/ assign nmetulev, azchohfi, and niels9001; all three are already requested reviewers.; No submitted reviews or unresolved review threads; no additional reviewer evidence beyon...",
+      "suggested_reply": "Hi @nmetulev, @azchohfi, and @niels9001 — this Dependabot update is still awaiting review. All reported checks are passing or neutral; could one of you take a look?",
+      "suggested_owner": "nmetulev, azchohfi, niels9001",
+      "owner_evidence": "CODEOWNERS assigns these maintainers to /.github/workflows/ and the repository default.; All three are already requested reviewers; no review has been submitted.",
+      "owner_fallback_reason": "CODEOWNERS assigns these maintainers to /.github/workflows/ and the repository default.; All three are already requested reviewers; no review has been submitted.",
       "owner_kind": "reviewer",
       "current_labels": [],
       "updated_at": "2026-12-14T22:05:02Z",
@@ -12998,21 +13072,21 @@
       "category": "build",
       "days_no_reply": 0,
       "missed_reply": false,
-      "is_community": false,
+      "is_community": true,
       "score": 3.0,
       "severity": "none",
       "sentiment": "",
       "classification_type": "build",
       "next_action_glyph": "👀",
       "next_action": "needs_review",
-      "next_action_reason": "Requested CODEOWNERS review remains outstanding; inspect the substantial lockfile update. Checks passed or were neutral.",
+      "next_action_reason": "Requested CODEOWNERS review remains outstanding; inspect the substantial lockfile update. No failing checks are reported.",
       "suggested_labels": [
         "dependencies"
       ],
-      "suggested_reply": "",
-      "suggested_owner": "",
-      "owner_evidence": "CODEOWNERS default and /scripts/ assign nmetulev, azchohfi, and niels9001; all three are already requested reviewers.; No submitted reviews or unresolved review threads; no additional reviewer evidence beyond the alre...",
-      "owner_fallback_reason": "CODEOWNERS default and /scripts/ assign nmetulev, azchohfi, and niels9001; all three are already requested reviewers.; No submitted reviews or unresolved review threads; no additional reviewer evidence beyond the alre...",
+      "suggested_reply": "Hi @nmetulev, @azchohfi, and @niels9001 — this Dependabot update is still awaiting review. All reported checks are passing or neutral; could one of you review the package and lockfile update?",
+      "suggested_owner": "nmetulev, azchohfi, niels9001",
+      "owner_evidence": "CODEOWNERS assigns these maintainers to /scripts/ and the repository default.; All three are already requested reviewers; no review has been submitted.",
+      "owner_fallback_reason": "CODEOWNERS assigns these maintainers to /scripts/ and the repository default.; All three are already requested reviewers; no review has been submitted.",
       "owner_kind": "reviewer",
       "current_labels": [],
       "updated_at": "2026-12-14T22:06:53Z",
@@ -13069,7 +13143,7 @@
       "url": "https://github.com/microsoft/WSL/issues/12508",
       "kind": "issue",
       "category": "bug",
-      "days_no_reply": 78,
+      "days_no_reply": 79,
       "missed_reply": true,
       "is_community": true,
       "score": 8.0,
@@ -13092,8 +13166,8 @@
         "needs-attention"
       ],
       "updated_at": "2026-09-29T13:57:09Z",
-      "priority_age_days": 78.0,
-      "days_awaiting": 78.0,
+      "priority_age_days": 79.0,
+      "days_awaiting": 79.0,
       "aging_basis": "issue days_no_reply",
       "pr_merge_state": "",
       "pr_review_decision": "",
@@ -13108,7 +13182,7 @@
       "url": "https://github.com/microsoft/WSL/issues/12702",
       "kind": "issue",
       "category": "bug",
-      "days_no_reply": 278,
+      "days_no_reply": 279,
       "missed_reply": true,
       "is_community": true,
       "score": 9.0,
@@ -13132,8 +13206,8 @@
         "needs-attention"
       ],
       "updated_at": "2026-03-13T14:02:14Z",
-      "priority_age_days": 278.0,
-      "days_awaiting": 278.0,
+      "priority_age_days": 279.0,
+      "days_awaiting": 279.0,
       "aging_basis": "issue days_no_reply",
       "pr_merge_state": "",
       "pr_review_decision": "",
@@ -13326,25 +13400,25 @@
       "days_no_reply": 0,
       "missed_reply": false,
       "is_community": true,
-      "score": 6.0,
+      "score": 5.0,
       "severity": "bug",
       "sentiment": "",
       "classification_type": "bug-fix",
-      "next_action_glyph": "🔄",
-      "next_action": "needs_rebase",
-      "next_action_reason": "GitHub reports DIRTY. It is still a draft, so resolve the merge conflict and mark ready only when prepared for review; the requested reviewer has not responded.",
+      "next_action_glyph": "👀",
+      "next_action": "needs_review",
+      "next_action_reason": "The assigned human reviewer has not revisited the nested install-path cleanup finding for 24 days; the PR remains review-required with green CI.",
       "suggested_labels": [],
-      "suggested_reply": "",
+      "suggested_reply": "@benhillis — community PR #41628 remains review-required. Please re-check the nested install-path cleanup finding: a failed import can leave parent directories behind when only the final location is removed.",
       "suggested_owner": "benhillis",
-      "owner_evidence": "benhillis is the currently requested reviewer.; CODEOWNERS default owner is @microsoft/wsl-reviewers for installer paths.",
-      "owner_fallback_reason": "benhillis is the currently requested reviewer.; CODEOWNERS default owner is @microsoft/wsl-reviewers for installer paths.",
+      "owner_evidence": "The live PR review request names @benhillis.; CODEOWNERS default rule * covers src/windows/common/WslInstall.cpp; no additional individual reviewer is inferred.",
+      "owner_fallback_reason": "The live PR review request names @benhillis.; CODEOWNERS default rule * covers src/windows/common/WslInstall.cpp; no additional individual reviewer is inferred.",
       "owner_kind": "reviewer",
       "current_labels": [],
       "updated_at": "2026-09-16T20:58:22Z",
       "priority_age_days": 92.0,
-      "days_awaiting": 90.0,
+      "days_awaiting": 25.0,
       "aging_basis": "PR days_since_update",
-      "pr_merge_state": "DIRTY",
+      "pr_merge_state": "UNKNOWN",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "SUCCESS",
       "pr_failing_jobs": [],
@@ -13789,7 +13863,7 @@
       "owner_kind": "reviewer",
       "current_labels": [],
       "updated_at": "2026-12-16T16:11:50Z",
-      "priority_age_days": 1.0,
+      "priority_age_days": 2.0,
       "days_awaiting": 0.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "UNKNOWN",
@@ -13904,7 +13978,7 @@
       ],
       "updated_at": "2026-12-16T18:18:05Z",
       "priority_age_days": 0.0,
-      "days_awaiting": 0.0,
+      "days_awaiting": 1.0,
       "aging_basis": "issue days_no_reply",
       "pr_merge_state": "",
       "pr_review_decision": "",
@@ -14023,7 +14097,7 @@
       ],
       "updated_at": "2026-12-17T03:23:30Z",
       "priority_age_days": 0.0,
-      "days_awaiting": 0.0,
+      "days_awaiting": 1.0,
       "aging_basis": "issue days_no_reply",
       "pr_merge_state": "",
       "pr_review_decision": "",
@@ -14092,7 +14166,7 @@
       "owner_kind": "reviewer",
       "current_labels": [],
       "updated_at": "2026-12-17T16:09:31Z",
-      "priority_age_days": 0.0,
+      "priority_age_days": 1.0,
       "days_awaiting": 0.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "MERGEABLE",
@@ -14149,13 +14223,13 @@
       "severity": "crash",
       "sentiment": "neutral",
       "classification_type": "bug",
-      "next_action_glyph": "❓",
-      "next_action": "request_info",
-      "next_action_reason": "The diagnostic bot found no logs.etl in the attached archive. Ask only for a valid collect-wsl-logs.ps1 archive; the reproduction and 0x80070570 error are already present.",
+      "next_action_glyph": "✅",
+      "next_action": "no_action",
+      "next_action_reason": "The latest human reply says the evidence will be forwarded to internal teams. The diagnostic bot already identified the missing archive files, so do not repeat that request before the team follows up.",
       "suggested_labels": [
         "needs-author-feedback"
       ],
-      "suggested_reply": "Thanks @rckormos — the attached `WSL-VHDX-compaction-evidence.zip` was processed, but the diagnostic check reports that `logs.etl` is missing (as are `appxpackage.txt` and `optional-components.txt`). Could you rerun [collect-wsl-logs.ps1](https://github.com/Microsoft/WSL/blob/master/diagnostics/collect-wsl-logs.ps1) as Administrator and attach the resulting archive? The reproduction notes and `0x80070570` error are already here, so no need to resend those.",
+      "suggested_reply": "",
       "suggested_owner": "",
       "owner_evidence": "skipped: CODEOWNERS provides the default team @microsoft/wsl-reviewers; no individual owner is verified.; skipped: No WSL ownership table is available in this repository context.; skipped: The prescribed git-log evide...",
       "owner_fallback_reason": "skipped: CODEOWNERS provides the default team @microsoft/wsl-reviewers; no individual owner is verified.; skipped: No WSL ownership table is available in this repository context.; skipped: The prescribed git-log evide...",
@@ -14309,7 +14383,7 @@
         "feature",
         "needs-author-feedback"
       ],
-      "updated_at": "2026-12-17T17:15:36Z",
+      "updated_at": "2026-12-17T17:40:00Z",
       "priority_age_days": 0.0,
       "days_awaiting": 0.0,
       "aging_basis": "issue days_no_reply",
@@ -14383,7 +14457,7 @@
         "bug"
       ],
       "updated_at": "2026-05-17T14:34:38Z",
-      "priority_age_days": 214.0,
+      "priority_age_days": 215.0,
       "days_awaiting": 124.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "BLOCKED",
@@ -14636,7 +14710,7 @@
         "enhancement"
       ],
       "updated_at": "2026-05-17T14:35:39Z",
-      "priority_age_days": 214.0,
+      "priority_age_days": 215.0,
       "days_awaiting": 0.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "MERGEABLE",
@@ -14744,7 +14818,7 @@
         "documentation"
       ],
       "updated_at": "2026-05-18T15:39:17Z",
-      "priority_age_days": 213.0,
+      "priority_age_days": 214.0,
       "days_awaiting": 123.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "BLOCKED",
@@ -14814,7 +14888,7 @@
       "owner_kind": "reviewer",
       "current_labels": [],
       "updated_at": "2026-06-08T15:47:15Z",
-      "priority_age_days": 192.0,
+      "priority_age_days": 193.0,
       "days_awaiting": 102.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "BLOCKED",
@@ -15093,7 +15167,7 @@
       "owner_kind": "reviewer",
       "current_labels": [],
       "updated_at": "2026-12-17T15:11:22Z",
-      "priority_age_days": 0.0,
+      "priority_age_days": 1.0,
       "days_awaiting": 0.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "BLOCKED",
