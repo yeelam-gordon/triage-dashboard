@@ -1,6 +1,6 @@
 {
   "repo": "microsoft/intelligent-terminal",
-  "generated_at": "2026-12-19T08:59:30Z",
+  "generated_at": "2026-12-19T11:51:58Z",
   "awaiting_label": "Needs-Triage",
   "awaiting_issues": 50,
   "awaiting_prs": 69,
@@ -147,7 +147,7 @@
       "comments": 1,
       "created_at": "2026-08-28T06:45:16Z",
       "updated_at": "2026-09-01T06:14:45Z",
-      "age_days": 109.0,
+      "age_days": 110.0,
       "triaged": false,
       "awaiting": true,
       "fix_ready": false,
@@ -155,7 +155,7 @@
       "baseline_action": "request_info",
       "baseline_glyph": "🩺",
       "baseline_text": "Confirm crash — get repro/logs & route",
-      "baseline_reason": "Crash report (waited 109d) with no priority signal yet — get exact repro + logs/dumps, confirm severity, then route to the area owner."
+      "baseline_reason": "Crash report (waited 110d) with no priority signal yet — get exact repro + logs/dumps, confirm severity, then route to the area owner."
     },
     {
       "number": 782,
@@ -519,7 +519,7 @@
       "comments": 1,
       "created_at": "2026-09-30T02:15:33Z",
       "updated_at": "2026-09-30T06:04:27Z",
-      "age_days": 80.0,
+      "age_days": 81.0,
       "triaged": false,
       "awaiting": true,
       "fix_ready": false,
@@ -527,7 +527,7 @@
       "baseline_action": "request_info",
       "baseline_glyph": "❓",
       "baseline_text": "Request exact repro, version & logs",
-      "baseline_reason": "Bug (waited 80d) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
+      "baseline_reason": "Bug (waited 81d) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
     },
     {
       "number": 1209,
@@ -955,7 +955,7 @@
       "comments": 1,
       "created_at": "2026-12-15T06:14:15Z",
       "updated_at": "2026-12-15T06:14:40Z",
-      "age_days": 4.0,
+      "age_days": 5.0,
       "triaged": false,
       "awaiting": true,
       "fix_ready": false,
@@ -963,7 +963,7 @@
       "baseline_action": "label_only",
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
-      "baseline_reason": "Wrong/missing tags (waited 4d) — correct them, then route."
+      "baseline_reason": "Wrong/missing tags (waited 5d) — correct them, then route."
     },
     {
       "number": 1501,
@@ -1014,6 +1014,31 @@
       "baseline_reason": "Wrong/missing tags (waited 4d) — correct them, then route."
     },
     {
+      "number": 1396,
+      "title": "[aw] Detection Runs",
+      "url": "https://github.com/microsoft/intelligent-terminal/issues/1396",
+      "kind": "issue",
+      "is_community": null,
+      "labels": [
+        "Needs-Triage",
+        "Needs-Tag-Fix",
+        "agentic-workflows"
+      ],
+      "up": 0,
+      "comments": 1,
+      "created_at": "2026-11-13T02:23:21Z",
+      "updated_at": "2026-12-17T06:38:57Z",
+      "age_days": 3.0,
+      "triaged": false,
+      "awaiting": true,
+      "fix_ready": false,
+      "build_candidate": false,
+      "baseline_action": "label_only",
+      "baseline_glyph": "🏷️",
+      "baseline_text": "Fix the labels / tags",
+      "baseline_reason": "Wrong/missing tags (waited 3d) — correct them, then route."
+    },
+    {
       "number": 1507,
       "title": "Policy watcher reloads all settings when unrelated keys change under HKLM\\Software\\Policies\\Microsoft",
       "url": "https://github.com/microsoft/intelligent-terminal/issues/1507",
@@ -1062,29 +1087,28 @@
       "baseline_reason": "Wrong/missing tags (waited 3d) — correct them, then route."
     },
     {
-      "number": 1396,
-      "title": "[aw] Detection Runs",
-      "url": "https://github.com/microsoft/intelligent-terminal/issues/1396",
+      "number": 1411,
+      "title": "Crash (Windows.UI.Xaml.dll 0xc000027b) clicking the \"...\" item of the right-click context menu with text selected in the agent pane",
+      "url": "https://github.com/microsoft/intelligent-terminal/issues/1411",
       "kind": "issue",
       "is_community": null,
       "labels": [
         "Needs-Triage",
-        "Needs-Tag-Fix",
-        "agentic-workflows"
+        "Needs-Tag-Fix"
       ],
       "up": 0,
       "comments": 1,
-      "created_at": "2026-11-13T02:23:21Z",
-      "updated_at": "2026-12-17T06:38:57Z",
+      "created_at": "2026-11-14T23:14:05Z",
+      "updated_at": "2026-12-18T06:52:27Z",
       "age_days": 2.0,
       "triaged": false,
       "awaiting": true,
       "fix_ready": false,
       "build_candidate": false,
-      "baseline_action": "label_only",
-      "baseline_glyph": "🏷️",
-      "baseline_text": "Fix the labels / tags",
-      "baseline_reason": "Wrong/missing tags (waited 2d) — correct them, then route."
+      "baseline_action": "request_info",
+      "baseline_glyph": "🩺",
+      "baseline_text": "Confirm crash — get repro/logs & route",
+      "baseline_reason": "Crash report (waited 2d) with no priority signal yet — get exact repro + logs/dumps, confirm severity, then route to the area owner."
     },
     {
       "number": 1517,
@@ -1134,30 +1158,6 @@
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
       "baseline_reason": "Wrong/missing tags (waited 2d) — correct them, then route."
-    },
-    {
-      "number": 1411,
-      "title": "Crash (Windows.UI.Xaml.dll 0xc000027b) clicking the \"...\" item of the right-click context menu with text selected in the agent pane",
-      "url": "https://github.com/microsoft/intelligent-terminal/issues/1411",
-      "kind": "issue",
-      "is_community": null,
-      "labels": [
-        "Needs-Triage",
-        "Needs-Tag-Fix"
-      ],
-      "up": 0,
-      "comments": 1,
-      "created_at": "2026-11-14T23:14:05Z",
-      "updated_at": "2026-12-18T06:52:27Z",
-      "age_days": 1.0,
-      "triaged": false,
-      "awaiting": true,
-      "fix_ready": false,
-      "build_candidate": false,
-      "baseline_action": "request_info",
-      "baseline_glyph": "🩺",
-      "baseline_text": "Confirm crash — get repro/logs & route",
-      "baseline_reason": "Crash report (waited 1d) with no priority signal yet — get exact repro + logs/dumps, confirm severity, then route to the area owner."
     },
     {
       "number": 1523,
@@ -1460,7 +1460,7 @@
       "comments": 1,
       "created_at": "2026-06-19T03:41:39Z",
       "updated_at": "2026-09-22T06:30:32Z",
-      "age_days": 88.0,
+      "age_days": 89.0,
       "triaged": false,
       "awaiting": false,
       "fix_ready": false,
@@ -1468,7 +1468,7 @@
       "baseline_action": "label_only",
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
-      "baseline_reason": "Wrong/missing tags (waited 88d) — correct them, then route."
+      "baseline_reason": "Wrong/missing tags (waited 89d) — correct them, then route."
     },
     {
       "number": 193,
@@ -1598,6 +1598,30 @@
       "comments": 1,
       "created_at": "2026-06-03T12:49:59Z",
       "updated_at": "2026-08-24T23:55:12Z",
+      "age_days": 117.0,
+      "triaged": false,
+      "awaiting": false,
+      "fix_ready": false,
+      "build_candidate": false,
+      "baseline_action": "label_only",
+      "baseline_glyph": "🏷️",
+      "baseline_text": "Fix the labels / tags",
+      "baseline_reason": "Wrong/missing tags (waited 117d) — correct them, then route."
+    },
+    {
+      "number": 259,
+      "title": "Agent not detecting error in Oh My Posh",
+      "url": "https://github.com/microsoft/intelligent-terminal/issues/259",
+      "kind": "issue",
+      "is_community": null,
+      "labels": [
+        "Issue-Bug",
+        "Needs-Tag-Fix"
+      ],
+      "up": 0,
+      "comments": 1,
+      "created_at": "2026-06-09T11:21:44Z",
+      "updated_at": "2026-08-25T05:40:41Z",
       "age_days": 117.0,
       "triaged": false,
       "awaiting": false,
@@ -1972,30 +1996,6 @@
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
       "baseline_reason": "Wrong/missing tags (waited 117d) — correct them, then route."
-    },
-    {
-      "number": 259,
-      "title": "Agent not detecting error in Oh My Posh",
-      "url": "https://github.com/microsoft/intelligent-terminal/issues/259",
-      "kind": "issue",
-      "is_community": null,
-      "labels": [
-        "Issue-Bug",
-        "Needs-Tag-Fix"
-      ],
-      "up": 0,
-      "comments": 1,
-      "created_at": "2026-06-09T11:21:44Z",
-      "updated_at": "2026-08-25T05:40:41Z",
-      "age_days": 116.0,
-      "triaged": false,
-      "awaiting": false,
-      "fix_ready": false,
-      "build_candidate": false,
-      "baseline_action": "label_only",
-      "baseline_glyph": "🏷️",
-      "baseline_text": "Fix the labels / tags",
-      "baseline_reason": "Wrong/missing tags (waited 116d) — correct them, then route."
     },
     {
       "number": 263,
@@ -2374,7 +2374,7 @@
       "comments": 1,
       "created_at": "2026-07-09T08:20:31Z",
       "updated_at": "2026-07-15T06:17:58Z",
-      "age_days": 157.0,
+      "age_days": 158.0,
       "triaged": false,
       "awaiting": true,
       "is_draft": false,
@@ -2383,7 +2383,7 @@
       "baseline_action": "review",
       "baseline_glyph": "🕰️",
       "baseline_text": "Stale PR — status or close",
-      "baseline_reason": "PR has sat 157 d (waited 157d) — ping for status/rebase or close if abandoned."
+      "baseline_reason": "PR has sat 158 d (waited 158d) — ping for status/rebase or close if abandoned."
     },
     {
       "number": 441,
@@ -2506,7 +2506,7 @@
       "comments": 1,
       "created_at": "2026-07-18T07:49:56Z",
       "updated_at": "2026-08-05T06:57:09Z",
-      "age_days": 136.0,
+      "age_days": 137.0,
       "triaged": false,
       "awaiting": true,
       "is_draft": false,
@@ -2515,7 +2515,7 @@
       "baseline_action": "review",
       "baseline_glyph": "🕰️",
       "baseline_text": "Stale PR — status or close",
-      "baseline_reason": "PR has sat 136 d (waited 136d) — ping for status/rebase or close if abandoned."
+      "baseline_reason": "PR has sat 137 d (waited 137d) — ping for status/rebase or close if abandoned."
     },
     {
       "number": 548,
@@ -2572,7 +2572,7 @@
       "comments": 1,
       "created_at": "2026-08-06T06:06:40Z",
       "updated_at": "2026-08-06T06:10:46Z",
-      "age_days": 135.0,
+      "age_days": 136.0,
       "triaged": false,
       "awaiting": true,
       "is_draft": false,
@@ -2581,7 +2581,7 @@
       "baseline_action": "review",
       "baseline_glyph": "🕰️",
       "baseline_text": "Stale PR — status or close",
-      "baseline_reason": "PR has sat 135 d (waited 135d) — ping for status/rebase or close if abandoned."
+      "baseline_reason": "PR has sat 136 d (waited 136d) — ping for status/rebase or close if abandoned."
     },
     {
       "number": 553,
@@ -2594,7 +2594,7 @@
       "comments": 1,
       "created_at": "2026-08-06T06:08:05Z",
       "updated_at": "2026-08-06T06:13:56Z",
-      "age_days": 135.0,
+      "age_days": 136.0,
       "triaged": false,
       "awaiting": true,
       "is_draft": false,
@@ -2603,7 +2603,7 @@
       "baseline_action": "review",
       "baseline_glyph": "🕰️",
       "baseline_text": "Stale PR — status or close",
-      "baseline_reason": "PR has sat 135 d (waited 135d) — ping for status/rebase or close if abandoned."
+      "baseline_reason": "PR has sat 136 d (waited 136d) — ping for status/rebase or close if abandoned."
     },
     {
       "number": 563,
@@ -2660,7 +2660,7 @@
       "comments": 1,
       "created_at": "2026-08-17T05:37:54Z",
       "updated_at": "2026-08-17T05:43:13Z",
-      "age_days": 124.0,
+      "age_days": 125.0,
       "triaged": false,
       "awaiting": true,
       "is_draft": false,
@@ -2669,7 +2669,7 @@
       "baseline_action": "review",
       "baseline_glyph": "🕰️",
       "baseline_text": "Stale PR — status or close",
-      "baseline_reason": "PR has sat 124 d (waited 124d) — ping for status/rebase or close if abandoned."
+      "baseline_reason": "PR has sat 125 d (waited 125d) — ping for status/rebase or close if abandoned."
     },
     {
       "number": 520,
@@ -2826,28 +2826,6 @@
       "baseline_reason": "PR has sat 108 d (waited 108d) — ping for status/rebase or close if abandoned."
     },
     {
-      "number": 278,
-      "title": "wta(tui): queue prompts while busy, Esc to dequeue LIFO",
-      "url": "https://github.com/microsoft/intelligent-terminal/pull/278",
-      "kind": "pr",
-      "is_community": null,
-      "labels": [],
-      "up": 0,
-      "comments": 1,
-      "created_at": "2026-06-12T02:00:08Z",
-      "updated_at": "2026-09-03T10:29:34Z",
-      "age_days": 107.0,
-      "triaged": false,
-      "awaiting": true,
-      "is_draft": false,
-      "merge_state": "",
-      "review_decision": "REVIEW_REQUIRED",
-      "baseline_action": "review",
-      "baseline_glyph": "🕰️",
-      "baseline_text": "Stale PR — status or close",
-      "baseline_reason": "PR has sat 107 d (waited 107d) — ping for status/rebase or close if abandoned."
-    },
-    {
       "number": 821,
       "title": "Replace AutoFix toggles with an Auto error handling dropdown",
       "url": "https://github.com/microsoft/intelligent-terminal/pull/821",
@@ -2858,6 +2836,28 @@
       "comments": 1,
       "created_at": "2026-09-03T04:21:22Z",
       "updated_at": "2026-09-03T06:48:12Z",
+      "age_days": 108.0,
+      "triaged": false,
+      "awaiting": true,
+      "is_draft": false,
+      "merge_state": "",
+      "review_decision": "REVIEW_REQUIRED",
+      "baseline_action": "review",
+      "baseline_glyph": "🕰️",
+      "baseline_text": "Stale PR — status or close",
+      "baseline_reason": "PR has sat 108 d (waited 108d) — ping for status/rebase or close if abandoned."
+    },
+    {
+      "number": 278,
+      "title": "wta(tui): queue prompts while busy, Esc to dequeue LIFO",
+      "url": "https://github.com/microsoft/intelligent-terminal/pull/278",
+      "kind": "pr",
+      "is_community": null,
+      "labels": [],
+      "up": 0,
+      "comments": 1,
+      "created_at": "2026-06-12T02:00:08Z",
+      "updated_at": "2026-09-03T10:29:34Z",
       "age_days": 107.0,
       "triaged": false,
       "awaiting": true,
@@ -3034,7 +3034,7 @@
       "comments": 1,
       "created_at": "2026-09-07T23:10:42Z",
       "updated_at": "2026-09-16T05:30:38Z",
-      "age_days": 94.0,
+      "age_days": 95.0,
       "triaged": false,
       "awaiting": true,
       "is_draft": false,
@@ -3043,7 +3043,7 @@
       "baseline_action": "review",
       "baseline_glyph": "🕰️",
       "baseline_text": "Stale PR — status or close",
-      "baseline_reason": "PR has sat 94 d (waited 94d) — ping for status/rebase or close if abandoned."
+      "baseline_reason": "PR has sat 95 d (waited 95d) — ping for status/rebase or close if abandoned."
     },
     {
       "number": 966,
@@ -3100,16 +3100,16 @@
       "comments": 1,
       "created_at": "2026-09-21T01:32:20Z",
       "updated_at": "2026-09-21T07:10:42Z",
-      "age_days": 89.0,
+      "age_days": 90.0,
       "triaged": false,
       "awaiting": true,
       "is_draft": false,
       "merge_state": "",
       "review_decision": "REVIEW_REQUIRED",
-      "baseline_action": "assign_reviewer",
-      "baseline_glyph": "👤",
-      "baseline_text": "Assign a domain reviewer",
-      "baseline_reason": "PR has waited 89 d for us (waited 89d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+      "baseline_action": "review",
+      "baseline_glyph": "🕰️",
+      "baseline_text": "Stale PR — status or close",
+      "baseline_reason": "PR has sat 90 d (waited 90d) — ping for status/rebase or close if abandoned."
     },
     {
       "number": 969,
@@ -3200,6 +3200,28 @@
       "baseline_reason": "PR has waited 58 d for us (waited 58d) — assign the area owner as reviewer and get a decision, don't leave it generic."
     },
     {
+      "number": 1223,
+      "title": "Add custom agent profiles, discovery, and session resume",
+      "url": "https://github.com/microsoft/intelligent-terminal/pull/1223",
+      "kind": "pr",
+      "is_community": null,
+      "labels": [],
+      "up": 1,
+      "comments": 1,
+      "created_at": "2026-10-23T03:49:04Z",
+      "updated_at": "2026-10-27T06:44:13Z",
+      "age_days": 54.0,
+      "triaged": false,
+      "awaiting": true,
+      "is_draft": false,
+      "merge_state": "",
+      "review_decision": "REVIEW_REQUIRED",
+      "baseline_action": "assign_reviewer",
+      "baseline_glyph": "👤",
+      "baseline_text": "Assign a domain reviewer",
+      "baseline_reason": "PR has waited 54 d for us (waited 54d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+    },
+    {
       "number": 1225,
       "title": "Add profile-based /new-agent workflow with a searchable agent picker",
       "url": "https://github.com/microsoft/intelligent-terminal/pull/1225",
@@ -3222,28 +3244,6 @@
       "baseline_reason": "PR has waited 54 d for us (waited 54d) — assign the area owner as reviewer and get a decision, don't leave it generic."
     },
     {
-      "number": 1223,
-      "title": "Add custom agent profiles, discovery, and session resume",
-      "url": "https://github.com/microsoft/intelligent-terminal/pull/1223",
-      "kind": "pr",
-      "is_community": null,
-      "labels": [],
-      "up": 1,
-      "comments": 1,
-      "created_at": "2026-10-23T03:49:04Z",
-      "updated_at": "2026-10-27T06:44:13Z",
-      "age_days": 53.0,
-      "triaged": false,
-      "awaiting": true,
-      "is_draft": false,
-      "merge_state": "",
-      "review_decision": "REVIEW_REQUIRED",
-      "baseline_action": "assign_reviewer",
-      "baseline_glyph": "👤",
-      "baseline_text": "Assign a domain reviewer",
-      "baseline_reason": "PR has waited 53 d for us (waited 53d) — assign the area owner as reviewer and get a decision, don't leave it generic."
-    },
-    {
       "number": 1294,
       "title": "Do not inherit conversation identity on Sessions-OFF connection restart",
       "url": "https://github.com/microsoft/intelligent-terminal/pull/1294",
@@ -3254,7 +3254,7 @@
       "comments": 1,
       "created_at": "2026-10-30T07:19:31Z",
       "updated_at": "2026-10-30T07:48:19Z",
-      "age_days": 50.0,
+      "age_days": 51.0,
       "triaged": false,
       "awaiting": true,
       "is_draft": false,
@@ -3263,7 +3263,7 @@
       "baseline_action": "assign_reviewer",
       "baseline_glyph": "👤",
       "baseline_text": "Assign a domain reviewer",
-      "baseline_reason": "PR has waited 50 d for us (waited 50d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+      "baseline_reason": "PR has waited 51 d for us (waited 51d) — assign the area owner as reviewer and get a decision, don't leave it generic."
     },
     {
       "number": 1296,
@@ -3342,7 +3342,7 @@
       "comments": 1,
       "created_at": "2026-11-04T03:37:38Z",
       "updated_at": "2026-11-18T06:44:27Z",
-      "age_days": 31.0,
+      "age_days": 32.0,
       "triaged": false,
       "awaiting": true,
       "is_draft": false,
@@ -3351,7 +3351,7 @@
       "baseline_action": "assign_reviewer",
       "baseline_glyph": "👤",
       "baseline_text": "Assign a domain reviewer",
-      "baseline_reason": "PR has waited 31 d for us (waited 31d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+      "baseline_reason": "PR has waited 32 d for us (waited 32d) — assign the area owner as reviewer and get a decision, don't leave it generic."
     },
     {
       "number": 1439,
@@ -3364,7 +3364,7 @@
       "comments": 1,
       "created_at": "2026-11-24T03:42:55Z",
       "updated_at": "2026-11-26T06:08:42Z",
-      "age_days": 23.0,
+      "age_days": 24.0,
       "triaged": false,
       "awaiting": true,
       "is_draft": false,
@@ -3373,7 +3373,7 @@
       "baseline_action": "review",
       "baseline_glyph": "👀",
       "baseline_text": "Review this PR",
-      "baseline_reason": "PR (waited 23d) — review it."
+      "baseline_reason": "PR (waited 24d) — review it."
     },
     {
       "number": 1392,
@@ -3442,6 +3442,28 @@
       "baseline_reason": "Docs/localization PR (waited 18d) — route to the docs/localization owner for a domain review, not a generic pass."
     },
     {
+      "number": 380,
+      "title": "Auto-generated baselines by 1ES Pipeline Templates",
+      "url": "https://github.com/microsoft/intelligent-terminal/pull/380",
+      "kind": "pr",
+      "is_community": null,
+      "labels": [],
+      "up": 0,
+      "comments": 1,
+      "created_at": "2026-07-03T05:26:14Z",
+      "updated_at": "2026-12-15T05:48:52Z",
+      "age_days": 5.0,
+      "triaged": false,
+      "awaiting": true,
+      "is_draft": false,
+      "merge_state": "",
+      "review_decision": "REVIEW_REQUIRED",
+      "baseline_action": "review",
+      "baseline_glyph": "👀",
+      "baseline_text": "Review this PR",
+      "baseline_reason": "PR (waited 5d) — review it."
+    },
+    {
       "number": 1487,
       "title": "Reduce default Copilot context by loading task-specific instructions on demand",
       "url": "https://github.com/microsoft/intelligent-terminal/pull/1487",
@@ -3462,28 +3484,6 @@
       "baseline_glyph": "👀",
       "baseline_text": "Review this PR",
       "baseline_reason": "PR (waited 5d) — review it."
-    },
-    {
-      "number": 380,
-      "title": "Auto-generated baselines by 1ES Pipeline Templates",
-      "url": "https://github.com/microsoft/intelligent-terminal/pull/380",
-      "kind": "pr",
-      "is_community": null,
-      "labels": [],
-      "up": 0,
-      "comments": 1,
-      "created_at": "2026-07-03T05:26:14Z",
-      "updated_at": "2026-12-15T05:48:52Z",
-      "age_days": 4.0,
-      "triaged": false,
-      "awaiting": true,
-      "is_draft": false,
-      "merge_state": "",
-      "review_decision": "REVIEW_REQUIRED",
-      "baseline_action": "review",
-      "baseline_glyph": "👀",
-      "baseline_text": "Review this PR",
-      "baseline_reason": "PR (waited 4d) — review it."
     },
     {
       "number": 951,
@@ -3653,7 +3653,7 @@
       "comments": 1,
       "created_at": "2026-12-19T05:19:26Z",
       "updated_at": "2026-12-19T06:09:42Z",
-      "age_days": 0.0,
+      "age_days": 1.0,
       "triaged": false,
       "awaiting": true,
       "is_draft": false,
@@ -3662,7 +3662,7 @@
       "baseline_action": "assign_reviewer",
       "baseline_glyph": "🌐",
       "baseline_text": "Route to docs/localization owner",
-      "baseline_reason": "Docs/localization PR (new) — route to the docs/localization owner for a domain review, not a generic pass."
+      "baseline_reason": "Docs/localization PR (waited 1d) — route to the docs/localization owner for a domain review, not a generic pass."
     },
     {
       "number": 829,
@@ -3741,7 +3741,7 @@
       "comments": 1,
       "created_at": "2026-10-26T07:05:28Z",
       "updated_at": "2026-10-26T07:11:12Z",
-      "age_days": 54.0,
+      "age_days": 55.0,
       "triaged": false,
       "awaiting": false,
       "is_draft": true,
@@ -3750,7 +3750,7 @@
       "baseline_action": "wait_author",
       "baseline_glyph": "🚧",
       "baseline_text": "Wait — PR is a draft/WIP",
-      "baseline_reason": "Draft/WIP PR (waited 54d) — don't review yet; nudge the author to mark it ready."
+      "baseline_reason": "Draft/WIP PR (waited 55d) — don't review yet; nudge the author to mark it ready."
     },
     {
       "number": 1246,
@@ -3807,7 +3807,7 @@
       "comments": 1,
       "created_at": "2026-11-16T00:07:59Z",
       "updated_at": "2026-11-16T05:33:18Z",
-      "age_days": 33.0,
+      "age_days": 34.0,
       "triaged": false,
       "awaiting": false,
       "is_draft": false,
@@ -3816,7 +3816,7 @@
       "baseline_action": "assign_reviewer",
       "baseline_glyph": "👤",
       "baseline_text": "Assign a domain reviewer",
-      "baseline_reason": "PR has waited 33 d for us (waited 33d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+      "baseline_reason": "PR has waited 34 d for us (waited 34d) — assign the area owner as reviewer and get a decision, don't leave it generic."
     },
     {
       "number": 1520,
@@ -3829,7 +3829,7 @@
       "comments": 1,
       "created_at": "2026-12-18T06:52:24Z",
       "updated_at": "2026-12-18T06:52:24Z",
-      "age_days": 1.0,
+      "age_days": 2.0,
       "triaged": false,
       "awaiting": false,
       "is_draft": true,
@@ -3838,7 +3838,7 @@
       "baseline_action": "wait_author",
       "baseline_glyph": "🚧",
       "baseline_text": "Wait — PR is a draft/WIP",
-      "baseline_reason": "Draft/WIP PR (waited 1d) — don't review yet; nudge the author to mark it ready."
+      "baseline_reason": "Draft/WIP PR (waited 2d) — don't review yet; nudge the author to mark it ready."
     }
   ]
 }
