@@ -1,6 +1,6 @@
 {
   "repo": "microsoft/intelligent-terminal",
-  "generated_at": "2026-12-23T06:41:28Z",
+  "generated_at": "2026-12-23T09:15:33Z",
   "awaiting_label": "Needs-Triage",
   "awaiting_issues": 47,
   "awaiting_prs": 42,
@@ -25,7 +25,7 @@
       "comments": 1,
       "created_at": "2026-09-04T07:20:11Z",
       "updated_at": "2026-09-21T03:19:19Z",
-      "age_days": 93.0,
+      "age_days": 94.0,
       "triaged": false,
       "awaiting": true,
       "fix_ready": false,
@@ -33,7 +33,7 @@
       "baseline_action": "reply",
       "baseline_glyph": "💬",
       "baseline_text": "Decide on this feature request (Terminal)",
-      "baseline_reason": "Feature/idea (Terminal) (waited 93d). Give a decision: accept & backlog to a milestone, decline with rationale, or ask for scope."
+      "baseline_reason": "Feature/idea (Terminal) (waited 94d). Give a decision: accept & backlog to a milestone, decline with rationale, or ask for scope."
     },
     {
       "number": 1453,
@@ -74,7 +74,7 @@
       "comments": 1,
       "created_at": "2026-08-27T09:22:51Z",
       "updated_at": "2026-09-01T03:43:26Z",
-      "age_days": 113.0,
+      "age_days": 114.0,
       "triaged": false,
       "awaiting": true,
       "fix_ready": false,
@@ -82,7 +82,7 @@
       "baseline_action": "reply",
       "baseline_glyph": "💬",
       "baseline_text": "Confirm on current build & route (AgentPane)",
-      "baseline_reason": "Bug (AgentPane) (waited 113d) — acknowledge, confirm it still repros on a current build, and route to the area owner."
+      "baseline_reason": "Bug (AgentPane) (waited 114d) — acknowledge, confirm it still repros on a current build, and route to the area owner."
     },
     {
       "number": 676,
@@ -99,7 +99,7 @@
       "comments": 1,
       "created_at": "2026-08-27T10:01:07Z",
       "updated_at": "2026-09-01T03:43:26Z",
-      "age_days": 113.0,
+      "age_days": 114.0,
       "triaged": false,
       "awaiting": true,
       "fix_ready": false,
@@ -107,7 +107,7 @@
       "baseline_action": "reply",
       "baseline_glyph": "🗂️",
       "baseline_text": "Low-traction idea — park or decline (AgentPane)",
-      "baseline_reason": "Feature ask (AgentPane) (waited 113d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+      "baseline_reason": "Feature ask (AgentPane) (waited 114d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
     },
     {
       "number": 682,
@@ -158,6 +158,33 @@
       "baseline_glyph": "🗂️",
       "baseline_text": "Low-traction idea — park or decline (FirstRun)",
       "baseline_reason": "Feature ask (FirstRun) (waited 112d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+    },
+    {
+      "number": 783,
+      "title": "FRE dead-ends when PowerShell execution policy blocks shell integration",
+      "url": "https://github.com/microsoft/intelligent-terminal/issues/783",
+      "kind": "issue",
+      "is_community": null,
+      "labels": [
+        "Issue-Bug",
+        "Needs-Triage",
+        "Area-AutoFix",
+        "Area-FirstRun",
+        "Status-In-Progress"
+      ],
+      "up": 0,
+      "comments": 1,
+      "created_at": "2026-09-02T08:45:01Z",
+      "updated_at": "2026-09-03T04:08:58Z",
+      "age_days": 112.0,
+      "triaged": false,
+      "awaiting": true,
+      "fix_ready": false,
+      "build_candidate": false,
+      "baseline_action": "reply",
+      "baseline_glyph": "💬",
+      "baseline_text": "Confirm on current build & route (AutoFix)",
+      "baseline_reason": "Bug (AutoFix) (waited 112d) — acknowledge, confirm it still repros on a current build, and route to the area owner."
     },
     {
       "number": 784,
@@ -249,7 +276,7 @@
       "created_at": "2026-08-25T21:38:27Z",
       "updated_at": "2026-09-03T09:29:37Z",
       "age_days": 111.0,
-      "triaged": false,
+      "triaged": true,
       "awaiting": true,
       "fix_ready": false,
       "build_candidate": false,
@@ -257,33 +284,6 @@
       "baseline_glyph": "❓",
       "baseline_text": "Request exact repro, version & logs",
       "baseline_reason": "Bug (waited 111d) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
-    },
-    {
-      "number": 783,
-      "title": "FRE dead-ends when PowerShell execution policy blocks shell integration",
-      "url": "https://github.com/microsoft/intelligent-terminal/issues/783",
-      "kind": "issue",
-      "is_community": null,
-      "labels": [
-        "Issue-Bug",
-        "Needs-Triage",
-        "Area-AutoFix",
-        "Area-FirstRun",
-        "Status-In-Progress"
-      ],
-      "up": 0,
-      "comments": 1,
-      "created_at": "2026-09-02T08:45:01Z",
-      "updated_at": "2026-09-03T04:08:58Z",
-      "age_days": 111.0,
-      "triaged": false,
-      "awaiting": true,
-      "fix_ready": false,
-      "build_candidate": false,
-      "baseline_action": "reply",
-      "baseline_glyph": "💬",
-      "baseline_text": "Confirm on current build & route (AutoFix)",
-      "baseline_reason": "Bug (AutoFix) (waited 111d) — acknowledge, confirm it still repros on a current build, and route to the area owner."
     },
     {
       "number": 854,
@@ -519,7 +519,7 @@
       "comments": 1,
       "created_at": "2026-10-21T20:40:03Z",
       "updated_at": "2026-10-22T03:16:57Z",
-      "age_days": 62.0,
+      "age_days": 63.0,
       "triaged": false,
       "awaiting": true,
       "fix_ready": false,
@@ -527,7 +527,7 @@
       "baseline_action": "request_info",
       "baseline_glyph": "❓",
       "baseline_text": "Request exact repro, version & logs",
-      "baseline_reason": "Bug (waited 62d) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
+      "baseline_reason": "Bug (waited 63d) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
     },
     {
       "number": 1327,
@@ -594,7 +594,7 @@
       "created_at": "2026-11-14T23:10:05Z",
       "updated_at": "2026-11-14T23:10:51Z",
       "age_days": 39.0,
-      "triaged": false,
+      "triaged": true,
       "awaiting": true,
       "fix_ready": false,
       "build_candidate": false,
@@ -627,30 +627,6 @@
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
       "baseline_reason": "Wrong/missing tags (waited 31d) — correct them, then route."
-    },
-    {
-      "number": 1450,
-      "title": "antigravity-acp 1.4.0 (agy_acp_server.exe) hangs on startup, causing ACP Initialize TimedOut in Agent Pane",
-      "url": "https://github.com/microsoft/intelligent-terminal/issues/1450",
-      "kind": "issue",
-      "is_community": null,
-      "labels": [
-        "Issue-Bug",
-        "Needs-Triage"
-      ],
-      "up": 0,
-      "comments": 1,
-      "created_at": "2026-11-25T23:36:15Z",
-      "updated_at": "2026-11-25T23:36:42Z",
-      "age_days": 28.0,
-      "triaged": true,
-      "awaiting": true,
-      "fix_ready": false,
-      "build_candidate": false,
-      "baseline_action": "request_info",
-      "baseline_glyph": "❓",
-      "baseline_text": "Request exact repro, version & logs",
-      "baseline_reason": "Bug (waited 28d) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
     },
     {
       "number": 1390,
@@ -714,15 +690,15 @@
       "comments": 1,
       "created_at": "2026-11-17T21:53:01Z",
       "updated_at": "2026-12-03T04:42:27Z",
-      "age_days": 20.0,
-      "triaged": false,
+      "age_days": 21.0,
+      "triaged": true,
       "awaiting": true,
       "fix_ready": false,
       "build_candidate": false,
       "baseline_action": "request_info",
       "baseline_glyph": "❓",
       "baseline_text": "Request exact repro, version & logs",
-      "baseline_reason": "Bug (waited 20d) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
+      "baseline_reason": "Bug (waited 21d) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
     },
     {
       "number": 1466,
@@ -763,7 +739,7 @@
       "created_at": "2026-12-03T15:37:06Z",
       "updated_at": "2026-12-03T15:37:33Z",
       "age_days": 20.0,
-      "triaged": false,
+      "triaged": true,
       "awaiting": true,
       "fix_ready": false,
       "build_candidate": false,
@@ -811,7 +787,7 @@
       "comments": 1,
       "created_at": "2026-12-08T03:09:13Z",
       "updated_at": "2026-12-08T03:09:56Z",
-      "age_days": 15.0,
+      "age_days": 16.0,
       "triaged": true,
       "awaiting": true,
       "fix_ready": false,
@@ -819,7 +795,7 @@
       "baseline_action": "label_only",
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
-      "baseline_reason": "Wrong/missing tags (waited 15d) — correct them, then route."
+      "baseline_reason": "Wrong/missing tags (waited 16d) — correct them, then route."
     },
     {
       "number": 1486,
@@ -956,7 +932,7 @@
       "comments": 1,
       "created_at": "2026-12-18T03:25:27Z",
       "updated_at": "2026-12-18T03:26:12Z",
-      "age_days": 5.0,
+      "age_days": 6.0,
       "triaged": true,
       "awaiting": true,
       "fix_ready": false,
@@ -964,7 +940,7 @@
       "baseline_action": "label_only",
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
-      "baseline_reason": "Wrong/missing tags (waited 5d) — correct them, then route."
+      "baseline_reason": "Wrong/missing tags (waited 6d) — correct them, then route."
     },
     {
       "number": 1523,
@@ -1053,7 +1029,7 @@
       "created_at": "2026-12-21T13:10:42Z",
       "updated_at": "2026-12-23T02:40:17Z",
       "age_days": 1.0,
-      "triaged": false,
+      "triaged": true,
       "awaiting": true,
       "fix_ready": false,
       "build_candidate": false,
@@ -1134,6 +1110,30 @@
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
       "baseline_reason": "Wrong/missing tags (new) — correct them, then route."
+    },
+    {
+      "number": 1450,
+      "title": "antigravity-acp 1.4.0 (agy_acp_server.exe) hangs on startup, causing ACP Initialize TimedOut in Agent Pane",
+      "url": "https://github.com/microsoft/intelligent-terminal/issues/1450",
+      "kind": "issue",
+      "is_community": null,
+      "labels": [
+        "Issue-Bug",
+        "Needs-Triage"
+      ],
+      "up": 0,
+      "comments": 1,
+      "created_at": "2026-11-25T23:36:15Z",
+      "updated_at": "2026-12-23T06:44:29Z",
+      "age_days": 0.0,
+      "triaged": true,
+      "awaiting": true,
+      "fix_ready": false,
+      "build_candidate": false,
+      "baseline_action": "request_info",
+      "baseline_glyph": "❓",
+      "baseline_text": "Request exact repro, version & logs",
+      "baseline_reason": "Bug (new) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
     },
     {
       "number": 1472,
@@ -1268,7 +1268,7 @@
       "comments": 1,
       "created_at": "2026-11-10T15:36:54Z",
       "updated_at": "2026-12-16T02:44:28Z",
-      "age_days": 7.0,
+      "age_days": 8.0,
       "triaged": false,
       "awaiting": false,
       "fix_ready": false,
@@ -1276,7 +1276,7 @@
       "baseline_action": "label_only",
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
-      "baseline_reason": "Wrong/missing tags (waited 7d) — correct them, then route."
+      "baseline_reason": "Wrong/missing tags (waited 8d) — correct them, then route."
     },
     {
       "number": 233,
@@ -1939,7 +1939,7 @@
       "comments": 1,
       "created_at": "2026-06-10T06:56:53Z",
       "updated_at": "2026-08-28T04:17:50Z",
-      "age_days": 117.0,
+      "age_days": 118.0,
       "triaged": false,
       "awaiting": false,
       "fix_ready": false,
@@ -1947,7 +1947,7 @@
       "baseline_action": "request_info",
       "baseline_glyph": "🩺",
       "baseline_text": "Confirm crash — get repro/logs & route",
-      "baseline_reason": "Crash report (waited 117d) with no priority signal yet — get exact repro + logs/dumps, confirm severity, then route to the area owner."
+      "baseline_reason": "Crash report (waited 118d) with no priority signal yet — get exact repro + logs/dumps, confirm severity, then route to the area owner."
     },
     {
       "number": 386,
@@ -1963,7 +1963,7 @@
       "comments": 1,
       "created_at": "2026-07-07T06:26:21Z",
       "updated_at": "2026-08-28T04:17:06Z",
-      "age_days": 117.0,
+      "age_days": 118.0,
       "triaged": false,
       "awaiting": false,
       "fix_ready": false,
@@ -1971,7 +1971,7 @@
       "baseline_action": "label_only",
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
-      "baseline_reason": "Wrong/missing tags (waited 117d) — correct them, then route."
+      "baseline_reason": "Wrong/missing tags (waited 118d) — correct them, then route."
     },
     {
       "number": 613,
@@ -1987,7 +1987,7 @@
       "comments": 1,
       "created_at": "2026-08-13T08:19:55Z",
       "updated_at": "2026-08-28T04:19:48Z",
-      "age_days": 117.0,
+      "age_days": 118.0,
       "triaged": false,
       "awaiting": false,
       "fix_ready": false,
@@ -1995,7 +1995,7 @@
       "baseline_action": "label_only",
       "baseline_glyph": "🏷️",
       "baseline_text": "Fix the labels / tags",
-      "baseline_reason": "Wrong/missing tags (waited 117d) — correct them, then route."
+      "baseline_reason": "Wrong/missing tags (waited 118d) — correct them, then route."
     },
     {
       "number": 617,
@@ -2170,7 +2170,7 @@
       "comments": 1,
       "created_at": "2026-08-06T04:21:48Z",
       "updated_at": "2026-08-06T04:26:56Z",
-      "age_days": 139.0,
+      "age_days": 140.0,
       "triaged": false,
       "awaiting": true,
       "is_draft": false,
@@ -2179,7 +2179,7 @@
       "baseline_action": "review",
       "baseline_glyph": "🕰️",
       "baseline_text": "Stale PR — status or close",
-      "baseline_reason": "PR has sat 139 d (waited 139d) — ping for status/rebase or close if abandoned."
+      "baseline_reason": "PR has sat 140 d (waited 140d) — ping for status/rebase or close if abandoned."
     },
     {
       "number": 552,
@@ -2822,6 +2822,52 @@
       "baseline_reason": "PR (waited 1d) — review it."
     },
     {
+      "number": 1537,
+      "title": "[DO NOT MERGE] Trial deployed gh-aw reviews across broad and incremental changes",
+      "url": "https://github.com/microsoft/intelligent-terminal/pull/1537",
+      "kind": "pr",
+      "is_community": null,
+      "labels": [
+        "globalization-review"
+      ],
+      "up": 0,
+      "comments": 1,
+      "created_at": "2026-12-22T23:55:47Z",
+      "updated_at": "2026-12-23T04:23:22Z",
+      "age_days": 1.0,
+      "triaged": true,
+      "awaiting": true,
+      "is_draft": false,
+      "merge_state": "",
+      "review_decision": "REVIEW_REQUIRED",
+      "baseline_action": "review",
+      "baseline_glyph": "👀",
+      "baseline_text": "Review this PR",
+      "baseline_reason": "PR (waited 1d) — review it."
+    },
+    {
+      "number": 1545,
+      "title": "Clarify the Accessibility Deep findings handoff",
+      "url": "https://github.com/microsoft/intelligent-terminal/pull/1545",
+      "kind": "pr",
+      "is_community": null,
+      "labels": [],
+      "up": 0,
+      "comments": 1,
+      "created_at": "2026-12-23T04:23:16Z",
+      "updated_at": "2026-12-23T04:27:53Z",
+      "age_days": 1.0,
+      "triaged": false,
+      "awaiting": true,
+      "is_draft": false,
+      "merge_state": "",
+      "review_decision": "REVIEW_REQUIRED",
+      "baseline_action": "review",
+      "baseline_glyph": "👀",
+      "baseline_text": "Review this PR",
+      "baseline_reason": "PR (waited 1d) — review it."
+    },
+    {
       "number": 1493,
       "title": "Add in-app updates for eligible stable installations",
       "url": "https://github.com/microsoft/intelligent-terminal/pull/1493",
@@ -2891,30 +2937,6 @@
       "baseline_reason": "PR (new) — review it."
     },
     {
-      "number": 1537,
-      "title": "[DO NOT MERGE] Trial deployed gh-aw reviews across broad and incremental changes",
-      "url": "https://github.com/microsoft/intelligent-terminal/pull/1537",
-      "kind": "pr",
-      "is_community": null,
-      "labels": [
-        "globalization-review"
-      ],
-      "up": 0,
-      "comments": 1,
-      "created_at": "2026-12-22T23:55:47Z",
-      "updated_at": "2026-12-23T04:23:22Z",
-      "age_days": 0.0,
-      "triaged": true,
-      "awaiting": true,
-      "is_draft": false,
-      "merge_state": "",
-      "review_decision": "REVIEW_REQUIRED",
-      "baseline_action": "review",
-      "baseline_glyph": "👀",
-      "baseline_text": "Review this PR",
-      "baseline_reason": "PR (new) — review it."
-    },
-    {
       "number": 1539,
       "title": "Avoid shell integration setup on unrelated Settings saves",
       "url": "https://github.com/microsoft/intelligent-terminal/pull/1539",
@@ -2924,7 +2946,7 @@
       "up": 0,
       "comments": 1,
       "created_at": "2026-12-23T00:27:58Z",
-      "updated_at": "2026-12-23T05:53:00Z",
+      "updated_at": "2026-12-23T07:30:16Z",
       "age_days": 0.0,
       "triaged": true,
       "awaiting": true,
@@ -2946,31 +2968,9 @@
       "up": 0,
       "comments": 1,
       "created_at": "2026-12-23T01:32:51Z",
-      "updated_at": "2026-12-23T06:06:28Z",
+      "updated_at": "2026-12-23T06:45:17Z",
       "age_days": 0.0,
       "triaged": true,
-      "awaiting": true,
-      "is_draft": false,
-      "merge_state": "",
-      "review_decision": "REVIEW_REQUIRED",
-      "baseline_action": "review",
-      "baseline_glyph": "👀",
-      "baseline_text": "Review this PR",
-      "baseline_reason": "PR (new) — review it."
-    },
-    {
-      "number": 1545,
-      "title": "Clarify the Accessibility Deep findings handoff",
-      "url": "https://github.com/microsoft/intelligent-terminal/pull/1545",
-      "kind": "pr",
-      "is_community": null,
-      "labels": [],
-      "up": 0,
-      "comments": 1,
-      "created_at": "2026-12-23T04:23:16Z",
-      "updated_at": "2026-12-23T04:27:53Z",
-      "age_days": 0.0,
-      "triaged": false,
       "awaiting": true,
       "is_draft": false,
       "merge_state": "",
@@ -2990,7 +2990,7 @@
       "up": 0,
       "comments": 1,
       "created_at": "2026-12-23T06:39:16Z",
-      "updated_at": "2026-12-23T06:39:17Z",
+      "updated_at": "2026-12-23T09:09:02Z",
       "age_days": 0.0,
       "triaged": false,
       "awaiting": true,
@@ -3013,7 +3013,7 @@
       "comments": 1,
       "created_at": "2026-10-26T03:07:52Z",
       "updated_at": "2026-10-26T03:08:21Z",
-      "age_days": 58.0,
+      "age_days": 59.0,
       "triaged": false,
       "awaiting": false,
       "is_draft": true,
@@ -3022,7 +3022,7 @@
       "baseline_action": "wait_author",
       "baseline_glyph": "🚧",
       "baseline_text": "Wait — PR is a draft/WIP",
-      "baseline_reason": "Draft/WIP PR (waited 58d) — don't review yet; nudge the author to mark it ready."
+      "baseline_reason": "Draft/WIP PR (waited 59d) — don't review yet; nudge the author to mark it ready."
     },
     {
       "number": 1243,
@@ -3079,7 +3079,7 @@
       "comments": 1,
       "created_at": "2026-11-12T03:00:29Z",
       "updated_at": "2026-11-12T03:41:44Z",
-      "age_days": 41.0,
+      "age_days": 42.0,
       "triaged": false,
       "awaiting": false,
       "is_draft": true,
@@ -3088,7 +3088,7 @@
       "baseline_action": "wait_author",
       "baseline_glyph": "🚧",
       "baseline_text": "Wait — PR is a draft/WIP",
-      "baseline_reason": "Draft/WIP PR (waited 41d) — don't review yet; nudge the author to mark it ready."
+      "baseline_reason": "Draft/WIP PR (waited 42d) — don't review yet; nudge the author to mark it ready."
     },
     {
       "number": 1416,
@@ -3114,7 +3114,7 @@
     },
     {
       "number": 1452,
-      "title": "Prefer the installed Antigravity CLI for ACP startup",
+      "title": "Require the installed Antigravity CLI for ACP",
       "url": "https://github.com/microsoft/intelligent-terminal/pull/1452",
       "kind": "pr",
       "is_community": null,
@@ -3122,7 +3122,7 @@
       "up": 0,
       "comments": 1,
       "created_at": "2026-11-28T06:17:05Z",
-      "updated_at": "2026-12-23T05:39:59Z",
+      "updated_at": "2026-12-23T06:51:31Z",
       "age_days": 0.0,
       "triaged": true,
       "awaiting": false,
