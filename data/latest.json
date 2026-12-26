@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:03:46Z",
+  "generated_at": "2026-12-26T18:09:09Z",
   "config": {
     "review_workflow": "agent-review.yml",
     "default_ref": "main"
@@ -39,27 +39,27 @@
   },
   "counts": {
     "triaged_issues": 49,
-    "triaged_prs": 61,
-    "window_active_issues": null,
-    "window_active_prs": null,
-    "backlog_open_issues": null,
-    "backlog_open_prs": null,
+    "triaged_prs": 63,
+    "window_active_issues": 59,
+    "window_active_prs": 59,
+    "backlog_open_issues": 7772,
+    "backlog_open_prs": 444,
     "awaiting_reply_issues": 437,
-    "awaiting_reply_prs": 342,
+    "awaiting_reply_prs": 345,
     "awaiting_label": null,
     "window_label": "Daily (24h)"
   },
   "owed_list": {
-    "issues_total": 7771,
-    "prs_total": 441,
-    "listed_issues": 7771,
-    "listed_prs": 441,
+    "issues_total": 7773,
+    "prs_total": 444,
+    "listed_issues": 7773,
+    "listed_prs": 444,
     "capped_issues": false,
     "capped_prs": false
   },
   "totals": {
     "open_issues": 49,
-    "open_prs": 61
+    "open_prs": 63
   },
   "category_counts": {
     "agent-pane": 4,
@@ -74,7 +74,7 @@
   },
   "label_counts": {
     "ready to merge": 2,
-    "ready for review": 1,
+    "ready for review": 2,
     "Issue-Bug": 20,
     "Needs-Triage": 31,
     "Area-AgentPane": 1,
@@ -124,8 +124,8 @@
     "GPU": 1
   },
   "aging_buckets": {
-    "0-1d": 43,
-    "2-7d": 6,
+    "0-1d": 44,
+    "2-7d": 7,
     "8-30d": 15,
     ">30d": 46
   },
@@ -133,10 +133,10 @@
     "mode": "at_risk",
     "is_internal": false,
     "signals": {
-      "total": 110,
+      "total": 112,
       "issues": 49,
-      "prs": 61,
-      "community": 84,
+      "prs": 63,
+      "community": 85,
       "frustrated_blocked": 3,
       "frustrated_only": 2,
       "missed_reply": 39,
@@ -144,7 +144,7 @@
       "hi_score": 30,
       "hi_score_threshold": 6,
       "bugs": 36,
-      "actionable": 95,
+      "actionable": 97,
       "stale7d": 62
     },
     "headline": "⚠ Respond now — 3 frustrated/blocked; 30 high-priority (score ≥ 6; may overlap).",
@@ -154,15 +154,15 @@
     "microsoft/dynwinrt": {
       "totals": {
         "open_issues": 0,
-        "open_prs": 5
+        "open_prs": 6
       },
       "category_counts": {},
       "label_counts": {
         "ready to merge": 2,
-        "ready for review": 1
+        "ready for review": 2
       },
       "aging_buckets": {
-        "0-1d": 4,
+        "0-1d": 5,
         "2-7d": 1,
         "8-30d": 0,
         ">30d": 0
@@ -171,9 +171,9 @@
         "mode": "steady",
         "is_internal": true,
         "signals": {
-          "total": 5,
+          "total": 6,
           "issues": 0,
-          "prs": 5,
+          "prs": 6,
           "community": 0,
           "frustrated_blocked": 0,
           "frustrated_only": 0,
@@ -182,21 +182,21 @@
           "hi_score": 0,
           "hi_score_threshold": 6,
           "bugs": 0,
-          "actionable": 4,
+          "actionable": 5,
           "stale7d": 0
         },
-        "headline": "5 open items — routine triage.",
+        "headline": "6 open items — routine triage.",
         "recommendation": "Work down the priority queue."
       },
       "counts": {
         "triaged_issues": 0,
-        "triaged_prs": 5,
+        "triaged_prs": 6,
         "window_active_issues": 0,
         "window_active_prs": 1,
         "backlog_open_issues": 0,
         "backlog_open_prs": 2,
         "awaiting_reply_issues": null,
-        "awaiting_reply_prs": null,
+        "awaiting_reply_prs": 1,
         "awaiting_label": null,
         "window_label": "Daily (24h)"
       },
@@ -228,9 +228,9 @@
             "baseline_reason": "PR (waited 4d) — review it."
           },
           {
-            "number": 445,
-            "title": "Support caller-sized Classic COM output arrays and timed WMI enumeration",
-            "url": "https://github.com/microsoft/dynwinrt/pull/445",
+            "number": 447,
+            "title": "Support safe Classic COM output arrays and Shell strings for UI Automation, Shell and Task Scheduler",
+            "url": "https://github.com/microsoft/dynwinrt/pull/447",
             "kind": "pr",
             "is_community": null,
             "labels": [
@@ -238,8 +238,8 @@
             ],
             "up": 0,
             "comments": 1,
-            "created_at": "2026-12-26T14:20:07Z",
-            "updated_at": "2026-12-26T14:59:32Z",
+            "created_at": "2026-12-26T17:46:01Z",
+            "updated_at": "2026-12-26T18:01:51Z",
             "age_days": 0.0,
             "triaged": true,
             "awaiting": true,
@@ -257,7 +257,7 @@
         "backlog_issues": 0,
         "backlog_prs": 2,
         "issues_total": null,
-        "prs_total": 2,
+        "prs_total": 1,
         "listed_issues": 0,
         "listed_prs": 2,
         "preview_count": 40,
@@ -272,12 +272,12 @@
       },
       "trends": [
         {
-          "topic": "ready to merge",
+          "topic": "ready for review",
           "count": 2
         },
         {
-          "topic": "ready for review",
-          "count": 1
+          "topic": "ready to merge",
+          "count": 2
         }
       ]
     },
@@ -738,7 +738,7 @@
             "comments": 1,
             "created_at": "2026-09-11T03:12:03Z",
             "updated_at": "2026-09-14T13:52:59Z",
-            "age_days": 103.0,
+            "age_days": 104.0,
             "triaged": true,
             "awaiting": true,
             "fix_ready": false,
@@ -746,7 +746,7 @@
             "baseline_action": "label_only",
             "baseline_glyph": "🏷️",
             "baseline_text": "Fix the labels / tags",
-            "baseline_reason": "Wrong/missing tags (waited 103d) — correct them, then route."
+            "baseline_reason": "Wrong/missing tags (waited 104d) — correct them, then route."
           },
           {
             "number": 986,
@@ -787,7 +787,7 @@
             "comments": 1,
             "created_at": "2026-09-23T09:37:13Z",
             "updated_at": "2026-09-23T12:51:42Z",
-            "age_days": 94.0,
+            "age_days": 95.0,
             "triaged": true,
             "awaiting": true,
             "fix_ready": false,
@@ -795,7 +795,7 @@
             "baseline_action": "label_only",
             "baseline_glyph": "🏷️",
             "baseline_text": "Fix the labels / tags",
-            "baseline_reason": "Wrong/missing tags (waited 94d) — correct them, then route."
+            "baseline_reason": "Wrong/missing tags (waited 95d) — correct them, then route."
           },
           {
             "number": 1020,
@@ -884,7 +884,7 @@
             "comments": 1,
             "created_at": "2026-11-03T11:38:27Z",
             "updated_at": "2026-11-03T11:38:54Z",
-            "age_days": 53.0,
+            "age_days": 54.0,
             "triaged": false,
             "awaiting": true,
             "fix_ready": false,
@@ -892,7 +892,7 @@
             "baseline_action": "request_info",
             "baseline_glyph": "❓",
             "baseline_text": "Request exact repro, version & logs",
-            "baseline_reason": "Bug (waited 53d) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
+            "baseline_reason": "Bug (waited 54d) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
           },
           {
             "number": 1377,
@@ -909,7 +909,7 @@
             "comments": 1,
             "created_at": "2026-11-11T14:02:22Z",
             "updated_at": "2026-11-11T14:02:56Z",
-            "age_days": 45.0,
+            "age_days": 46.0,
             "triaged": true,
             "awaiting": true,
             "fix_ready": false,
@@ -917,7 +917,7 @@
             "baseline_action": "label_only",
             "baseline_glyph": "🏷️",
             "baseline_text": "Fix the labels / tags",
-            "baseline_reason": "Wrong/missing tags (waited 45d) — correct them, then route."
+            "baseline_reason": "Wrong/missing tags (waited 46d) — correct them, then route."
           },
           {
             "number": 1408,
@@ -1344,7 +1344,7 @@
             "comments": 1,
             "created_at": "2026-06-17T05:34:22Z",
             "updated_at": "2026-06-17T13:02:17Z",
-            "age_days": 192.0,
+            "age_days": 193.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -1353,7 +1353,7 @@
             "baseline_action": "review",
             "baseline_glyph": "🕰️",
             "baseline_text": "Stale PR — status or close",
-            "baseline_reason": "PR has sat 192 d (waited 192d) — ping for status/rebase or close if abandoned."
+            "baseline_reason": "PR has sat 193 d (waited 193d) — ping for status/rebase or close if abandoned."
           },
           {
             "number": 313,
@@ -1366,7 +1366,7 @@
             "comments": 1,
             "created_at": "2026-06-17T06:26:59Z",
             "updated_at": "2026-06-17T13:01:36Z",
-            "age_days": 192.0,
+            "age_days": 193.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -1375,7 +1375,7 @@
             "baseline_action": "review",
             "baseline_glyph": "🛡️",
             "baseline_text": "Security-sensitive review",
-            "baseline_reason": "Security-sensitive PR (waited 192d) — prioritise a careful review + owner sign-off."
+            "baseline_reason": "Security-sensitive PR (waited 193d) — prioritise a careful review + owner sign-off."
           },
           {
             "number": 314,
@@ -1388,7 +1388,7 @@
             "comments": 1,
             "created_at": "2026-06-17T06:30:38Z",
             "updated_at": "2026-06-17T13:01:15Z",
-            "age_days": 192.0,
+            "age_days": 193.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -1397,7 +1397,7 @@
             "baseline_action": "review",
             "baseline_glyph": "🕰️",
             "baseline_text": "Stale PR — status or close",
-            "baseline_reason": "PR has sat 192 d (waited 192d) — ping for status/rebase or close if abandoned."
+            "baseline_reason": "PR has sat 193 d (waited 193d) — ping for status/rebase or close if abandoned."
           },
           {
             "number": 315,
@@ -1410,7 +1410,7 @@
             "comments": 1,
             "created_at": "2026-06-17T06:51:25Z",
             "updated_at": "2026-06-17T13:00:59Z",
-            "age_days": 192.0,
+            "age_days": 193.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -1419,7 +1419,7 @@
             "baseline_action": "review",
             "baseline_glyph": "🕰️",
             "baseline_text": "Stale PR — status or close",
-            "baseline_reason": "PR has sat 192 d (waited 192d) — ping for status/rebase or close if abandoned."
+            "baseline_reason": "PR has sat 193 d (waited 193d) — ping for status/rebase or close if abandoned."
           },
           {
             "number": 549,
@@ -1674,7 +1674,7 @@
             "comments": 1,
             "created_at": "2026-09-15T23:31:20Z",
             "updated_at": "2026-09-18T13:21:02Z",
-            "age_days": 99.0,
+            "age_days": 100.0,
             "triaged": false,
             "awaiting": true,
             "is_draft": false,
@@ -1683,7 +1683,7 @@
             "baseline_action": "review",
             "baseline_glyph": "🕰️",
             "baseline_text": "Stale PR — status or close",
-            "baseline_reason": "PR has sat 99 d (waited 99d) — ping for status/rebase or close if abandoned."
+            "baseline_reason": "PR has sat 100 d (waited 100d) — ping for status/rebase or close if abandoned."
           },
           {
             "number": 969,
@@ -2070,7 +2070,7 @@
             "comments": 1,
             "created_at": "2026-12-23T13:45:48Z",
             "updated_at": "2026-12-23T13:49:28Z",
-            "age_days": 3.0,
+            "age_days": 4.0,
             "triaged": false,
             "awaiting": true,
             "is_draft": false,
@@ -2079,7 +2079,7 @@
             "baseline_action": "review",
             "baseline_glyph": "👀",
             "baseline_text": "Review this PR",
-            "baseline_reason": "PR (waited 3d) — review it."
+            "baseline_reason": "PR (waited 4d) — review it."
           },
           {
             "number": 1552,
@@ -2298,8 +2298,8 @@
         "P.O.L.S.": 1
       },
       "aging_buckets": {
-        "0-1d": 19,
-        "2-7d": 1,
+        "0-1d": 18,
+        "2-7d": 2,
         "8-30d": 0,
         ">30d": 10
       },
@@ -2327,12 +2327,12 @@
       "counts": {
         "triaged_issues": 15,
         "triaged_prs": 15,
-        "window_active_issues": 47,
-        "window_active_prs": 48,
-        "backlog_open_issues": 6025,
-        "backlog_open_prs": 277,
+        "window_active_issues": 49,
+        "window_active_prs": 50,
+        "backlog_open_issues": 6027,
+        "backlog_open_prs": 279,
         "awaiting_reply_issues": 389,
-        "awaiting_reply_prs": 207,
+        "awaiting_reply_prs": 209,
         "awaiting_label": "Needs-Team-Response",
         "window_label": "Daily (24h)"
       },
@@ -2630,7 +2630,7 @@
             "comments": 1,
             "created_at": "2021-09-20T06:35:51Z",
             "updated_at": "2024-01-23T11:55:36Z",
-            "age_days": 1068.0,
+            "age_days": 1069.0,
             "triaged": true,
             "awaiting": true,
             "fix_ready": false,
@@ -2638,7 +2638,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "📣",
             "baseline_text": "We owe a team response — confirm & route to the PowerToys Run owner (PowerToys Run)",
-            "baseline_reason": "Bug flagged Needs-Team-Response and routed to PowerToys Run (waited 1068d, 5 👍) — confirm it still repros on a current build and post the PowerToys Run owner's response the reporter is waiting on."
+            "baseline_reason": "Bug flagged Needs-Team-Response and routed to PowerToys Run (waited 1069d, 5 👍) — confirm it still repros on a current build and post the PowerToys Run owner's response the reporter is waiting on."
           },
           {
             "number": 28981,
@@ -2861,7 +2861,7 @@
             "comments": 1,
             "created_at": "2022-03-09T21:30:05Z",
             "updated_at": "2025-08-25T12:36:14Z",
-            "age_days": 488.0,
+            "age_days": 489.0,
             "triaged": false,
             "awaiting": true,
             "fix_ready": false,
@@ -2869,7 +2869,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "💬",
             "baseline_text": "Decide on this feature request (Mouse Utilities)",
-            "baseline_reason": "Feature/idea (Mouse Utilities) (waited 488d). Give a decision: accept & backlog to a milestone, decline with rationale, or ask for scope."
+            "baseline_reason": "Feature/idea (Mouse Utilities) (waited 489d). Give a decision: accept & backlog to a milestone, decline with rationale, or ask for scope."
           },
           {
             "number": 45913,
@@ -2965,7 +2965,7 @@
             "comments": 1,
             "created_at": "2026-08-27T14:56:19Z",
             "updated_at": "2026-12-18T12:11:21Z",
-            "age_days": 8.0,
+            "age_days": 9.0,
             "triaged": true,
             "awaiting": true,
             "fix_ready": false,
@@ -2973,7 +2973,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "📣",
             "baseline_text": "We owe a team response — confirm & route to the Runner owner (Runner)",
-            "baseline_reason": "Bug flagged Needs-Team-Response and routed to Runner (waited 8d) — confirm it still repros on a current build and post the Runner owner's response the reporter is waiting on."
+            "baseline_reason": "Bug flagged Needs-Team-Response and routed to Runner (waited 9d) — confirm it still repros on a current build and post the Runner owner's response the reporter is waiting on."
           },
           {
             "number": 18662,
@@ -3272,7 +3272,7 @@
             "comments": 1,
             "created_at": "2021-10-06T15:27:04Z",
             "updated_at": "2024-10-13T12:39:12Z",
-            "age_days": 804.0,
+            "age_days": 805.0,
             "triaged": false,
             "awaiting": true,
             "fix_ready": false,
@@ -3280,7 +3280,7 @@
             "baseline_action": "reassess_stale",
             "baseline_glyph": "🗓️",
             "baseline_text": "Stale idea — decline or close for low demand (PowerToys Run)",
-            "baseline_reason": "Old feature ask (PowerToys Run) (waited 804d) with little/no demand — decline with rationale or close as stale; reopen if demand returns."
+            "baseline_reason": "Old feature ask (PowerToys Run) (waited 805d) with little/no demand — decline with rationale or close as stale; reopen if demand returns."
           },
           {
             "number": 30340,
@@ -3350,7 +3350,7 @@
             "comments": 1,
             "created_at": "2023-03-01T19:20:38Z",
             "updated_at": "2026-09-16T12:40:24Z",
-            "age_days": 101.0,
+            "age_days": 102.0,
             "triaged": false,
             "awaiting": true,
             "fix_ready": false,
@@ -3358,7 +3358,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "📣",
             "baseline_text": "We owe a team response — confirm & route to the Always On Top owner (Always On Top)",
-            "baseline_reason": "Bug flagged Needs-Team-Response and routed to Always On Top (waited 101d) — confirm it still repros on a current build and post the Always On Top owner's response the reporter is waiting on."
+            "baseline_reason": "Bug flagged Needs-Team-Response and routed to Always On Top (waited 102d) — confirm it still repros on a current build and post the Always On Top owner's response the reporter is waiting on."
           }
         ],
         "prs": [
@@ -3375,7 +3375,7 @@
             "comments": 1,
             "created_at": "2026-03-07T12:19:01Z",
             "updated_at": "2026-04-29T13:28:35Z",
-            "age_days": 241.0,
+            "age_days": 242.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -3384,7 +3384,7 @@
             "baseline_action": "review",
             "baseline_glyph": "🕰️",
             "baseline_text": "Stale PR — status or close (FancyZones)",
-            "baseline_reason": "PR (FancyZones) has sat 241 d (waited 241d) — ping for status/rebase or close if abandoned."
+            "baseline_reason": "PR (FancyZones) has sat 242 d (waited 242d) — ping for status/rebase or close if abandoned."
           },
           {
             "number": 46056,
@@ -3831,7 +3831,7 @@
             "comments": 1,
             "created_at": "2026-09-30T15:26:44Z",
             "updated_at": "2026-11-04T13:33:37Z",
-            "age_days": 52.0,
+            "age_days": 53.0,
             "triaged": true,
             "awaiting": true,
             "is_draft": false,
@@ -3840,7 +3840,7 @@
             "baseline_action": "assign_reviewer",
             "baseline_glyph": "👤",
             "baseline_text": "Assign a domain reviewer (Awake)",
-            "baseline_reason": "PR (Awake) has waited 52 d for us (waited 52d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+            "baseline_reason": "PR (Awake) has waited 53 d for us (waited 53d) — assign the area owner as reviewer and get a decision, don't leave it generic."
           },
           {
             "number": 51920,
@@ -4117,6 +4117,31 @@
             "baseline_reason": "PR (Mouse Without Borders) has waited 44 d for us (waited 44d) — assign the area owner as reviewer and get a decision, don't leave it generic."
           },
           {
+            "number": 52138,
+            "title": "[Mouse Without Borders] Add ability to ignore Keyborad Manager bindings for incoming key presses",
+            "url": "https://github.com/microsoft/PowerToys/pull/52138",
+            "kind": "pr",
+            "is_community": null,
+            "labels": [
+              "Product-Mouse Without Borders",
+              "Ready for review"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-11-14T10:54:28Z",
+            "updated_at": "2026-11-14T11:16:02Z",
+            "age_days": 43.0,
+            "triaged": false,
+            "awaiting": true,
+            "is_draft": false,
+            "merge_state": "",
+            "review_decision": "REVIEW_REQUIRED",
+            "baseline_action": "assign_reviewer",
+            "baseline_glyph": "👤",
+            "baseline_text": "Assign a domain reviewer (Mouse Without Borders)",
+            "baseline_reason": "PR (Mouse Without Borders) has waited 43 d for us (waited 43d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+          },
+          {
             "number": 51105,
             "title": "[Build] Improve performance of deps.json DLL version verification script and fix bugs",
             "url": "https://github.com/microsoft/PowerToys/pull/51105",
@@ -4140,31 +4165,6 @@
             "baseline_glyph": "👤",
             "baseline_text": "Assign a domain reviewer (Build)",
             "baseline_reason": "PR (Build) has waited 42 d for us (waited 42d) — assign the area owner as reviewer and get a decision, don't leave it generic."
-          },
-          {
-            "number": 52138,
-            "title": "[Mouse Without Borders] Add ability to ignore Keyborad Manager bindings for incoming key presses",
-            "url": "https://github.com/microsoft/PowerToys/pull/52138",
-            "kind": "pr",
-            "is_community": null,
-            "labels": [
-              "Product-Mouse Without Borders",
-              "Ready for review"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-11-14T10:54:28Z",
-            "updated_at": "2026-11-14T11:16:02Z",
-            "age_days": 42.0,
-            "triaged": false,
-            "awaiting": true,
-            "is_draft": false,
-            "merge_state": "",
-            "review_decision": "REVIEW_REQUIRED",
-            "baseline_action": "assign_reviewer",
-            "baseline_glyph": "👤",
-            "baseline_text": "Assign a domain reviewer (Mouse Without Borders)",
-            "baseline_reason": "PR (Mouse Without Borders) has waited 42 d for us (waited 42d) — assign the area owner as reviewer and get a decision, don't leave it generic."
           },
           {
             "number": 51153,
@@ -4334,7 +4334,7 @@
             "comments": 1,
             "created_at": "2026-11-04T18:11:23Z",
             "updated_at": "2026-11-23T12:41:56Z",
-            "age_days": 33.0,
+            "age_days": 34.0,
             "triaged": false,
             "awaiting": true,
             "is_draft": false,
@@ -4343,7 +4343,7 @@
             "baseline_action": "assign_reviewer",
             "baseline_glyph": "👤",
             "baseline_text": "Assign a domain reviewer (Settings)",
-            "baseline_reason": "PR (Settings) has waited 33 d for us (waited 33d) — assign the area owner as reviewer and get a decision, don't leave it generic."
+            "baseline_reason": "PR (Settings) has waited 34 d for us (waited 34d) — assign the area owner as reviewer and get a decision, don't leave it generic."
           },
           {
             "number": 52104,
@@ -4397,13 +4397,13 @@
           }
         ],
         "awaiting_issues": 389,
-        "awaiting_prs": 170,
-        "backlog_issues": 6025,
-        "backlog_prs": 277,
+        "awaiting_prs": 172,
+        "backlog_issues": 6027,
+        "backlog_prs": 279,
         "issues_total": 389,
-        "prs_total": 207,
-        "listed_issues": 6025,
-        "listed_prs": 277,
+        "prs_total": 209,
+        "listed_issues": 6027,
+        "listed_prs": 279,
         "preview_count": 40,
         "has_more_issues": true,
         "has_more_prs": true,
@@ -4436,6 +4436,473 @@
           "count": 4
         }
       ]
+    },
+    "microsoft/win-dev-skills": {
+      "totals": {
+        "open_issues": 0,
+        "open_prs": 1
+      },
+      "category_counts": {},
+      "label_counts": {},
+      "aging_buckets": {
+        "0-1d": 1,
+        "2-7d": 0,
+        "8-30d": 0,
+        ">30d": 0
+      },
+      "situation": {
+        "mode": "spotlight",
+        "is_internal": false,
+        "signals": {
+          "total": 1,
+          "issues": 0,
+          "prs": 1,
+          "community": 1,
+          "frustrated_blocked": 0,
+          "frustrated_only": 0,
+          "missed_reply": 0,
+          "missed_reply_basis": "source missed_reply.qualifies; days_no_reply>=7 proxy",
+          "hi_score": 0,
+          "hi_score_threshold": 6,
+          "bugs": 0,
+          "actionable": 1,
+          "stale7d": 0
+        },
+        "headline": "1 community ask(s) waiting — don't miss it.",
+        "recommendation": "Reply to the highlighted ask."
+      },
+      "counts": {
+        "triaged_issues": 0,
+        "triaged_prs": 1,
+        "window_active_issues": 0,
+        "window_active_prs": 1,
+        "backlog_open_issues": 17,
+        "backlog_open_prs": 1,
+        "awaiting_reply_issues": null,
+        "awaiting_reply_prs": null,
+        "awaiting_label": null,
+        "window_label": "Daily (24h)"
+      },
+      "owed_list": {
+        "issues": [
+          {
+            "number": 128,
+            "title": "[Skill] WinDbg — crash dump & Time Travel Debugging",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/128",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [],
+            "up": 1,
+            "comments": 1,
+            "created_at": "2026-07-15T11:29:00Z",
+            "updated_at": "2026-07-15T11:29:00Z",
+            "age_days": 165.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "escalate",
+            "baseline_glyph": "🚨",
+            "baseline_text": "Escalate — crash/reliability",
+            "baseline_reason": "Crash/reliability issue (waited 165d) — get repro+logs if missing, confirm severity, and route to the area owner urgently."
+          },
+          {
+            "number": 53,
+            "title": "Initial quick-start feedback",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/53",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-04-29T15:08:31Z",
+            "updated_at": "2026-04-29T19:57:06Z",
+            "age_days": 241.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reply",
+            "baseline_glyph": "🗂️",
+            "baseline_text": "Low-traction untyped item — park or decline",
+            "baseline_reason": "Untyped report (waited 241d) with no traction after 90+ days — if a feature, decline/park with rationale; if a bug, revalidate on a current build first. Don't leave it open indefinitely."
+          },
+          {
+            "number": 94,
+            "title": "[Bug]: Permission denied and could not request permission from user error",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/94",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [
+              "bug"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-05-21T14:16:27Z",
+            "updated_at": "2026-05-21T14:16:27Z",
+            "age_days": 219.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reassess_stale",
+            "baseline_glyph": "🗓️",
+            "baseline_text": "Ageing, unconfirmed bug — revalidate",
+            "baseline_reason": "Bug (waited 219d) sat 180+ days with no traction — re-test on a current build; request repro/logs or close stale if it no longer repros."
+          },
+          {
+            "number": 97,
+            "title": "Tracking: Address feedback from joefinapps.com blog on building Fluent Icon Finder",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/97",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [
+              "enhancement"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-05-27T17:02:17Z",
+            "updated_at": "2026-05-27T17:04:50Z",
+            "age_days": 213.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reply",
+            "baseline_glyph": "🗂️",
+            "baseline_text": "Low-traction idea — park or decline",
+            "baseline_reason": "Feature ask (waited 213d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+          },
+          {
+            "number": 98,
+            "title": "winui-packaging: add production signing & distribution guidance (Azure Trusted Signing, .appinstaller, EV/OV certs)",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/98",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [
+              "enhancement"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-05-27T17:02:30Z",
+            "updated_at": "2026-05-27T17:02:30Z",
+            "age_days": 213.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reply",
+            "baseline_glyph": "🗂️",
+            "baseline_text": "Low-traction idea — park or decline",
+            "baseline_reason": "Feature ask (waited 213d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+          },
+          {
+            "number": 99,
+            "title": "winui-packaging: ship a tested GitHub Actions workflow file instead of an inline YAML snippet",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/99",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [
+              "enhancement"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-05-27T17:02:32Z",
+            "updated_at": "2026-05-27T17:02:32Z",
+            "age_days": 213.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reply",
+            "baseline_glyph": "🗂️",
+            "baseline_text": "Low-traction idea — park or decline",
+            "baseline_reason": "Feature ask (waited 213d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+          },
+          {
+            "number": 100,
+            "title": "winui-dev-workflow: generate a .slnx solution file during greenfield scaffold",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/100",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [
+              "enhancement"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-05-27T17:02:34Z",
+            "updated_at": "2026-05-27T17:02:34Z",
+            "age_days": 213.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reply",
+            "baseline_glyph": "🗂️",
+            "baseline_text": "Low-traction idea — park or decline",
+            "baseline_reason": "Feature ask (waited 213d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+          },
+          {
+            "number": 102,
+            "title": "winui-dev-workflow + winui-code-review: seed canonical .editorconfig and run style polish pass on greenfield apps",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/102",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [
+              "enhancement"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-05-27T17:02:38Z",
+            "updated_at": "2026-05-27T17:02:38Z",
+            "age_days": 213.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reply",
+            "baseline_glyph": "🗂️",
+            "baseline_text": "Low-traction idea — park or decline",
+            "baseline_reason": "Feature ask (waited 213d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+          },
+          {
+            "number": 119,
+            "title": "[Feature]: Winforms -> WinUI3 migration",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/119",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [
+              "enhancement"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-07-09T06:27:31Z",
+            "updated_at": "2026-07-09T19:32:59Z",
+            "age_days": 170.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reply",
+            "baseline_glyph": "🗂️",
+            "baseline_text": "Low-traction idea — park or decline",
+            "baseline_reason": "Feature ask (waited 170d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+          },
+          {
+            "number": 127,
+            "title": "[Skill] WinUI runtime error diagnostics",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/127",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-07-15T11:28:59Z",
+            "updated_at": "2026-07-15T11:28:59Z",
+            "age_days": 165.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "request_info",
+            "baseline_glyph": "❓",
+            "baseline_text": "Request exact repro, version & logs",
+            "baseline_reason": "Bug (waited 165d) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
+          },
+          {
+            "number": 129,
+            "title": "[Skill] ETW / .etl trace analysis",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/129",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-07-15T11:29:00Z",
+            "updated_at": "2026-07-15T11:29:00Z",
+            "age_days": 165.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reply",
+            "baseline_glyph": "🗂️",
+            "baseline_text": "Low-traction untyped item — park or decline",
+            "baseline_reason": "Untyped report (waited 165d) with no traction after 90+ days — if a feature, decline/park with rationale; if a bug, revalidate on a current build first. Don't leave it open indefinitely."
+          },
+          {
+            "number": 139,
+            "title": "[Docs]: Recommend AxeWindowsCLI for automated accessibility checks",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/139",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [
+              "documentation"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-07-28T17:20:33Z",
+            "updated_at": "2026-07-28T17:20:33Z",
+            "age_days": 151.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "label_only",
+            "baseline_glyph": "📄",
+            "baseline_text": "Docs — verify & update / route to docs owner",
+            "baseline_reason": "Documentation issue (waited 151d) — confirm what's inaccurate/missing and update the docs (or route to the docs owner); a build re-test doesn't apply."
+          },
+          {
+            "number": 149,
+            "title": "[Feature]: First-class OpenCode support for WinUI skills",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/149",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-08-13T23:28:29Z",
+            "updated_at": "2026-08-13T23:28:29Z",
+            "age_days": 135.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reply",
+            "baseline_glyph": "🗂️",
+            "baseline_text": "Low-traction idea — park or decline",
+            "baseline_reason": "Feature ask (waited 135d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+          },
+          {
+            "number": 176,
+            "title": "Track WinUI workshop failures across skills, templates, analyzers, docs, and CLI",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/176",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-09-03T04:48:10Z",
+            "updated_at": "2026-09-03T04:51:09Z",
+            "age_days": 115.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reply",
+            "baseline_glyph": "🗂️",
+            "baseline_text": "Low-traction untyped item — park or decline",
+            "baseline_reason": "Untyped report (waited 115d) with no traction after 90+ days — if a feature, decline/park with rationale; if a bug, revalidate on a current build first. Don't leave it open indefinitely."
+          },
+          {
+            "number": 181,
+            "title": "Cursor: resolve binary-policy blocker and submit WinUI plugin",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/181",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-09-09T13:51:35Z",
+            "updated_at": "2026-09-09T13:51:35Z",
+            "age_days": 109.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reply",
+            "baseline_glyph": "🗂️",
+            "baseline_text": "Low-traction idea — park or decline",
+            "baseline_reason": "Feature ask (waited 109d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
+          },
+          {
+            "number": 158,
+            "title": "Track Agent Plugins 1.0 packaging and marketplace distribution",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/158",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-08-25T18:33:39Z",
+            "updated_at": "2026-09-09T14:11:28Z",
+            "age_days": 108.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reply",
+            "baseline_glyph": "🗂️",
+            "baseline_text": "Low-traction untyped item — park or decline",
+            "baseline_reason": "Untyped report (waited 108d) with no traction after 90+ days — if a feature, decline/park with rationale; if a bug, revalidate on a current build first. Don't leave it open indefinitely."
+          },
+          {
+            "number": 228,
+            "title": "[Feature]: Add isodesk plugin for isolated Windows desktop UI inspection and testing",
+            "url": "https://github.com/microsoft/win-dev-skills/issues/228",
+            "kind": "issue",
+            "is_community": null,
+            "labels": [
+              "enhancement"
+            ],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-12-12T13:12:01Z",
+            "updated_at": "2026-12-12T13:12:01Z",
+            "age_days": 15.0,
+            "triaged": false,
+            "awaiting": false,
+            "fix_ready": false,
+            "build_candidate": false,
+            "baseline_action": "reply",
+            "baseline_glyph": "💬",
+            "baseline_text": "Decide on this feature request",
+            "baseline_reason": "Feature/idea (waited 15d). Give a decision: accept & backlog to a milestone, decline with rationale, or ask for scope."
+          }
+        ],
+        "prs": [
+          {
+            "number": 237,
+            "title": "docs: add Google Antigravity host support",
+            "url": "https://github.com/microsoft/win-dev-skills/pull/237",
+            "kind": "pr",
+            "is_community": null,
+            "labels": [],
+            "up": 0,
+            "comments": 1,
+            "created_at": "2026-12-26T17:21:20Z",
+            "updated_at": "2026-12-26T17:41:36Z",
+            "age_days": 0.0,
+            "triaged": true,
+            "awaiting": true,
+            "is_draft": false,
+            "merge_state": "",
+            "review_decision": "REVIEW_REQUIRED",
+            "baseline_action": "assign_reviewer",
+            "baseline_glyph": "🌐",
+            "baseline_text": "Route to docs/localization owner",
+            "baseline_reason": "Docs/localization PR (new) — route to the docs/localization owner for a domain review, not a generic pass."
+          }
+        ],
+        "awaiting_issues": 0,
+        "awaiting_prs": 1,
+        "backlog_issues": 17,
+        "backlog_prs": 1,
+        "issues_total": 17,
+        "prs_total": 1,
+        "listed_issues": 17,
+        "listed_prs": 1,
+        "preview_count": 40,
+        "has_more_issues": false,
+        "has_more_prs": false,
+        "owed_file": "data/owed/microsoft-win-dev-skills.json",
+        "capped_issues": false,
+        "capped_prs": false,
+        "issues_failed": false,
+        "prs_failed": false,
+        "awaiting_label": null
+      }
     },
     "microsoft/WSL": {
       "totals": {
@@ -4508,7 +4975,7 @@
             "comments": 1,
             "created_at": "2025-01-27T19:48:51Z",
             "updated_at": "2026-09-29T13:57:09Z",
-            "age_days": 88.0,
+            "age_days": 89.0,
             "triaged": true,
             "awaiting": true,
             "fix_ready": false,
@@ -4516,7 +4983,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "💬",
             "baseline_text": "Confirm type (bug/feature) & route",
-            "baseline_reason": "Untyped report (waited 88d, 10 👍) — determine whether it's a bug (repro on a current build) or a feature (scope + decide), set the type label, and route to the owner."
+            "baseline_reason": "Untyped report (waited 89d, 10 👍) — determine whether it's a bug (repro on a current build) or a feature (scope + decide), set the type label, and route to the owner."
           },
           {
             "number": 10022,
@@ -4555,7 +5022,7 @@
             "comments": 1,
             "created_at": "2025-03-16T05:59:33Z",
             "updated_at": "2026-03-13T14:02:14Z",
-            "age_days": 288.0,
+            "age_days": 289.0,
             "triaged": true,
             "awaiting": true,
             "fix_ready": false,
@@ -4563,7 +5030,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "💬",
             "baseline_text": "Confirm type (bug/feature) & route",
-            "baseline_reason": "Untyped report (waited 288d) — determine whether it's a bug (repro on a current build) or a feature (scope + decide), set the type label, and route to the owner."
+            "baseline_reason": "Untyped report (waited 289d) — determine whether it's a bug (repro on a current build) or a feature (scope + decide), set the type label, and route to the owner."
           },
           {
             "number": 4699,
@@ -4650,7 +5117,7 @@
             "comments": 1,
             "created_at": "2019-12-06T14:55:12Z",
             "updated_at": "2026-11-01T12:21:57Z",
-            "age_days": 55.0,
+            "age_days": 56.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -4658,7 +5125,7 @@
             "baseline_action": "promote",
             "baseline_glyph": "⭐",
             "baseline_text": "High-demand feature — roadmap decision",
-            "baseline_reason": "Popular feature ask (waited 55d, 517 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
+            "baseline_reason": "Popular feature ask (waited 56d, 517 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
           },
           {
             "number": 4166,
@@ -4673,7 +5140,7 @@
             "comments": 1,
             "created_at": "2019-06-17T14:44:01Z",
             "updated_at": "2026-12-23T11:30:34Z",
-            "age_days": 3.0,
+            "age_days": 4.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -4681,7 +5148,7 @@
             "baseline_action": "reply",
             "baseline_glyph": "💬",
             "baseline_text": "Confirm on current build & route",
-            "baseline_reason": "Bug (waited 3d, 436 👍 high demand) — acknowledge, confirm it still repros on a current build, and route to the area owner."
+            "baseline_reason": "Bug (waited 4d, 436 👍 high demand) — acknowledge, confirm it still repros on a current build, and route to the area owner."
           },
           {
             "number": 7456,
@@ -5319,7 +5786,7 @@
             "comments": 1,
             "created_at": "2024-02-24T19:37:29Z",
             "updated_at": "2026-08-14T11:40:40Z",
-            "age_days": 134.0,
+            "age_days": 135.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -5327,7 +5794,7 @@
             "baseline_action": "promote",
             "baseline_glyph": "⭐",
             "baseline_text": "High-demand feature — roadmap decision",
-            "baseline_reason": "Popular feature ask (waited 134d, 47 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
+            "baseline_reason": "Popular feature ask (waited 135d, 47 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
           },
           {
             "number": 8655,
@@ -6144,7 +6611,7 @@
             "comments": 1,
             "created_at": "2026-08-26T06:21:37Z",
             "updated_at": "2026-12-14T12:39:20Z",
-            "age_days": 12.0,
+            "age_days": 13.0,
             "triaged": false,
             "awaiting": true,
             "is_draft": false,
@@ -6153,7 +6620,7 @@
             "baseline_action": "review",
             "baseline_glyph": "👀",
             "baseline_text": "Review this PR",
-            "baseline_reason": "PR (waited 12d) — review it."
+            "baseline_reason": "PR (waited 13d) — review it."
           },
           {
             "number": 14456,
@@ -6656,7 +7123,7 @@
             "comments": 1,
             "created_at": "2021-04-25T10:25:59Z",
             "updated_at": "2024-01-08T11:04:11Z",
-            "age_days": 1083.0,
+            "age_days": 1084.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -6664,7 +7131,7 @@
             "baseline_action": "reassess_stale",
             "baseline_glyph": "🗓️",
             "baseline_text": "Old unconfirmed bug — revalidate or close stale",
-            "baseline_reason": "Old bug (waited 1083d, 37 👍 high demand) with little activity — re-test on a current build; route only if it still repros, else close as stale."
+            "baseline_reason": "Old bug (waited 1084d, 37 👍 high demand) with little activity — re-test on a current build; route only if it still repros, else close as stale."
           },
           {
             "number": 101,
@@ -6986,7 +7453,7 @@
             "comments": 1,
             "created_at": "2021-08-27T14:03:06Z",
             "updated_at": "2026-07-29T13:16:37Z",
-            "age_days": 150.0,
+            "age_days": 151.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -6994,7 +7461,7 @@
             "baseline_action": "promote",
             "baseline_glyph": "⭐",
             "baseline_text": "High-demand feature — roadmap decision",
-            "baseline_reason": "Popular feature ask (waited 150d, 21 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
+            "baseline_reason": "Popular feature ask (waited 151d, 21 👍 high demand) — make a roadmap/milestone call (promote or explicitly decline); the community is waiting."
           },
           {
             "number": 388,
@@ -7246,7 +7713,7 @@
             "comments": 1,
             "created_at": "2022-04-29T15:15:25Z",
             "updated_at": "2026-10-05T11:57:06Z",
-            "age_days": 82.0,
+            "age_days": 83.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -7254,7 +7721,7 @@
             "baseline_action": "no_action",
             "baseline_glyph": "🚧",
             "baseline_text": "In progress — track the fix",
-            "baseline_reason": "Already being worked (waited 82d, 16 👍) — a fix/PR is in flight; track it to completion, don't re-triage or close."
+            "baseline_reason": "Already being worked (waited 83d, 16 👍) — a fix/PR is in flight; track it to completion, don't re-triage or close."
           },
           {
             "number": 166,
@@ -7316,7 +7783,7 @@
             "comments": 1,
             "created_at": "2024-05-13T23:42:12Z",
             "updated_at": "2025-07-13T13:29:06Z",
-            "age_days": 531.0,
+            "age_days": 532.0,
             "triaged": false,
             "awaiting": false,
             "fix_ready": false,
@@ -7324,7 +7791,7 @@
             "baseline_action": "reassess_stale",
             "baseline_glyph": "🗓️",
             "baseline_text": "Old unconfirmed bug — revalidate or close stale",
-            "baseline_reason": "Old bug (waited 531d, 15 👍) with little activity — re-test on a current build; route only if it still repros, else close as stale."
+            "baseline_reason": "Old bug (waited 532d, 15 👍) with little activity — re-test on a current build; route only if it still repros, else close as stale."
           },
           {
             "number": 173,
@@ -7813,450 +8280,6 @@
           "count": 1
         }
       ]
-    },
-    "microsoft/win-dev-skills": {
-      "totals": {
-        "open_issues": 0,
-        "open_prs": 0
-      },
-      "category_counts": {},
-      "label_counts": {},
-      "aging_buckets": {
-        "0-1d": 0,
-        "2-7d": 0,
-        "8-30d": 0,
-        ">30d": 0
-      },
-      "situation": {
-        "mode": "firehose",
-        "is_internal": true,
-        "signals": {
-          "total": 0,
-          "issues": 0,
-          "prs": 0,
-          "community": 0,
-          "frustrated_blocked": 0,
-          "frustrated_only": 0,
-          "missed_reply": 0,
-          "missed_reply_basis": "source missed_reply.qualifies; days_no_reply>=7 proxy",
-          "hi_score": 0,
-          "hi_score_threshold": 6,
-          "bugs": 0,
-          "actionable": 0,
-          "stale7d": 0
-        },
-        "headline": "17 awaiting our reply/review — triage the top items below.",
-        "recommendation": "Work the owed backlog top-down (highest importance first)."
-      },
-      "counts": {
-        "triaged_issues": 0,
-        "triaged_prs": 0,
-        "window_active_issues": null,
-        "window_active_prs": null,
-        "backlog_open_issues": null,
-        "backlog_open_prs": null,
-        "awaiting_reply_issues": null,
-        "awaiting_reply_prs": null,
-        "awaiting_label": null,
-        "window_label": "Daily (24h)"
-      },
-      "owed_list": {
-        "issues": [
-          {
-            "number": 128,
-            "title": "[Skill] WinDbg — crash dump & Time Travel Debugging",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/128",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [],
-            "up": 1,
-            "comments": 1,
-            "created_at": "2026-07-15T11:29:00Z",
-            "updated_at": "2026-07-15T11:29:00Z",
-            "age_days": 164.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "escalate",
-            "baseline_glyph": "🚨",
-            "baseline_text": "Escalate — crash/reliability",
-            "baseline_reason": "Crash/reliability issue (waited 164d) — get repro+logs if missing, confirm severity, and route to the area owner urgently."
-          },
-          {
-            "number": 53,
-            "title": "Initial quick-start feedback",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/53",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-04-29T15:08:31Z",
-            "updated_at": "2026-04-29T19:57:06Z",
-            "age_days": 241.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reply",
-            "baseline_glyph": "🗂️",
-            "baseline_text": "Low-traction untyped item — park or decline",
-            "baseline_reason": "Untyped report (waited 241d) with no traction after 90+ days — if a feature, decline/park with rationale; if a bug, revalidate on a current build first. Don't leave it open indefinitely."
-          },
-          {
-            "number": 94,
-            "title": "[Bug]: Permission denied and could not request permission from user error",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/94",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [
-              "bug"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-05-21T14:16:27Z",
-            "updated_at": "2026-05-21T14:16:27Z",
-            "age_days": 219.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reassess_stale",
-            "baseline_glyph": "🗓️",
-            "baseline_text": "Ageing, unconfirmed bug — revalidate",
-            "baseline_reason": "Bug (waited 219d) sat 180+ days with no traction — re-test on a current build; request repro/logs or close stale if it no longer repros."
-          },
-          {
-            "number": 97,
-            "title": "Tracking: Address feedback from joefinapps.com blog on building Fluent Icon Finder",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/97",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [
-              "enhancement"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-05-27T17:02:17Z",
-            "updated_at": "2026-05-27T17:04:50Z",
-            "age_days": 213.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reply",
-            "baseline_glyph": "🗂️",
-            "baseline_text": "Low-traction idea — park or decline",
-            "baseline_reason": "Feature ask (waited 213d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
-          },
-          {
-            "number": 98,
-            "title": "winui-packaging: add production signing & distribution guidance (Azure Trusted Signing, .appinstaller, EV/OV certs)",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/98",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [
-              "enhancement"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-05-27T17:02:30Z",
-            "updated_at": "2026-05-27T17:02:30Z",
-            "age_days": 213.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reply",
-            "baseline_glyph": "🗂️",
-            "baseline_text": "Low-traction idea — park or decline",
-            "baseline_reason": "Feature ask (waited 213d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
-          },
-          {
-            "number": 99,
-            "title": "winui-packaging: ship a tested GitHub Actions workflow file instead of an inline YAML snippet",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/99",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [
-              "enhancement"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-05-27T17:02:32Z",
-            "updated_at": "2026-05-27T17:02:32Z",
-            "age_days": 213.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reply",
-            "baseline_glyph": "🗂️",
-            "baseline_text": "Low-traction idea — park or decline",
-            "baseline_reason": "Feature ask (waited 213d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
-          },
-          {
-            "number": 100,
-            "title": "winui-dev-workflow: generate a .slnx solution file during greenfield scaffold",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/100",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [
-              "enhancement"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-05-27T17:02:34Z",
-            "updated_at": "2026-05-27T17:02:34Z",
-            "age_days": 213.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reply",
-            "baseline_glyph": "🗂️",
-            "baseline_text": "Low-traction idea — park or decline",
-            "baseline_reason": "Feature ask (waited 213d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
-          },
-          {
-            "number": 102,
-            "title": "winui-dev-workflow + winui-code-review: seed canonical .editorconfig and run style polish pass on greenfield apps",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/102",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [
-              "enhancement"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-05-27T17:02:38Z",
-            "updated_at": "2026-05-27T17:02:38Z",
-            "age_days": 213.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reply",
-            "baseline_glyph": "🗂️",
-            "baseline_text": "Low-traction idea — park or decline",
-            "baseline_reason": "Feature ask (waited 213d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
-          },
-          {
-            "number": 119,
-            "title": "[Feature]: Winforms -> WinUI3 migration",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/119",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [
-              "enhancement"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-07-09T06:27:31Z",
-            "updated_at": "2026-07-09T19:32:59Z",
-            "age_days": 170.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reply",
-            "baseline_glyph": "🗂️",
-            "baseline_text": "Low-traction idea — park or decline",
-            "baseline_reason": "Feature ask (waited 170d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
-          },
-          {
-            "number": 127,
-            "title": "[Skill] WinUI runtime error diagnostics",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/127",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-07-15T11:28:59Z",
-            "updated_at": "2026-07-15T11:28:59Z",
-            "age_days": 164.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "request_info",
-            "baseline_glyph": "❓",
-            "baseline_text": "Request exact repro, version & logs",
-            "baseline_reason": "Bug (waited 164d) is unrouted/vague with no engagement — ask for exact repro steps, app version and logs/dumps, then confirm + route."
-          },
-          {
-            "number": 129,
-            "title": "[Skill] ETW / .etl trace analysis",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/129",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-07-15T11:29:00Z",
-            "updated_at": "2026-07-15T11:29:00Z",
-            "age_days": 164.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reply",
-            "baseline_glyph": "🗂️",
-            "baseline_text": "Low-traction untyped item — park or decline",
-            "baseline_reason": "Untyped report (waited 164d) with no traction after 90+ days — if a feature, decline/park with rationale; if a bug, revalidate on a current build first. Don't leave it open indefinitely."
-          },
-          {
-            "number": 139,
-            "title": "[Docs]: Recommend AxeWindowsCLI for automated accessibility checks",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/139",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [
-              "documentation"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-07-28T17:20:33Z",
-            "updated_at": "2026-07-28T17:20:33Z",
-            "age_days": 151.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "label_only",
-            "baseline_glyph": "📄",
-            "baseline_text": "Docs — verify & update / route to docs owner",
-            "baseline_reason": "Documentation issue (waited 151d) — confirm what's inaccurate/missing and update the docs (or route to the docs owner); a build re-test doesn't apply."
-          },
-          {
-            "number": 149,
-            "title": "[Feature]: First-class OpenCode support for WinUI skills",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/149",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-08-13T23:28:29Z",
-            "updated_at": "2026-08-13T23:28:29Z",
-            "age_days": 135.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reply",
-            "baseline_glyph": "🗂️",
-            "baseline_text": "Low-traction idea — park or decline",
-            "baseline_reason": "Feature ask (waited 135d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
-          },
-          {
-            "number": 176,
-            "title": "Track WinUI workshop failures across skills, templates, analyzers, docs, and CLI",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/176",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-09-03T04:48:10Z",
-            "updated_at": "2026-09-03T04:51:09Z",
-            "age_days": 115.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reply",
-            "baseline_glyph": "🗂️",
-            "baseline_text": "Low-traction untyped item — park or decline",
-            "baseline_reason": "Untyped report (waited 115d) with no traction after 90+ days — if a feature, decline/park with rationale; if a bug, revalidate on a current build first. Don't leave it open indefinitely."
-          },
-          {
-            "number": 158,
-            "title": "Track Agent Plugins 1.0 packaging and marketplace distribution",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/158",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-08-25T18:33:39Z",
-            "updated_at": "2026-09-09T14:11:28Z",
-            "age_days": 108.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reply",
-            "baseline_glyph": "🗂️",
-            "baseline_text": "Low-traction untyped item — park or decline",
-            "baseline_reason": "Untyped report (waited 108d) with no traction after 90+ days — if a feature, decline/park with rationale; if a bug, revalidate on a current build first. Don't leave it open indefinitely."
-          },
-          {
-            "number": 181,
-            "title": "Cursor: resolve binary-policy blocker and submit WinUI plugin",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/181",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-09-09T13:51:35Z",
-            "updated_at": "2026-09-09T13:51:35Z",
-            "age_days": 108.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reply",
-            "baseline_glyph": "🗂️",
-            "baseline_text": "Low-traction idea — park or decline",
-            "baseline_reason": "Feature ask (waited 108d) with no traction after 90+ days — decline/park with rationale unless it clearly aligns with the roadmap."
-          },
-          {
-            "number": 228,
-            "title": "[Feature]: Add isodesk plugin for isolated Windows desktop UI inspection and testing",
-            "url": "https://github.com/microsoft/win-dev-skills/issues/228",
-            "kind": "issue",
-            "is_community": null,
-            "labels": [
-              "enhancement"
-            ],
-            "up": 0,
-            "comments": 1,
-            "created_at": "2026-12-12T13:12:01Z",
-            "updated_at": "2026-12-12T13:12:01Z",
-            "age_days": 14.0,
-            "triaged": false,
-            "awaiting": false,
-            "fix_ready": false,
-            "build_candidate": false,
-            "baseline_action": "reply",
-            "baseline_glyph": "💬",
-            "baseline_text": "Decide on this feature request",
-            "baseline_reason": "Feature/idea (waited 14d). Give a decision: accept & backlog to a milestone, decline with rationale, or ask for scope."
-          }
-        ],
-        "prs": [],
-        "awaiting_issues": 0,
-        "awaiting_prs": 0,
-        "backlog_issues": 17,
-        "backlog_prs": 0,
-        "issues_total": 17,
-        "prs_total": null,
-        "listed_issues": 17,
-        "listed_prs": 0,
-        "preview_count": 40,
-        "has_more_issues": false,
-        "has_more_prs": false,
-        "owed_file": "data/owed/microsoft-win-dev-skills.json",
-        "capped_issues": false,
-        "capped_prs": false,
-        "issues_failed": false,
-        "prs_failed": true,
-        "awaiting_label": null
-      }
     }
   },
   "trends": [
@@ -8310,7 +8333,7 @@
       ],
       "updated_at": "2026-12-23T01:52:20Z",
       "priority_age_days": 4.0,
-      "days_awaiting": 5.2,
+      "days_awaiting": 5.3,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "CONFLICTING",
       "pr_review_decision": "REVIEW_REQUIRED",
@@ -8462,6 +8485,42 @@
       "pr_merge_state": "MERGEABLE",
       "pr_review_decision": "",
       "pr_ci_rollup": "SUCCESS",
+      "pr_failing_jobs": [],
+      "pr_latest_human_review": ""
+    },
+    {
+      "repo": "microsoft/dynwinrt",
+      "number": 447,
+      "title": "Support safe Classic COM output arrays and Shell strings for UI Automation, Shell and Task Scheduler",
+      "url": "https://github.com/microsoft/dynwinrt/pull/447",
+      "kind": "pr",
+      "category": "feature",
+      "days_no_reply": 0,
+      "missed_reply": false,
+      "is_community": false,
+      "score": 4.0,
+      "severity": "none",
+      "sentiment": "",
+      "classification_type": "feature",
+      "next_action_glyph": "👀",
+      "next_action": "needs_review",
+      "next_action_reason": "The live ready-for-review label is set, but no reviewer or formal review is recorded; CI is still pending.",
+      "suggested_labels": [],
+      "suggested_reply": "",
+      "suggested_owner": "",
+      "owner_evidence": "skipped: internal author (MEMBER); community reviewer routing does not apply.; skipped: repository tree contains no CODEOWNERS file.; skipped: no requested reviewer or formal review identifies a named reviewer.",
+      "owner_fallback_reason": "skipped: internal author (MEMBER); community reviewer routing does not apply.; skipped: repository tree contains no CODEOWNERS file.; skipped: no requested reviewer or formal review identifies a named reviewer.",
+      "owner_kind": "reviewer",
+      "current_labels": [
+        "ready for review"
+      ],
+      "updated_at": "2026-12-26T17:46:03Z",
+      "priority_age_days": 0.0,
+      "days_awaiting": 0.0,
+      "aging_basis": "PR days_since_update",
+      "pr_merge_state": "MERGEABLE",
+      "pr_review_decision": "",
+      "pr_ci_rollup": "PENDING",
       "pr_failing_jobs": [],
       "pr_latest_human_review": ""
     },
@@ -8633,7 +8692,7 @@
       "priority_age_days": 12.0,
       "days_awaiting": 11.0,
       "aging_basis": "PR days_since_update",
-      "pr_merge_state": "BLOCKED",
+      "pr_merge_state": "MERGEABLE",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "FAILURE",
       "pr_failing_jobs": [
@@ -10197,7 +10256,7 @@
         "Product-FancyZones"
       ],
       "updated_at": "2026-04-29T13:28:35Z",
-      "priority_age_days": 241.0,
+      "priority_age_days": 242.0,
       "days_awaiting": 293.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "BLOCKED",
@@ -10463,7 +10522,7 @@
         "Ready for review"
       ],
       "updated_at": "2026-11-04T13:33:37Z",
-      "priority_age_days": 52.0,
+      "priority_age_days": 53.0,
       "days_awaiting": 51.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "BLOCKED",
@@ -10851,7 +10910,7 @@
         "Product-Command Palette"
       ],
       "updated_at": "2026-12-25T14:01:54Z",
-      "priority_age_days": 1.0,
+      "priority_age_days": 2.0,
       "days_awaiting": 0.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "BLOCKED",
@@ -11003,6 +11062,40 @@
       "days_awaiting": 0.0,
       "aging_basis": "PR days_since_update",
       "pr_merge_state": "BLOCKED",
+      "pr_review_decision": "REVIEW_REQUIRED",
+      "pr_ci_rollup": "SUCCESS",
+      "pr_failing_jobs": [],
+      "pr_latest_human_review": ""
+    },
+    {
+      "repo": "microsoft/win-dev-skills",
+      "number": 237,
+      "title": "docs: add Google Antigravity host support",
+      "url": "https://github.com/microsoft/win-dev-skills/pull/237",
+      "kind": "pr",
+      "category": "docs",
+      "days_no_reply": 0,
+      "missed_reply": false,
+      "is_community": true,
+      "score": 2.0,
+      "severity": "none",
+      "sentiment": "",
+      "classification_type": "docs",
+      "next_action_glyph": "👀",
+      "next_action": "needs_review",
+      "next_action_reason": "The community-authored docs PR is review-required and has no submitted review. Its CODEOWNERS maintainers are already requested; CI succeeds and the PR is mergeable. No reviewer re-request or author reply draft is needed.",
+      "suggested_labels": [],
+      "suggested_reply": "",
+      "suggested_owner": "nmetulev, azchohfi, niels9001",
+      "owner_evidence": "Repository .github/CODEOWNERS has a catch-all ownership rule naming @nmetulev, @azchohfi, and @niels9001.; Live GitHub reviewRequests for this PR name the same three maintainers; all changed files are covered by the c...",
+      "owner_fallback_reason": "Repository .github/CODEOWNERS has a catch-all ownership rule naming @nmetulev, @azchohfi, and @niels9001.; Live GitHub reviewRequests for this PR name the same three maintainers; all changed files are covered by the c...",
+      "owner_kind": "reviewer",
+      "current_labels": [],
+      "updated_at": "2026-12-26T17:41:36Z",
+      "priority_age_days": 0.0,
+      "days_awaiting": 0.0,
+      "aging_basis": "PR days_since_update",
+      "pr_merge_state": "MERGEABLE",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "SUCCESS",
       "pr_failing_jobs": [],
@@ -11476,25 +11569,25 @@
       "days_no_reply": 16,
       "missed_reply": true,
       "is_community": true,
-      "score": 6.0,
+      "score": 7.0,
       "severity": "risk",
       "sentiment": "",
       "classification_type": "bug-fix",
       "next_action_glyph": "👀",
       "next_action": "needs_review",
-      "next_action_reason": "The author updated the PR on Dec 10 and CI is green, but the latest head still has only automated review and no human approval.",
+      "next_action_reason": "The author updated the PR on Dec 10; only license/cla is reported and the latest head has automated review but no human approval.",
       "suggested_labels": [],
       "suggested_reply": "@microsoft/wsl-reviewers — community PR #42052 updates DeviceHostProxy lifetime and still has no human approval. The author pushed the kill-on-close job fix and the automated review recommends approval; please take a human review pass.",
       "suggested_owner": "microsoft/wsl-reviewers",
-      "owner_evidence": "The live review request has no human reviewer; .github/CODEOWNERS default assigns all paths to @microsoft/wsl-reviewers.; The Copilot review recommends approval but the PR remains REVIEW_REQUIRED; no human ownership s...",
-      "owner_fallback_reason": "The live review request has no human reviewer; .github/CODEOWNERS default assigns all paths to @microsoft/wsl-reviewers.; The Copilot review recommends approval but the PR remains REVIEW_REQUIRED; no human ownership s...",
+      "owner_evidence": "The current review request is to @microsoft/wsl-reviewers; no individual reviewer is requested. .github/CODEOWNERS assigns all paths to that team.; The Copilot review recommends approval but the PR remains REVIEW_REQU...",
+      "owner_fallback_reason": "The current review request is to @microsoft/wsl-reviewers; no individual reviewer is requested. .github/CODEOWNERS assigns all paths to that team.; The Copilot review recommends approval but the PR remains REVIEW_REQU...",
       "owner_kind": "reviewer",
       "current_labels": [],
       "updated_at": "2026-12-10T03:30:57Z",
       "priority_age_days": 16.0,
       "days_awaiting": 16.0,
       "aging_basis": "PR waiting age",
-      "pr_merge_state": "MERGEABLE",
+      "pr_merge_state": "BLOCKED",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "SUCCESS",
       "pr_failing_jobs": [],
@@ -11628,9 +11721,9 @@
       "current_labels": [],
       "updated_at": "2026-12-05T16:45:44Z",
       "priority_age_days": 21.0,
-      "days_awaiting": 17.0,
+      "days_awaiting": 21.0,
       "aging_basis": "PR days_since_update",
-      "pr_merge_state": "MERGEABLE",
+      "pr_merge_state": "BLOCKED",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "SUCCESS",
       "pr_failing_jobs": [],
@@ -11780,7 +11873,7 @@
       "priority_age_days": 216.0,
       "days_awaiting": 216.0,
       "aging_basis": "PR waiting age",
-      "pr_merge_state": "DIRTY",
+      "pr_merge_state": "CONFLICTING",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "SUCCESS",
       "pr_failing_jobs": [],
@@ -11888,7 +11981,7 @@
       "priority_age_days": 214.0,
       "days_awaiting": 214.0,
       "aging_basis": "PR waiting age",
-      "pr_merge_state": "BLOCKED",
+      "pr_merge_state": "MERGEABLE",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "",
       "pr_failing_jobs": [],
@@ -11925,7 +12018,7 @@
       "priority_age_days": 78.0,
       "days_awaiting": 78.0,
       "aging_basis": "PR waiting age",
-      "pr_merge_state": "BLOCKED",
+      "pr_merge_state": "MERGEABLE",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "SUCCESS",
       "pr_failing_jobs": [],
@@ -11961,7 +12054,7 @@
       "priority_age_days": 214.0,
       "days_awaiting": 214.0,
       "aging_basis": "PR waiting age",
-      "pr_merge_state": "DIRTY",
+      "pr_merge_state": "CONFLICTING",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "",
       "pr_failing_jobs": [],
@@ -11997,7 +12090,7 @@
       "priority_age_days": 214.0,
       "days_awaiting": 214.0,
       "aging_basis": "PR waiting age",
-      "pr_merge_state": "BLOCKED",
+      "pr_merge_state": "MERGEABLE",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "",
       "pr_failing_jobs": [],
@@ -12033,7 +12126,7 @@
       "priority_age_days": 1.0,
       "days_awaiting": 1.0,
       "aging_basis": "PR waiting age",
-      "pr_merge_state": "BLOCKED",
+      "pr_merge_state": "MERGEABLE",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "",
       "pr_failing_jobs": [],
@@ -12279,7 +12372,7 @@
       "priority_age_days": 183.0,
       "days_awaiting": 183.0,
       "aging_basis": "PR waiting age",
-      "pr_merge_state": "BLOCKED",
+      "pr_merge_state": "MERGEABLE",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "SUCCESS",
       "pr_failing_jobs": [],
@@ -12313,7 +12406,7 @@
       "priority_age_days": 162.0,
       "days_awaiting": 0.0,
       "aging_basis": "PR days_since_update",
-      "pr_merge_state": "BLOCKED",
+      "pr_merge_state": "MERGEABLE",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "SUCCESS",
       "pr_failing_jobs": [],
@@ -12347,7 +12440,7 @@
       "priority_age_days": 9.0,
       "days_awaiting": 9.0,
       "aging_basis": "PR waiting age",
-      "pr_merge_state": "BLOCKED",
+      "pr_merge_state": "MERGEABLE",
       "pr_review_decision": "REVIEW_REQUIRED",
       "pr_ci_rollup": "SUCCESS",
       "pr_failing_jobs": [],
@@ -12381,7 +12474,7 @@
       "current_labels": [],
       "updated_at": "2026-12-25T16:14:07Z",
       "priority_age_days": 0.0,
-      "days_awaiting": 0.0,
+      "days_awaiting": 1.0,
       "aging_basis": "issue days_no_reply",
       "pr_merge_state": "",
       "pr_review_decision": "",
